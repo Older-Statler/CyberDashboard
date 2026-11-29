@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-28T15:40:59Z",
-  "score_date": "2026-11-28",
-  "compare_date": "2026-11-21",
+  "generated_at": "2026-11-29T15:42:25Z",
+  "score_date": "2026-11-29",
+  "compare_date": "2026-11-22",
   "window_days": 7,
   "model_version": "v2026.06.15",
   "compare_model_version": "v2026.06.15",
   "model_changed": false,
-  "total_scored": 414131,
+  "total_scored": 414215,
   "movers": [
     {
       "cve": "CVE-2026-16232",
-      "epss": 0.78945,
-      "percentile": 0.99718,
+      "epss": 0.79552,
+      "percentile": 0.99726,
       "prev_epss": 0.03517,
-      "prev_percentile": 0.89501,
-      "delta": 0.75428,
+      "prev_percentile": 0.89508,
+      "delta": 0.76035,
       "in_kev": true
     },
     {
@@ -22,7 +22,7 @@
       "epss": 0.91199,
       "percentile": 0.99876,
       "prev_epss": 0.20069,
-      "prev_percentile": 0.9751,
+      "prev_percentile": 0.97512,
       "delta": 0.7113,
       "in_kev": true
     },
@@ -31,16 +31,16 @@
       "epss": 0.81423,
       "percentile": 0.99753,
       "prev_epss": 0.14854,
-      "prev_percentile": 0.96775,
+      "prev_percentile": 0.96778,
       "delta": 0.66569,
       "in_kev": true
     },
     {
       "cve": "CVE-2024-23624",
       "epss": 0.69534,
-      "percentile": 0.9954,
+      "percentile": 0.99539,
       "prev_epss": 0.07145,
-      "prev_percentile": 0.94415,
+      "prev_percentile": 0.94419,
       "delta": 0.62389,
       "in_kev": false
     },
@@ -49,7 +49,7 @@
       "epss": 0.69534,
       "percentile": 0.9954,
       "prev_epss": 0.07292,
-      "prev_percentile": 0.94507,
+      "prev_percentile": 0.94511,
       "delta": 0.62242,
       "in_kev": false
     },
@@ -58,7 +58,7 @@
       "epss": 0.75193,
       "percentile": 0.99658,
       "prev_epss": 0.13255,
-      "prev_percentile": 0.96477,
+      "prev_percentile": 0.9648,
       "delta": 0.61938,
       "in_kev": false
     },
@@ -66,17 +66,17 @@
       "cve": "CVE-2026-133968",
       "epss": 0.6275,
       "percentile": 0.99405,
-      "prev_epss": 0.03131,
-      "prev_percentile": 0.88189,
-      "delta": 0.59619,
+      "prev_epss": 0.03759,
+      "prev_percentile": 0.90172,
+      "delta": 0.58991,
       "in_kev": true
     },
     {
       "cve": "CVE-2023-4873",
       "epss": 0.71321,
-      "percentile": 0.9958,
+      "percentile": 0.99579,
       "prev_epss": 0.22132,
-      "prev_percentile": 0.97726,
+      "prev_percentile": 0.97727,
       "delta": 0.49189,
       "in_kev": false
     },
@@ -84,9 +84,9 @@
       "cve": "CVE-2010-20121",
       "epss": 0.53997,
       "percentile": 0.99249,
-      "prev_epss": 0.05058,
-      "prev_percentile": 0.9251,
-      "delta": 0.48939,
+      "prev_epss": 0.05237,
+      "prev_percentile": 0.92727,
+      "delta": 0.4876,
       "in_kev": false
     },
     {
@@ -94,7 +94,7 @@
       "epss": 0.69354,
       "percentile": 0.99536,
       "prev_epss": 0.2077,
-      "prev_percentile": 0.97602,
+      "prev_percentile": 0.97604,
       "delta": 0.48584,
       "in_kev": false
     },
@@ -103,7 +103,7 @@
       "epss": 0.6224,
       "percentile": 0.99394,
       "prev_epss": 0.14938,
-      "prev_percentile": 0.96787,
+      "prev_percentile": 0.9679,
       "delta": 0.47302,
       "in_kev": true
     },
@@ -112,7 +112,7 @@
       "epss": 0.72708,
       "percentile": 0.99607,
       "prev_epss": 0.27558,
-      "prev_percentile": 0.98119,
+      "prev_percentile": 0.9812,
       "delta": 0.4515,
       "in_kev": true
     },
@@ -121,7 +121,7 @@
       "epss": 0.61023,
       "percentile": 0.99371,
       "prev_epss": 0.18581,
-      "prev_percentile": 0.97326,
+      "prev_percentile": 0.97328,
       "delta": 0.42442,
       "in_kev": false
     },
@@ -130,7 +130,7 @@
       "epss": 0.88819,
       "percentile": 0.99852,
       "prev_epss": 0.47508,
-      "prev_percentile": 0.98872,
+      "prev_percentile": 0.98873,
       "delta": 0.41311,
       "in_kev": true
     },
@@ -139,7 +139,7 @@
       "epss": 0.60629,
       "percentile": 0.99364,
       "prev_epss": 0.19727,
-      "prev_percentile": 0.97466,
+      "prev_percentile": 0.97468,
       "delta": 0.40902,
       "in_kev": false
     },
@@ -148,7 +148,7 @@
       "epss": 0.48475,
       "percentile": 0.99147,
       "prev_epss": 0.09492,
-      "prev_percentile": 0.9556,
+      "prev_percentile": 0.95564,
       "delta": 0.38983,
       "in_kev": false
     },
@@ -157,7 +157,7 @@
       "epss": 0.73955,
       "percentile": 0.99632,
       "prev_epss": 0.34999,
-      "prev_percentile": 0.98472,
+      "prev_percentile": 0.98473,
       "delta": 0.38956,
       "in_kev": false
     },
@@ -166,7 +166,7 @@
       "epss": 0.48975,
       "percentile": 0.99158,
       "prev_epss": 0.10303,
-      "prev_percentile": 0.95814,
+      "prev_percentile": 0.95818,
       "delta": 0.38672,
       "in_kev": false
     },
@@ -175,16 +175,16 @@
       "epss": 0.64635,
       "percentile": 0.99438,
       "prev_epss": 0.27844,
-      "prev_percentile": 0.98138,
+      "prev_percentile": 0.9814,
       "delta": 0.36791,
       "in_kev": false
     },
     {
       "cve": "CVE-2020-15803",
       "epss": 0.68835,
-      "percentile": 0.99525,
+      "percentile": 0.99524,
       "prev_epss": 0.32304,
-      "prev_percentile": 0.98363,
+      "prev_percentile": 0.98364,
       "delta": 0.36531,
       "in_kev": false
     },
@@ -193,7 +193,7 @@
       "epss": 0.59673,
       "percentile": 0.9935,
       "prev_epss": 0.23582,
-      "prev_percentile": 0.97856,
+      "prev_percentile": 0.97857,
       "delta": 0.36091,
       "in_kev": false
     },
@@ -202,16 +202,25 @@
       "epss": 0.62512,
       "percentile": 0.99399,
       "prev_epss": 0.26959,
-      "prev_percentile": 0.98083,
+      "prev_percentile": 0.98085,
       "delta": 0.35553,
+      "in_kev": false
+    },
+    {
+      "cve": "CVE-2025-34086",
+      "epss": 0.39811,
+      "percentile": 0.9896,
+      "prev_epss": 0.04322,
+      "prev_percentile": 0.91412,
+      "delta": 0.35489,
       "in_kev": false
     },
     {
       "cve": "CVE-2016-1000282",
       "epss": 0.48506,
-      "percentile": 0.99148,
+      "percentile": 0.99149,
       "prev_epss": 0.13484,
-      "prev_percentile": 0.96529,
+      "prev_percentile": 0.96532,
       "delta": 0.35022,
       "in_kev": false
     },
@@ -220,7 +229,7 @@
       "epss": 0.51327,
       "percentile": 0.99201,
       "prev_epss": 0.16581,
-      "prev_percentile": 0.97085,
+      "prev_percentile": 0.97087,
       "delta": 0.34746,
       "in_kev": false
     },
@@ -229,7 +238,7 @@
       "epss": 0.50419,
       "percentile": 0.99182,
       "prev_epss": 0.16046,
-      "prev_percentile": 0.96993,
+      "prev_percentile": 0.96995,
       "delta": 0.34373,
       "in_kev": false
     },
@@ -238,7 +247,7 @@
       "epss": 0.61306,
       "percentile": 0.99377,
       "prev_epss": 0.2716,
-      "prev_percentile": 0.98095,
+      "prev_percentile": 0.98096,
       "delta": 0.34146,
       "in_kev": false
     },
@@ -256,16 +265,16 @@
       "epss": 0.59804,
       "percentile": 0.99353,
       "prev_epss": 0.25874,
-      "prev_percentile": 0.98022,
+      "prev_percentile": 0.98023,
       "delta": 0.3393,
       "in_kev": false
     },
     {
       "cve": "CVE-2024-12847",
       "epss": 0.6382,
-      "percentile": 0.99423,
+      "percentile": 0.99424,
       "prev_epss": 0.30364,
-      "prev_percentile": 0.98271,
+      "prev_percentile": 0.98272,
       "delta": 0.33456,
       "in_kev": false
     },
@@ -279,20 +288,11 @@
       "in_kev": false
     },
     {
-      "cve": "CVE-2025-34086",
-      "epss": 0.37515,
-      "percentile": 0.98888,
-      "prev_epss": 0.04322,
-      "prev_percentile": 0.91406,
-      "delta": 0.33193,
-      "in_kev": false
-    },
-    {
       "cve": "CVE-2025-34095",
       "epss": 0.38508,
       "percentile": 0.98921,
       "prev_epss": 0.06219,
-      "prev_percentile": 0.93701,
+      "prev_percentile": 0.93705,
       "delta": 0.32289,
       "in_kev": false
     },
@@ -301,7 +301,7 @@
       "epss": 0.49642,
       "percentile": 0.99167,
       "prev_epss": 0.17417,
-      "prev_percentile": 0.97195,
+      "prev_percentile": 0.97197,
       "delta": 0.32225,
       "in_kev": false
     },
@@ -310,7 +310,7 @@
       "epss": 0.4707,
       "percentile": 0.9912,
       "prev_epss": 0.14995,
-      "prev_percentile": 0.96798,
+      "prev_percentile": 0.96801,
       "delta": 0.32075,
       "in_kev": false
     },
@@ -319,7 +319,7 @@
       "epss": 0.40847,
       "percentile": 0.98985,
       "prev_epss": 0.09092,
-      "prev_percentile": 0.95422,
+      "prev_percentile": 0.95425,
       "delta": 0.31755,
       "in_kev": false
     },
@@ -328,7 +328,7 @@
       "epss": 0.46834,
       "percentile": 0.99116,
       "prev_epss": 0.1559,
-      "prev_percentile": 0.96913,
+      "prev_percentile": 0.96916,
       "delta": 0.31244,
       "in_kev": false
     },
@@ -337,7 +337,7 @@
       "epss": 0.63861,
       "percentile": 0.99424,
       "prev_epss": 0.33029,
-      "prev_percentile": 0.98398,
+      "prev_percentile": 0.98399,
       "delta": 0.30832,
       "in_kev": true
     },
@@ -346,16 +346,16 @@
       "epss": 0.40086,
       "percentile": 0.98968,
       "prev_epss": 0.09326,
-      "prev_percentile": 0.95503,
+      "prev_percentile": 0.95507,
       "delta": 0.3076,
       "in_kev": false
     },
     {
       "cve": "CVE-2026-49049",
       "epss": 0.31715,
-      "percentile": 0.98699,
+      "percentile": 0.987,
       "prev_epss": 0.00992,
-      "prev_percentile": 0.63406,
+      "prev_percentile": 0.63429,
       "delta": 0.30723,
       "in_kev": false
     },
@@ -364,7 +364,7 @@
       "epss": 0.48134,
       "percentile": 0.99141,
       "prev_epss": 0.1759,
-      "prev_percentile": 0.97214,
+      "prev_percentile": 0.97216,
       "delta": 0.30544,
       "in_kev": false
     },
@@ -373,7 +373,7 @@
       "epss": 0.44714,
       "percentile": 0.99072,
       "prev_epss": 0.14367,
-      "prev_percentile": 0.967,
+      "prev_percentile": 0.96703,
       "delta": 0.30347,
       "in_kev": true
     },
@@ -382,7 +382,7 @@
       "epss": 0.44174,
       "percentile": 0.9906,
       "prev_epss": 0.14079,
-      "prev_percentile": 0.9665,
+      "prev_percentile": 0.96653,
       "delta": 0.30095,
       "in_kev": false
     },
@@ -391,7 +391,7 @@
       "epss": 0.56235,
       "percentile": 0.99287,
       "prev_epss": 0.26166,
-      "prev_percentile": 0.98036,
+      "prev_percentile": 0.98038,
       "delta": 0.30069,
       "in_kev": false
     },
@@ -400,7 +400,7 @@
       "epss": 0.4217,
       "percentile": 0.99015,
       "prev_epss": 0.12693,
-      "prev_percentile": 0.96357,
+      "prev_percentile": 0.96359,
       "delta": 0.29477,
       "in_kev": false
     },
@@ -409,7 +409,7 @@
       "epss": 0.42569,
       "percentile": 0.99024,
       "prev_epss": 0.13139,
-      "prev_percentile": 0.96453,
+      "prev_percentile": 0.96455,
       "delta": 0.2943,
       "in_kev": false
     },
@@ -418,7 +418,7 @@
       "epss": 0.3358,
       "percentile": 0.98769,
       "prev_epss": 0.0417,
-      "prev_percentile": 0.91136,
+      "prev_percentile": 0.91144,
       "delta": 0.2941,
       "in_kev": false
     },
@@ -427,7 +427,7 @@
       "epss": 0.3552,
       "percentile": 0.98828,
       "prev_epss": 0.06392,
-      "prev_percentile": 0.93832,
+      "prev_percentile": 0.93836,
       "delta": 0.29128,
       "in_kev": true
     },
@@ -435,9 +435,9 @@
       "cve": "CVE-2026-129289",
       "epss": 0.44302,
       "percentile": 0.99063,
-      "prev_epss": 0.16138,
-      "prev_percentile": 0.97005,
-      "delta": 0.28164,
+      "prev_epss": 0.16163,
+      "prev_percentile": 0.97012,
+      "delta": 0.28139,
       "in_kev": false
     },
     {
@@ -445,17 +445,26 @@
       "epss": 0.77818,
       "percentile": 0.997,
       "prev_epss": 0.50258,
-      "prev_percentile": 0.98935,
+      "prev_percentile": 0.98936,
       "delta": 0.2756,
       "in_kev": false
     },
     {
       "cve": "CVE-2025-34101",
       "epss": 0.31867,
-      "percentile": 0.98704,
+      "percentile": 0.98705,
       "prev_epss": 0.04358,
-      "prev_percentile": 0.91469,
+      "prev_percentile": 0.91475,
       "delta": 0.27509,
+      "in_kev": false
+    },
+    {
+      "cve": "CVE-2025-34088",
+      "epss": 0.34865,
+      "percentile": 0.98808,
+      "prev_epss": 0.07389,
+      "prev_percentile": 0.9457,
+      "delta": 0.27476,
       "in_kev": false
     },
     {
@@ -463,7 +472,7 @@
       "epss": 0.54031,
       "percentile": 0.9925,
       "prev_epss": 0.26556,
-      "prev_percentile": 0.98059,
+      "prev_percentile": 0.9806,
       "delta": 0.27475,
       "in_kev": false
     },
@@ -472,7 +481,7 @@
       "epss": 0.41951,
       "percentile": 0.9901,
       "prev_epss": 0.14706,
-      "prev_percentile": 0.96754,
+      "prev_percentile": 0.96757,
       "delta": 0.27245,
       "in_kev": false
     },
@@ -481,16 +490,16 @@
       "epss": 0.3478,
       "percentile": 0.98805,
       "prev_epss": 0.07722,
-      "prev_percentile": 0.94755,
+      "prev_percentile": 0.94759,
       "delta": 0.27058,
       "in_kev": false
     },
     {
       "cve": "CVE-2026-114938",
       "epss": 0.72539,
-      "percentile": 0.99603,
+      "percentile": 0.99602,
       "prev_epss": 0.45636,
-      "prev_percentile": 0.98825,
+      "prev_percentile": 0.98826,
       "delta": 0.26903,
       "in_kev": false
     },
@@ -499,7 +508,7 @@
       "epss": 0.43305,
       "percentile": 0.99039,
       "prev_epss": 0.16514,
-      "prev_percentile": 0.9707,
+      "prev_percentile": 0.97073,
       "delta": 0.26791,
       "in_kev": false
     },
@@ -517,7 +526,7 @@
       "epss": 0.32348,
       "percentile": 0.98724,
       "prev_epss": 0.05864,
-      "prev_percentile": 0.9338,
+      "prev_percentile": 0.93385,
       "delta": 0.26484,
       "in_kev": false
     },
@@ -526,25 +535,16 @@
       "epss": 0.3449,
       "percentile": 0.98797,
       "prev_epss": 0.08453,
-      "prev_percentile": 0.95139,
+      "prev_percentile": 0.95142,
       "delta": 0.26037,
-      "in_kev": false
-    },
-    {
-      "cve": "CVE-2025-34088",
-      "epss": 0.33235,
-      "percentile": 0.98758,
-      "prev_epss": 0.07389,
-      "prev_percentile": 0.94566,
-      "delta": 0.25846,
       "in_kev": false
     },
     {
       "cve": "CVE-2026-76904",
       "epss": 0.29775,
-      "percentile": 0.98615,
+      "percentile": 0.98616,
       "prev_epss": 0.03976,
-      "prev_percentile": 0.90737,
+      "prev_percentile": 0.90744,
       "delta": 0.25799,
       "in_kev": false
     },
@@ -553,7 +553,7 @@
       "epss": 0.4991,
       "percentile": 0.99172,
       "prev_epss": 0.24118,
-      "prev_percentile": 0.97896,
+      "prev_percentile": 0.97898,
       "delta": 0.25792,
       "in_kev": false
     },
@@ -571,16 +571,16 @@
       "epss": 0.41553,
       "percentile": 0.99001,
       "prev_epss": 0.16258,
-      "prev_percentile": 0.97025,
+      "prev_percentile": 0.97028,
       "delta": 0.25295,
       "in_kev": false
     },
     {
       "cve": "CVE-2014-4688",
       "epss": 0.3169,
-      "percentile": 0.98698,
+      "percentile": 0.98699,
       "prev_epss": 0.06972,
-      "prev_percentile": 0.94277,
+      "prev_percentile": 0.94281,
       "delta": 0.24718,
       "in_kev": false
     },
@@ -589,7 +589,7 @@
       "epss": 0.47603,
       "percentile": 0.99131,
       "prev_epss": 0.22955,
-      "prev_percentile": 0.97798,
+      "prev_percentile": 0.97799,
       "delta": 0.24648,
       "in_kev": false
     },
@@ -598,7 +598,7 @@
       "epss": 0.3728,
       "percentile": 0.98882,
       "prev_epss": 0.12736,
-      "prev_percentile": 0.96366,
+      "prev_percentile": 0.96368,
       "delta": 0.24544,
       "in_kev": false
     },
@@ -607,7 +607,7 @@
       "epss": 0.42374,
       "percentile": 0.9902,
       "prev_epss": 0.18003,
-      "prev_percentile": 0.9726,
+      "prev_percentile": 0.97262,
       "delta": 0.24371,
       "in_kev": false
     },
@@ -616,7 +616,7 @@
       "epss": 0.35066,
       "percentile": 0.98814,
       "prev_epss": 0.10829,
-      "prev_percentile": 0.95961,
+      "prev_percentile": 0.95964,
       "delta": 0.24237,
       "in_kev": false
     },
@@ -625,7 +625,7 @@
       "epss": 0.26535,
       "percentile": 0.98467,
       "prev_epss": 0.02329,
-      "prev_percentile": 0.83946,
+      "prev_percentile": 0.83957,
       "delta": 0.24206,
       "in_kev": false
     },
@@ -634,7 +634,7 @@
       "epss": 0.48773,
       "percentile": 0.99155,
       "prev_epss": 0.24568,
-      "prev_percentile": 0.97928,
+      "prev_percentile": 0.97929,
       "delta": 0.24205,
       "in_kev": false
     },
@@ -643,7 +643,7 @@
       "epss": 0.42995,
       "percentile": 0.99032,
       "prev_epss": 0.18903,
-      "prev_percentile": 0.97363,
+      "prev_percentile": 0.97364,
       "delta": 0.24092,
       "in_kev": false
     },
@@ -652,16 +652,16 @@
       "epss": 0.35543,
       "percentile": 0.98829,
       "prev_epss": 0.11588,
-      "prev_percentile": 0.96142,
+      "prev_percentile": 0.96145,
       "delta": 0.23955,
       "in_kev": false
     },
     {
       "cve": "CVE-2024-8353",
       "epss": 0.56409,
-      "percentile": 0.99291,
+      "percentile": 0.9929,
       "prev_epss": 0.3263,
-      "prev_percentile": 0.98379,
+      "prev_percentile": 0.98381,
       "delta": 0.23779,
       "in_kev": false
     },
@@ -670,14 +670,14 @@
       "epss": 0.32645,
       "percentile": 0.98737,
       "prev_epss": 0.09255,
-      "prev_percentile": 0.9548,
+      "prev_percentile": 0.95484,
       "delta": 0.2339,
       "in_kev": false
     },
     {
       "cve": "CVE-2018-25031",
       "epss": 0.65579,
-      "percentile": 0.99456,
+      "percentile": 0.99455,
       "prev_epss": 0.42326,
       "prev_percentile": 0.98732,
       "delta": 0.23253,
@@ -697,7 +697,7 @@
       "epss": 0.35541,
       "percentile": 0.98829,
       "prev_epss": 0.12992,
-      "prev_percentile": 0.96425,
+      "prev_percentile": 0.96427,
       "delta": 0.22549,
       "in_kev": false
     },
@@ -706,7 +706,7 @@
       "epss": 0.55995,
       "percentile": 0.99284,
       "prev_epss": 0.33708,
-      "prev_percentile": 0.98425,
+      "prev_percentile": 0.98426,
       "delta": 0.22287,
       "in_kev": false
     },
@@ -715,7 +715,7 @@
       "epss": 0.38031,
       "percentile": 0.98905,
       "prev_epss": 0.15834,
-      "prev_percentile": 0.96956,
+      "prev_percentile": 0.96958,
       "delta": 0.22197,
       "in_kev": false
     },
@@ -731,9 +731,9 @@
     {
       "cve": "CVE-2021-34371",
       "epss": 0.35261,
-      "percentile": 0.98819,
+      "percentile": 0.9882,
       "prev_epss": 0.13386,
-      "prev_percentile": 0.96511,
+      "prev_percentile": 0.96514,
       "delta": 0.21875,
       "in_kev": false
     },
@@ -742,7 +742,7 @@
       "epss": 0.47554,
       "percentile": 0.99129,
       "prev_epss": 0.26333,
-      "prev_percentile": 0.98046,
+      "prev_percentile": 0.98048,
       "delta": 0.21221,
       "in_kev": true
     },
@@ -751,7 +751,7 @@
       "epss": 0.36874,
       "percentile": 0.9887,
       "prev_epss": 0.15993,
-      "prev_percentile": 0.96981,
+      "prev_percentile": 0.96983,
       "delta": 0.20881,
       "in_kev": false
     },
@@ -760,7 +760,7 @@
       "epss": 0.25938,
       "percentile": 0.98441,
       "prev_epss": 0.05745,
-      "prev_percentile": 0.93246,
+      "prev_percentile": 0.93251,
       "delta": 0.20193,
       "in_kev": false
     },
@@ -769,14 +769,14 @@
       "epss": 0.34503,
       "percentile": 0.98798,
       "prev_epss": 0.14321,
-      "prev_percentile": 0.96691,
+      "prev_percentile": 0.96693,
       "delta": 0.20182,
       "in_kev": false
     },
     {
       "cve": "CVE-2018-11139",
       "epss": 0.62033,
-      "percentile": 0.9939,
+      "percentile": 0.99389,
       "prev_epss": 0.42409,
       "prev_percentile": 0.98734,
       "delta": 0.19624,
@@ -785,9 +785,9 @@
     {
       "cve": "CVE-2016-0856",
       "epss": 0.36267,
-      "percentile": 0.98851,
+      "percentile": 0.98852,
       "prev_epss": 0.16655,
-      "prev_percentile": 0.97096,
+      "prev_percentile": 0.97098,
       "delta": 0.19612,
       "in_kev": false
     },
@@ -796,7 +796,7 @@
       "epss": 0.32401,
       "percentile": 0.98727,
       "prev_epss": 0.12974,
-      "prev_percentile": 0.9642,
+      "prev_percentile": 0.96423,
       "delta": 0.19427,
       "in_kev": false
     },
@@ -814,7 +814,7 @@
       "epss": 0.26617,
       "percentile": 0.98472,
       "prev_epss": 0.07403,
-      "prev_percentile": 0.94577,
+      "prev_percentile": 0.94581,
       "delta": 0.19214,
       "in_kev": false
     },
@@ -823,7 +823,7 @@
       "epss": 0.27836,
       "percentile": 0.98533,
       "prev_epss": 0.08749,
-      "prev_percentile": 0.95283,
+      "prev_percentile": 0.95285,
       "delta": 0.19087,
       "in_kev": false
     },
@@ -841,7 +841,7 @@
       "epss": 0.32605,
       "percentile": 0.98735,
       "prev_epss": 0.13805,
-      "prev_percentile": 0.96604,
+      "prev_percentile": 0.96607,
       "delta": 0.188,
       "in_kev": false
     },
@@ -850,7 +850,7 @@
       "epss": 0.21987,
       "percentile": 0.98179,
       "prev_epss": 0.03284,
-      "prev_percentile": 0.88771,
+      "prev_percentile": 0.88777,
       "delta": 0.18703,
       "in_kev": false
     },
@@ -859,7 +859,7 @@
       "epss": 0.24159,
       "percentile": 0.98333,
       "prev_epss": 0.05459,
-      "prev_percentile": 0.92934,
+      "prev_percentile": 0.92939,
       "delta": 0.187,
       "in_kev": true
     },
@@ -868,7 +868,7 @@
       "epss": 0.30069,
       "percentile": 0.98626,
       "prev_epss": 0.11376,
-      "prev_percentile": 0.96094,
+      "prev_percentile": 0.96097,
       "delta": 0.18693,
       "in_kev": false
     },
@@ -877,7 +877,7 @@
       "epss": 0.2413,
       "percentile": 0.98331,
       "prev_epss": 0.05481,
-      "prev_percentile": 0.92958,
+      "prev_percentile": 0.92963,
       "delta": 0.18649,
       "in_kev": false
     },
@@ -886,7 +886,7 @@
       "epss": 0.249,
       "percentile": 0.98382,
       "prev_epss": 0.06255,
-      "prev_percentile": 0.9373,
+      "prev_percentile": 0.93734,
       "delta": 0.18645,
       "in_kev": false
     },
@@ -895,17 +895,17 @@
       "epss": 0.38505,
       "percentile": 0.98921,
       "prev_epss": 0.19994,
-      "prev_percentile": 0.97502,
+      "prev_percentile": 0.97504,
       "delta": 0.18511,
       "in_kev": false
     },
     {
-      "cve": "CVE-2026-126714",
-      "epss": 0.316,
-      "percentile": 0.98693,
-      "prev_epss": 0.13104,
-      "prev_percentile": 0.96448,
-      "delta": 0.18496,
+      "cve": "CVE-2021-36393",
+      "epss": 0.70747,
+      "percentile": 0.99567,
+      "prev_epss": 0.52299,
+      "prev_percentile": 0.98988,
+      "delta": 0.18448,
       "in_kev": false
     }
   ],
@@ -1173,8 +1173,8 @@
       "cve": "CVE-2021-21978",
       "epss": 0.9898,
       "percentile": 0.9996,
-      "prev_epss": 0.98955,
-      "delta": 0.00025
+      "prev_epss": 0.9898,
+      "delta": 0.0
     },
     {
       "cve": "CVE-2013-0156",
