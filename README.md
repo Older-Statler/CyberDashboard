@@ -13,6 +13,7 @@ GitHub Actions (cron, every 30 min)
    -> scripts/build_snapshot.py merges them into data/latest.json
    -> scripts/fetch_ransomware_live.py refreshes data/ransomware_victims.json
    -> scripts/fetch_uk_news.py refreshes data/uk_news.json (UK cyber headlines, last 48h)
+   -> scripts/fetch_gov_blogs.py refreshes data/gov_blogs.json (latest NCSC and GOV.UK blog posts)
    -> commits them if they changed
    -> GitHub Pages serves the repo, including data/latest.json
 
@@ -125,6 +126,11 @@ A full-width, dark "ops center" layout:
   stories that mention the UK (keyword match). The page re-applies the 48h cut-off against
   the browser clock, so stale data never shows old headlines. Add or drop outlets in
   `SOURCES` in `fetch_uk_news.py`.
+- **Gov & NCSC blogs** — the tab next to UK News: the newest posts (up to 10 per blog, under
+  180 days old) from the NCSC blog and the GOV.UK blogs GDS, Technology in government,
+  Government Digital and Data, and Government Security. Has a search box and a "Cyber posts
+  only" toggle (NCSC posts always count; GOV.UK posts by keyword match). The tab stays hidden
+  until `data/gov_blogs.json` exists. Add or drop blogs in `SOURCES` in `fetch_gov_blogs.py`.
 - **Ransomware Activity** — a new section listing recent ransomware.live victim
   disclosures (group, victim, sector, country, date) — the organizational complement to
   the ransomware-tagged KEV entries: one says "this vulnerability is used by ransomware
@@ -191,10 +197,10 @@ A full-width, dark "ops center" layout:
 
   | Key | Meaning |
   |---|---|
-  | `tab=` | data-deck tab: `cisa_kev`, `ransomware_victims`, `uk_news`, `threatfox`, `urlhaus`, `malwarebazaar`, `otx`, `blocklistde`, `geo`, `watchlist` (Correlated is the default and is left out) |
+  | `tab=` | data-deck tab: `cisa_kev`, `ransomware_victims`, `uk_news`, `gov_blogs`, `threatfox`, `urlhaus`, `malwarebazaar`, `otx`, `blocklistde`, `geo`, `watchlist` (Correlated is the default and is left out) |
   | `q=` | that tab's search text (up to 200 characters) |
   | `sort=<column>:<asc\|desc>` | that table's sort, left out when it's the default |
-  | `uk=1` | UK News "UK stories only" |
+  | `uk=1` | UK News "UK stories only", or Gov & NCSC blogs "Cyber posts only" |
   | `ioc=<ip\|domain\|hash>:<value>` | open the IOC drawer on that IOC |
   | `cc=XX` | ransomware country filter |
 
@@ -277,6 +283,7 @@ scripts/
   fetch_epss_movers.py            # EPSS full daily CSVs -> biggest 7-day risers + top non-KEV
   fetch_tor_exits.py              # Tor Project bulk exit list
   fetch_uk_news.py                # UK cyber security headlines (RSS), last 48h
+  fetch_gov_blogs.py              # latest NCSC blog and GOV.UK blog posts (RSS/Atom)
   build_enrichment_views.py       # slim, current-IPs-only copies of the InternetDB/AbuseIPDB caches for the frontend
   append_trend.py                 # daily per-feed count rollup, capped at 90 entries
   build_snapshot.py               # merges data/raw/*.json -> data/latest.json

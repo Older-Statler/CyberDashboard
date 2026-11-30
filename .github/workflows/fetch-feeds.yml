@@ -72,6 +72,12 @@ jobs:
         run: python scripts/fetch_uk_news.py
         continue-on-error: true
 
+      # Latest NCSC blog and GOV.UK blog posts from public RSS/Atom feeds.
+      # Its own file, not part of latest.json.
+      - name: Fetch GOV.UK and NCSC blogs
+        run: python scripts/fetch_gov_blogs.py
+        continue-on-error: true
+
       - name: Build snapshot
         run: python scripts/build_snapshot.py
 
@@ -80,6 +86,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/latest.json data/ransomware_victims.json data/uk_news.json
+          # Only once the blogs fetcher has written it: a missing path would
+          # make `git add` fail the whole commit.
+          if [ -f data/gov_blogs.json ]; then git add data/gov_blogs.json; fi
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

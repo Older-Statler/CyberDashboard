@@ -32,11 +32,14 @@
     ransomwareTrends: null,
     rwTrendDays: 30, // Ransomware tab trends window, one of RWT_WINDOWS
     ukNews: null,
+    govBlogs: null, // data/gov_blogs.json, see "GOV.UK and NCSC blogs"
     epssMovers: null, // data/epss_movers.json, see "EPSS movers"
     torExits: null,
     torSet: new Set(), // Tor exit IPs, rebuilt once per data load (looked up for every IP)
     newsQuery: "",
     newsUkOnly: false,
+    blogsQuery: "",
+    blogsCyberOnly: false,
     tableState: {}, // feed -> { sortKey, sortDir, query, lastFiltered }
     correlated: [],
     iocIndex: new Map(), // "type|value" -> correlation entries (with source item), see buildCorrelation
@@ -256,6 +259,7 @@
       fetchJsonBestEffort("data/ransomware_trends.json"),
       fetchJsonBestEffort("data/epss_movers.json"),
       fetchJsonBestEffort("data/tor_exits.json"),
+      fetchJsonBestEffort("data/gov_blogs.json"),
       loadWorldMapSvg(),
     ]).then((results) => {
       auxReady = true;
@@ -287,7 +291,7 @@
       $("last-updated").textContent += " · loading enrichment…";
     }
 
-    const [enrichment, trends, geoSummary, epss, internetdb, abuseipdb, spamhausDrop, ransomwareVictims, ukNews, ransomwareTrends, epssMovers, torExits] =
+    const [enrichment, trends, geoSummary, epss, internetdb, abuseipdb, spamhausDrop, ransomwareVictims, ukNews, ransomwareTrends, epssMovers, torExits, govBlogs] =
       await auxPromise;
     state.enrichment = enrichment;
     state.trends = trends;
@@ -298,6 +302,7 @@
     state.spamhausDrop = spamhausDrop;
     state.ransomwareVictims = ransomwareVictims;
     state.ukNews = ukNews;
+    state.govBlogs = govBlogs && typeof govBlogs === "object" && Array.isArray(govBlogs.items) ? govBlogs : null;
     state.ransomwareTrends = ransomwareTrends;
     state.epssMovers = epssMovers && typeof epssMovers === "object" && !Array.isArray(epssMovers) ? epssMovers : null;
     state.torExits = torExits;
@@ -2603,6 +2608,7 @@
     renderRwTrends();
     updateGlobe();
     renderUkNews();
+    renderGovBlogs();
     renderEpssMoversMeta();
     renderTabCounts();
     syncTabs();
@@ -2719,13 +2725,13 @@
   // key=value pairs (percent-encoded; ":" "/" "@" "," left readable):
   //
   //   tab=<name>        data-deck tab: correlated (default, omitted), cisa_kev,
-  //                     ransomware_victims, uk_news, threatfox, urlhaus,
+  //                     ransomware_victims, uk_news, gov_blogs, threatfox, urlhaus,
   //                     malwarebazaar, otx, blocklistde, epss_movers, geo,
   //                     watchlist
-  //   q=<text>          that tab's search box (feed tables and uk_news)
+  //   q=<text>          that tab's search box (feed tables, uk_news, gov_blogs)
   //   sort=<key>:<dir>  that tab's sort column (a column key) and asc|desc;
   //                     omitted when it's the table's default sort
-  //   uk=1              uk_news only: "UK stories only"
+  //   uk=1              uk_news: "UK stories only"; gov_blogs: "Cyber posts only"
   //   ioc=<type>:<v>    open IOC drawer; type is ip, domain or hash
   //   cc=<XX>           ransomware country filter (two letters)
   //   rwt=<7|30|90>     ransomware_victims only: trends window; omitted at
@@ -2752,6 +2758,7 @@
     ["cisa_kev", "section-cisa_kev"],
     ["ransomware_victims", "section-ransomware_victims"],
     ["uk_news", "section-uk_news"],
+    ["gov_blogs", "section-gov_blogs"],
     ["threatfox", "section-threatfox"],
     ["urlhaus", "section-urlhaus"],
     ["malwarebazaar", "section-malwarebazaar"],
@@ -2829,7 +2836,7 @@
     if (tab && HASH_TABS.has(tab)) h.tab = tab;
 
     const table = hashTableFor(h.tab);
-    const searchable = (table && searchBoxFor(table)) || h.tab === "uk_news";
+    const searchable = (table && searchBoxFor(table)) || h.tab === "uk_news" || h.tab === "gov_blogs";
     // Drop a search containing control or invisible format characters
     // (zero-width space, bidi overrides): a link could otherwise fill the
     // search box with something that looks empty, or reads as another term,
@@ -2840,7 +2847,8 @@
     const sort = /^([a-z_]{1,40}):(asc|desc)$/.exec(p.get("sort") || "");
     if (table && sort && FEED_DEFS[table].columns.some((c) => c.key === sort[1])) h.sort = { key: sort[1], dir: sort[2] };
 
-    if (h.tab === "uk_news" && p.get("uk") === "1") h.uk = true;
+    // "uk=1" means "UK stories only" on the news tab and "cyber posts only" on the blogs tab.
+    if ((h.tab === "uk_news" || h.tab === "gov_blogs") && p.get("uk") === "1") h.uk = true;
 
     h.ioc = parseHashIoc(p.get("ioc"));
 
@@ -2899,6 +2907,16 @@
       if (ukOnly) ukOnly.checked = h.uk;
       state.newsUkOnly = h.uk;
       renderUkNews();
+    } else if (tabName === "gov_blogs") {
+      const search = $("blogs-search");
+      const cyberOnly = $("blogs-cyber-only");
+      if (search) {
+        search.value = h.q || "";
+        state.blogsQuery = search.value;
+      }
+      if (cyberOnly) cyberOnly.checked = h.uk;
+      state.blogsCyberOnly = h.uk;
+      renderGovBlogs();
     }
 
     if ((h.cc || null) !== state.rwCountry) setRwCountry(h.cc);
@@ -2986,6 +3004,9 @@
     } else if (tabName === "uk_news") {
       if (full && state.newsQuery) pairs.push(["q", state.newsQuery.slice(0, HASH_Q_MAX)]);
       if (state.newsUkOnly) pairs.push(["uk", "1"]);
+    } else if (tabName === "gov_blogs") {
+      if (full && state.blogsQuery) pairs.push(["q", state.blogsQuery.slice(0, HASH_Q_MAX)]);
+      if (state.blogsCyberOnly) pairs.push(["uk", "1"]);
     }
     if (tabName === "ransomware_victims" && state.rwTrendDays !== RWT_DEFAULT_WINDOW && rwTrendsModel()) {
       pairs.push(["rwt", String(state.rwTrendDays)]);
@@ -3204,6 +3225,80 @@
       ukOnly.addEventListener("change", () => {
         state.newsUkOnly = ukOnly.checked;
         renderUkNews();
+      });
+  }
+
+  // ---------- GOV.UK and NCSC blogs ----------
+  //
+  // data/gov_blogs.json: the newest posts from the NCSC blog and GOV.UK
+  // blogs (blog.gov.uk). Shown in its own tab beside "UK News". Not part of
+  // "new since last visit" tracking.
+
+  function renderGovBlogs() {
+    const section = $("section-gov_blogs");
+    if (!section) return;
+    scheduleHashSync(); // search / "cyber only" may have changed
+    // No data file yet: keep the tab hidden rather than show an empty panel.
+    section.hidden = !state.govBlogs;
+    if (!state.govBlogs) return;
+
+    const all = state.govBlogs.items.filter((i) => i && typeof i.title === "string" && typeof i.link === "string");
+    const q = state.blogsQuery.trim().toLowerCase();
+    const shown = all.filter(
+      (i) =>
+        (!state.blogsCyberOnly || i.cyber) &&
+        (!q || `${i.title} ${i.summary || ""} ${i.source || ""}`.toLowerCase().includes(q))
+    );
+
+    const sources = Array.isArray(state.govBlogs.sources) ? state.govBlogs.sources : [];
+    const failed = sources.filter((s) => s.status !== "ok").map((s) => s.name);
+    const status = $("status-gov_blogs");
+    status.className = `feed-status ${failed.length ? "pending" : "ok"}`;
+    status.textContent = failed.length ? `${failed.length} source${failed.length === 1 ? "" : "s"} down` : "ok";
+    status.title = failed.length ? `Failed: ${failed.join(", ")}` : "";
+
+    const gen = state.govBlogs.generated_at;
+    $("blogs-meta").textContent =
+      `${shown.length} of ${all.length} posts · ${sources.length} blogs · ` +
+      `synced ${gen ? relativeTime(gen) : "unknown"}`;
+
+    $("blogs-list").innerHTML = shown
+      .map((i) => {
+        const safeLink = /^https:\/\//i.test(i.link) ? i.link : "#";
+        const pub = typeof i.published === "string" ? i.published : "";
+        return `<li class="news-item">
+          <div class="news-line">
+            <span class="news-source">${escapeHtml(i.source || "")}</span>
+            ${i.cyber ? `<span class="news-uk" title="Post is about cyber security">Cyber</span>` : ""}
+            <time datetime="${escapeHtml(pub)}" title="${escapeHtml(pub)}">${escapeHtml(pub ? relativeTime(pub) : "")}</time>
+          </div>
+          <a class="news-title" href="${escapeHtml(safeLink)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.title)}</a>
+          ${i.summary ? `<p class="news-summary">${escapeHtml(i.summary)}</p>` : ""}
+        </li>`;
+      })
+      .join("");
+    const empty = $("blogs-empty");
+    empty.hidden = shown.length > 0;
+    empty.textContent = all.length
+      ? `None of the ${all.length} posts match the current search or filter. Clear the search box to see them.`
+      : "No recent blog posts.";
+
+    const count = $("tabcount-gov_blogs");
+    if (count) count.textContent = all.length ? String(all.length) : "";
+  }
+
+  function initGovBlogs() {
+    const search = $("blogs-search");
+    const cyberOnly = $("blogs-cyber-only");
+    if (search)
+      search.addEventListener("input", () => {
+        state.blogsQuery = search.value;
+        renderGovBlogs();
+      });
+    if (cyberOnly)
+      cyberOnly.addEventListener("change", () => {
+        state.blogsCyberOnly = cyberOnly.checked;
+        renderGovBlogs();
       });
   }
 
@@ -4292,6 +4387,7 @@
     initRwTrends();
     initGlobe();
     initUkNews();
+    initGovBlogs();
     initEpssMovers();
     wireSearchBoxes();
     wireExportButtons();
