@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:38:46Z",
+  "generated_at": "2026-11-30T23:13:56Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 0
+      "count": 5
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 1
+      "count": 4
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 1
+      "count": 6
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 2
+      "count": 4
     },
     {
       "name": "ITPro",
@@ -50,6 +50,142 @@
   ],
   "items": [
     {
+      "title": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
+      "link": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+      "source": "The Register",
+      "published": "2026-11-30T21:28:18Z",
+      "summary": "AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground",
+      "uk_focus": false
+    },
+    {
+      "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
+      "link": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+      "source": "The Register",
+      "published": "2026-11-30T20:32:07Z",
+      "summary": "Suspected banking malware masquerades as a security product, too",
+      "uk_focus": false
+    },
+    {
+      "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+      "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+      "source": "The Guardian",
+      "published": "2026-11-30T19:13:30Z",
+      "summary": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography Anthropic to announce it has cracked advanced data protection encryption For days, rumours have circulated that leading AI companies were sitting on a “bombshell”…",
+      "uk_focus": false
+    },
+    {
+      "title": "Anthropic to announce it has cracked advanced data protection encryption",
+      "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "source": "The Guardian",
+      "published": "2026-11-30T18:30:45Z",
+      "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure…",
+      "uk_focus": false
+    },
+    {
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-11-30T18:23:03Z",
+      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+      "uk_focus": false
+    },
+    {
+      "title": "Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network",
+      "link": "https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-11-30T16:30:00Z",
+      "summary": "Group-IB found 3089 Telegram recruitment posts, about two in five with no visible Iran link",
+      "uk_focus": false
+    },
+    {
+      "title": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+      "link": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
+      "source": "The Register",
+      "published": "2026-11-30T16:15:00Z",
+      "summary": "Moscow court exempts programmer from criminal responsibility after finding he could not understand or control his actions",
+      "uk_focus": false
+    },
+    {
+      "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+      "link": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+      "source": "The Guardian",
+      "published": "2026-11-30T15:45:27Z",
+      "summary": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud A hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the prime minister has revealed, as he said it was time to draw a…",
+      "uk_focus": false
+    },
+    {
+      "title": "Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks",
+      "link": "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-11-30T15:15:00Z",
+      "summary": "A Rhysida affiliate leverages open-source AI coding agent OpenCode when conducting cyber-attacks",
+      "uk_focus": false
+    },
+    {
+      "title": "Are defenders prepared for nation-state-level attacks?",
+      "link": "https://www.computerweekly.com/opinion/Are-defenders-prepared-for-nation-state-level-attacks",
+      "source": "Computer Weekly",
+      "published": "2026-11-30T14:51:00Z",
+      "summary": "In October 2026, MI5 revealed it was spending more on countering state threats than it did during the Cold War. The Computer Weekly Security Think Tank explores the changing nature of state-backed cyber threats.",
+      "uk_focus": false
+    },
+    {
+      "title": "RuneScape Developer Jagex Urges Password Changes After Breach",
+      "link": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-11-30T14:30:00Z",
+      "summary": "Jagex said emails, hashed passwords and authenticator token data may have been accessed",
+      "uk_focus": false
+    },
+    {
+      "title": "Norway's biggest universities resist an identity crisis made in America",
+      "link": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
+      "source": "The Register",
+      "published": "2026-11-30T14:23:43Z",
+      "summary": "NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control",
+      "uk_focus": false
+    },
+    {
+      "title": "Government warns UK may face more disruption as it confirms AI attack on DWP",
+      "link": "https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP",
+      "source": "Computer Weekly",
+      "published": "2026-11-30T14:00:00Z",
+      "summary": "UK prime minister Andy Burnham calls for new conversation and ‘real-time’ international agreements to ensure AI is used for good and risks are minimised",
+      "uk_focus": true
+    },
+    {
+      "title": "Second open source AI hacking tool pulled from distribution",
+      "link": "https://www.computerweekly.com/news/366655425/Second-open-source-AI-hacking-tool-pulled-from-distribution",
+      "source": "Computer Weekly",
+      "published": "2026-11-30T13:17:00Z",
+      "summary": "Singapore-based security firm ThreatBook has pulled its CyberStrikeAI penetration testing tool from GitHub following widespread reports of abuse.",
+      "uk_focus": false
+    },
+    {
+      "title": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
+      "link": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325",
+      "source": "The Register",
+      "published": "2026-11-30T12:52:19Z",
+      "summary": "Regulator has plenty of practice issuing penalties, rather less success collecting them overseas",
+      "uk_focus": true
+    },
+    {
+      "title": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+      "link": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-11-30T11:00:00Z",
+      "summary": "College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid",
+      "uk_focus": false
+    },
+    {
+      "title": "Boston Scientific Notifies Customers About Personal Data Breach",
+      "link": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-11-30T10:00:00Z",
+      "summary": "Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack",
+      "uk_focus": false
+    },
+    {
       "title": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
       "link": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/",
       "source": "Infosecurity Magazine",
@@ -71,22 +207,6 @@
       "source": "The Guardian",
       "published": "2026-11-29T15:47:03Z",
       "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems Cyber-attacks on UK government departments could become more frequent, a cabinet minister…",
-      "uk_focus": true
-    },
-    {
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-28T16:01:09Z",
-      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-      "uk_focus": true
-    },
-    {
-      "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-      "link": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-      "source": "The Guardian",
-      "published": "2026-11-28T10:52:00Z",
-      "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected A serious cyber incident that forced ministers to take down online benefits and pension services was “probably an attack”, the UK’s former chief technology officer has…",
       "uk_focus": true
     }
   ]
