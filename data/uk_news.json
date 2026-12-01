@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:13:56Z",
+  "generated_at": "2026-12-01T12:03:05Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,17 +10,17 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 5
+      "count": 7
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 6
+      "count": 8
     },
     {
       "name": "The Guardian",
@@ -50,6 +50,62 @@
   ],
   "items": [
     {
+      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+      "link": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+      "source": "The Register",
+      "published": "2026-12-01T11:00:00Z",
+      "summary": "Government orders three security reviews but offers no timeline for restoring online services",
+      "uk_focus": true
+    },
+    {
+      "title": "Japanese Power Generation Giant JERA Reveals Breach",
+      "link": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-01T11:00:00Z",
+      "summary": "Japanese energy company JERA has reported a breach of internal data",
+      "uk_focus": false
+    },
+    {
+      "title": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors",
+      "link": "https://www.infosecurity-magazine.com/news/experts-continue-pqc-transition/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-01T10:30:00Z",
+      "summary": "The newly formed Cryptography Incident Review Group suggests existing post-quantum standards are safe for now",
+      "uk_focus": false
+    },
+    {
+      "title": "Why data sovereignty doesn’t require ditching your SaaS apps",
+      "link": "https://www.computerweekly.com/opinion/Why-data-sovereignty-doesnt-require-ditching-your-SaaS-apps",
+      "source": "Computer Weekly",
+      "published": "2026-12-01T04:23:00Z",
+      "summary": "Replacing embedded SaaS platforms is rarely practical, but independently protecting records, metadata and identity context preserves control without an immediate cloud exit",
+      "uk_focus": false
+    },
+    {
+      "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+      "link": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+      "source": "The Register",
+      "published": "2026-12-01T04:19:46Z",
+      "summary": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards",
+      "uk_focus": false
+    },
+    {
+      "title": "Anthropic says it has cracked form of advanced data protection encryption",
+      "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "source": "The Guardian",
+      "published": "2026-12-01T00:00:21Z",
+      "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure…",
+      "uk_focus": false
+    },
+    {
+      "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+      "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+      "source": "The Guardian",
+      "published": "2026-11-30T23:48:14Z",
+      "summary": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography Anthropic says it has cracked form of advanced data protection encryption For days, rumours have circulated that leading AI companies were sitting on a…",
+      "uk_focus": false
+    },
+    {
       "title": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
       "link": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
       "source": "The Register",
@@ -63,22 +119,6 @@
       "source": "The Register",
       "published": "2026-11-30T20:32:07Z",
       "summary": "Suspected banking malware masquerades as a security product, too",
-      "uk_focus": false
-    },
-    {
-      "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
-      "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
-      "source": "The Guardian",
-      "published": "2026-11-30T19:13:30Z",
-      "summary": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography Anthropic to announce it has cracked advanced data protection encryption For days, rumours have circulated that leading AI companies were sitting on a “bombshell”…",
-      "uk_focus": false
-    },
-    {
-      "title": "Anthropic to announce it has cracked advanced data protection encryption",
-      "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-      "source": "The Guardian",
-      "published": "2026-11-30T18:30:45Z",
-      "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic will announce it has discovered a way to break a powerful form of encryption designed to be secure…",
       "uk_focus": false
     },
     {
@@ -158,7 +198,7 @@
       "link": "https://www.computerweekly.com/news/366655425/Second-open-source-AI-hacking-tool-pulled-from-distribution",
       "source": "Computer Weekly",
       "published": "2026-11-30T13:17:00Z",
-      "summary": "Singapore-based security firm ThreatBook has pulled its CyberStrikeAI penetration testing tool from GitHub following widespread reports of abuse.",
+      "summary": "Singapore-based security firm ThreatBook has pulled its CyberStrikeAI penetration testing tool from GitHub following widespread reports of abuse",
       "uk_focus": false
     },
     {
