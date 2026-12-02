@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T12:03:05Z",
+  "generated_at": "2026-12-02T10:39:27Z",
   "window_hours": 48,
   "sources": [
     {
       "name": "NCSC",
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     {
       "name": "The Register",
       "status": "ok",
-      "count": 7
+      "count": 12
     },
     {
       "name": "Computer Weekly",
@@ -20,12 +20,12 @@
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 8
+      "count": 13
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 4
+      "count": 7
     },
     {
       "name": "ITPro",
@@ -40,7 +40,7 @@
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 1
+      "count": 3
     },
     {
       "name": "Tech Monitor",
@@ -49,6 +49,182 @@
     }
   ],
   "items": [
+    {
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "source": "NCSC",
+      "published": "2026-12-02T12:00:00Z",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "uk_focus": true
+    },
+    {
+      "title": "FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis",
+      "link": "https://www.infosecurity-magazine.com/news/fca-dont-wait-crisis-before/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-02T10:30:00Z",
+      "summary": "FCA boss Nikhil Rathi has compared the threat of AI-powered cyber-attacks to that facing the UK in 1939",
+      "uk_focus": true
+    },
+    {
+      "title": "UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities",
+      "link": "https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-02T09:45:00Z",
+      "summary": "AI Security Institute test results for GPT-6 Astra should be a wake-up call for security teams, says NCSC",
+      "uk_focus": true
+    },
+    {
+      "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+      "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+      "source": "The Guardian",
+      "published": "2026-12-02T07:00:26Z",
+      "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department…",
+      "uk_focus": true
+    },
+    {
+      "title": "Could hackers take control of your car?",
+      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-02T00:49:42Z",
+      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "uk_focus": false
+    },
+    {
+      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "link": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "source": "The Register",
+      "published": "2026-12-01T23:38:28Z",
+      "summary": "Security safeguards were disabled for the test, but the models are evolving fast",
+      "uk_focus": false
+    },
+    {
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-01T19:35:47Z",
+      "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "uk_focus": false
+    },
+    {
+      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+      "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "source": "The Register",
+      "published": "2026-12-01T19:15:38Z",
+      "summary": "Uncle Sam's alert follows similar disclosures from the UK and Canada",
+      "uk_focus": true
+    },
+    {
+      "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+      "source": "The Guardian",
+      "published": "2026-12-01T18:32:33Z",
+      "summary": "Tech firms have a responsibility to protect humanity, yet their financial commitments push them to accelerate the very process that they warn could endanger it When the bosses of the two frontier AI firms, OpenAI and Anthropic, simultaneously warn that humans risk losing control…",
+      "uk_focus": false
+    },
+    {
+      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+      "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "source": "The Guardian",
+      "published": "2026-12-01T18:07:21Z",
+      "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that…",
+      "uk_focus": true
+    },
+    {
+      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+      "link": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+      "source": "The Register",
+      "published": "2026-12-01T17:23:00Z",
+      "summary": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
+      "uk_focus": true
+    },
+    {
+      "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
+      "link": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
+      "source": "The Guardian",
+      "published": "2026-12-01T17:00:06Z",
+      "summary": "Nikhil Rathi says financial sector could be at risk because public authorities and banks have delayed building proper defences The boss of the UK’s financial regulator has likened the growing threat from cyber-attacks to 1939 when MPs, including Winston Churchill, told the…",
+      "uk_focus": true
+    },
+    {
+      "title": "Highest Paid US CISOs Earn Seven Times the Median Salary",
+      "link": "https://www.infosecurity-magazine.com/news/us-ciso-salaries-drop/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-01T17:00:00Z",
+      "summary": "The average compensation for US-based CISOs was $538,000 in 2026, with discrepancies between the top and bottom earners, IANS has found",
+      "uk_focus": false
+    },
+    {
+      "title": "AWS presents a new way to rein in rogue agents",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+      "source": "The Register",
+      "published": "2026-12-01T16:30:00Z",
+      "summary": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
+      "uk_focus": false
+    },
+    {
+      "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
+      "link": "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-01T16:15:00Z",
+      "summary": "For 90 days, the FBI will provide security actions organizations can take to defend against the moist advanced AI-driven cyber-attacks",
+      "uk_focus": false
+    },
+    {
+      "title": "Cisa responding to AOF-enabled cyber attacks across the US",
+      "link": "https://www.computerweekly.com/news/366655384/Cisa-responding-to-AOF-enabled-cyber-attacks-across-the-US",
+      "source": "Computer Weekly",
+      "published": "2026-12-01T15:39:00Z",
+      "summary": "US authorities say they are seeing multiple ongoing cyber intrusions linked to autonomous offensive frameworks such as Artex",
+      "uk_focus": false
+    },
+    {
+      "title": "NVIDIA and Microsoft Develop New AI Risk Controls for Open-Weight Models",
+      "link": "https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-01T15:30:00Z",
+      "summary": "NVIDIA has launched a new open-source toolkit for assessing and managing risks in open-weight AI models",
+      "uk_focus": false
+    },
+    {
+      "title": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
+      "link": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-01T15:00:00Z",
+      "summary": "Canada detects weeks of suspected AI-enabled intrusions, confirms export controls system breach",
+      "uk_focus": false
+    },
+    {
+      "title": "New TZRat Android Malware Abuses Debugging to Stream Screens",
+      "link": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-01T14:05:00Z",
+      "summary": "New TZRat Android RAT abuses wireless debugging to stream victims' screens without consent",
+      "uk_focus": false
+    },
+    {
+      "title": "Raspberry Pi moves to daily OS images in the name of security",
+      "link": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+      "source": "The Register",
+      "published": "2026-12-01T14:02:00Z",
+      "summary": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot",
+      "uk_focus": false
+    },
+    {
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "source": "NCSC",
+      "published": "2026-12-01T12:00:00Z",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "uk_focus": true
+    },
+    {
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "source": "NCSC",
+      "published": "2026-12-01T12:00:00Z",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "uk_focus": true
+    },
     {
       "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
       "link": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
@@ -216,38 +392,6 @@
       "published": "2026-11-30T11:00:00Z",
       "summary": "College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid",
       "uk_focus": false
-    },
-    {
-      "title": "Boston Scientific Notifies Customers About Personal Data Breach",
-      "link": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-11-30T10:00:00Z",
-      "summary": "Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack",
-      "uk_focus": false
-    },
-    {
-      "title": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
-      "link": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-11-30T09:20:00Z",
-      "summary": "New Balance Japan reveals supply chain breach affecting 3.7 million records",
-      "uk_focus": false
-    },
-    {
-      "title": "Governing agentic AI, now and in the future",
-      "link": "https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future",
-      "source": "Computer Weekly",
-      "published": "2026-11-30T04:00:00Z",
-      "summary": "As AI capabilities advance toward greater autonomy, we examine the near-, medium- and long-term priorities for agentic AI governance as IT teams roll out these systems across their organisations",
-      "uk_focus": false
-    },
-    {
-      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-      "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-      "source": "The Guardian",
-      "published": "2026-11-29T15:47:03Z",
-      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems Cyber-attacks on UK government departments could become more frequent, a cabinet minister…",
-      "uk_focus": true
     }
   ]
 }
