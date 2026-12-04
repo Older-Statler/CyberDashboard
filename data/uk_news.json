@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-04T08:21:23Z",
+  "generated_at": "2026-12-04T17:18:46Z",
   "window_hours": 48,
   "sources": [
     {
       "name": "NCSC",
       "status": "ok",
-      "count": 3
+      "count": 1
     },
     {
       "name": "The Register",
       "status": "ok",
-      "count": 14
+      "count": 19
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 12
+      "count": 10
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "ITPro",
@@ -40,7 +40,7 @@
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 4
+      "count": 2
     },
     {
       "name": "Tech Monitor",
@@ -49,6 +49,94 @@
     }
   ],
   "items": [
+    {
+      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+      "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+      "source": "The Register",
+      "published": "2026-12-04T17:02:00Z",
+      "summary": "Three-month deadline set to raise resilience of web infrastructure",
+      "uk_focus": false
+    },
+    {
+      "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+      "source": "The Guardian",
+      "published": "2026-12-04T16:45:03Z",
+      "summary": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity As marketing strategies go, it’s certainly bold. This week, yet another tech boss decided the best way to sell his product was to make an…",
+      "uk_focus": false
+    },
+    {
+      "title": "DoorDash Hit by AI Attack, Customer Data Breached",
+      "link": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-04T15:00:00Z",
+      "summary": "Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access",
+      "uk_focus": false
+    },
+    {
+      "title": "AI-wielding crooks help themselves to DoorDash user data",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+      "source": "The Register",
+      "published": "2026-12-04T14:46:00Z",
+      "summary": "Delivery giant turns the same technology against intruders, but won't say how many people were affected",
+      "uk_focus": false
+    },
+    {
+      "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+      "link": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-04T14:10:00Z",
+      "summary": "One year after EchoLeak, Cato Networks researchers discovered three new zero-click flaws in M365 Copilot, dubbed ‘ReLeak’",
+      "uk_focus": false
+    },
+    {
+      "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+      "link": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+      "source": "The Register",
+      "published": "2026-12-04T14:01:00Z",
+      "summary": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments",
+      "uk_focus": false
+    },
+    {
+      "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+      "link": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
+      "source": "The Register",
+      "published": "2026-12-04T12:29:00Z",
+      "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions",
+      "uk_focus": false
+    },
+    {
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
+      "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "source": "The Register",
+      "published": "2026-12-04T11:44:00Z",
+      "summary": "Free ebook library says it fixed the damage in three days, but is still waiting for its university host to give it the all-clear",
+      "uk_focus": false
+    },
+    {
+      "title": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
+      "link": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-04T11:00:00Z",
+      "summary": "Woolworths Group disclosed a cyber incident on December 4, warning customers that personal details and rewards points balances may have been breached",
+      "uk_focus": false
+    },
+    {
+      "title": "ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program",
+      "link": "https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-04T10:10:00Z",
+      "summary": "ENISA will now be co-responsible for the governance, coordination and operational oversight of the CVE program",
+      "uk_focus": false
+    },
+    {
+      "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+      "link": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
+      "source": "The Register",
+      "published": "2026-12-04T08:45:00Z",
+      "summary": "'This is a strategic call to arms. It is not a tactical emergency'",
+      "uk_focus": false
+    },
     {
       "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
       "link": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
@@ -150,7 +238,7 @@
       "link": "https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces",
       "source": "Computer Weekly",
       "published": "2026-12-03T14:24:00Z",
-      "summary": "The UK government is moving ahead with plans to institute a ransomware payment ban covering public sector bodies, but the debate over whether it will be effective is as intense as ever.",
+      "summary": "The UK government is moving ahead with plans to institute a ransomware payment ban covering public sector bodies, but the debate over whether it will be effective is as intense as ever",
       "uk_focus": true
     },
     {
@@ -158,7 +246,7 @@
       "link": "https://www.computerweekly.com/news/366655660/AI-discoveries-pose-national-security-threat-to-encryption-says-NCSC",
       "source": "Computer Weekly",
       "published": "2026-12-03T14:21:00Z",
-      "summary": "Breakthroughs in AI pose national security risk to encryption techniques and deadlines to upgrade to advanced post quantum cryptogram by 2031 can no longer be viewed as optional",
+      "summary": "Breakthroughs in AI pose national security risk to encryption techniques and deadlines to upgrade to advanced post-quantum cryptography by 2031 can no longer be viewed as optional",
       "uk_focus": true
     },
     {
@@ -279,118 +367,6 @@
       "source": "The Register",
       "published": "2026-12-02T19:30:00Z",
       "summary": "Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches",
-      "uk_focus": false
-    },
-    {
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T17:43:28Z",
-      "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
-      "uk_focus": false
-    },
-    {
-      "title": "You're scaling content. But can you scale trust?",
-      "link": "https://www.theregister.com/security/2026/12/02/sponsored-youre-scaling-content-but-can-you-scale-trust/5312132",
-      "source": "The Register",
-      "published": "2026-12-02T16:00:00Z",
-      "summary": "SPONSORED FEATURE: Your logo is now available to anyone with a prompt box",
-      "uk_focus": false
-    },
-    {
-      "title": "DevGating PyPI Malware Hides Until it Reaches Developers",
-      "link": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-02T16:00:00Z",
-      "summary": "PyPI malware campaign hides its payload until a developer's own dependencies unlock it",
-      "uk_focus": false
-    },
-    {
-      "title": "Canada Says Export Permit Breach Affected 125,000 Documents",
-      "link": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-02T15:00:00Z",
-      "summary": "Canada says about 4,600 individuals or organizations were affected by its export system breach",
-      "uk_focus": false
-    },
-    {
-      "title": "Did Anthropic just break encryption? – podcast",
-      "link": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
-      "source": "The Guardian",
-      "published": "2026-12-02T14:18:23Z",
-      "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and…",
-      "uk_focus": false
-    },
-    {
-      "title": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes",
-      "link": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-02T13:15:00Z",
-      "summary": "Microsoft assessed that the AOF CyberStrikeAI sped up the operation and allowed attackers to adapt quickly during an attack on an Internet Service Provider",
-      "uk_focus": false
-    },
-    {
-      "title": "Universal Credit back online six days after cyber attack hit DWP",
-      "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T13:10:16Z",
-      "summary": "Millions of people lost access to online services following the cyber attack.",
-      "uk_focus": false
-    },
-    {
-      "title": "Universal credit online platform available again after DWP hack",
-      "link": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
-      "source": "The Guardian",
-      "published": "2026-12-02T12:46:52Z",
-      "summary": "Other affected benefits and welfare services including pensions remain offline after AI-enabled cyber-attack UK politics live – latest updates A key part of the UK’s benefits system is up and running again, six days after an AI-enabled hack that disrupted online access for…",
-      "uk_focus": true
-    },
-    {
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-      "source": "NCSC",
-      "published": "2026-12-02T12:00:00Z",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "uk_focus": true
-    },
-    {
-      "title": "Outsourced IT? Make Cyber Essentials easier",
-      "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-      "source": "NCSC",
-      "published": "2026-12-02T12:00:00Z",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "uk_focus": true
-    },
-    {
-      "title": "Google Adds New Security Features to Android Advanced Protection",
-      "link": "https://www.infosecurity-magazine.com/news/google-updates-android-advanced/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-02T12:00:00Z",
-      "summary": "Google has also enabled organizations to enforce Advanced Protection across managed Android devices through enterprise security policies",
-      "uk_focus": false
-    },
-    {
-      "title": "FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis",
-      "link": "https://www.infosecurity-magazine.com/news/fca-dont-wait-crisis-before/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-02T10:30:00Z",
-      "summary": "FCA boss Nikhil Rathi has compared the threat of AI-powered cyber-attacks to that facing the UK in 1939",
-      "uk_focus": true
-    },
-    {
-      "title": "UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities",
-      "link": "https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-02T09:45:00Z",
-      "summary": "AI Security Institute test results for GPT-6 Astra should be a wake-up call for security teams, says NCSC",
-      "uk_focus": true
-    },
-    {
-      "title": "How much autonomy should you give an AI agent?",
-      "link": "https://www.computerweekly.com/opinion/How-much-autonomy-should-you-give-an-AI-agent",
-      "source": "Computer Weekly",
-      "published": "2026-12-02T08:49:00Z",
-      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
       "uk_focus": false
     }
   ]
