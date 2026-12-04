@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:12:48Z",
+  "generated_at": "2026-12-04T08:21:23Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 11
+      "count": 14
     },
     {
       "name": "Computer Weekly",
@@ -20,12 +20,12 @@
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 15
+      "count": 12
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 7
+      "count": 4
     },
     {
       "name": "ITPro",
@@ -35,12 +35,12 @@
     {
       "name": "Graham Cluley",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Tech Monitor",
@@ -50,11 +50,131 @@
   ],
   "items": [
     {
-      "title": "Cyber security and quantum warning - how worried should we be?",
+      "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+      "source": "The Register",
+      "published": "2026-12-04T07:03:00Z",
+      "summary": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
+      "uk_focus": false
+    },
+    {
+      "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+      "source": "The Register",
+      "published": "2026-12-03T22:51:23Z",
+      "summary": "No organization can live like this, making AI regulation imperative",
+      "uk_focus": false
+    },
+    {
+      "title": "Nvidia ransomed again, crew claims execs didn’t care",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+      "source": "The Register",
+      "published": "2026-12-03T20:07:51Z",
+      "summary": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
+      "uk_focus": false
+    },
+    {
+      "title": "Socket polishes RubyGems to make packages nearly flawless",
+      "link": "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
+      "source": "The Register",
+      "published": "2026-12-03T19:08:49Z",
+      "summary": "Not every flaw can be fixed, and not every fix is free",
+      "uk_focus": false
+    },
+    {
+      "title": "What is the threat to online security and how worried should we be?",
       "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-03T12:48:28Z",
+      "published": "2026-12-03T17:33:59Z",
       "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "uk_focus": false
+    },
+    {
+      "title": "Lunex Stealer Targets European Hospitality With New Script Chain",
+      "link": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-03T17:00:00Z",
+      "summary": "ThreatDown finds Lunex Stealer swapping MSI installers for a five-stage script chain",
+      "uk_focus": false
+    },
+    {
+      "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+      "link": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+      "source": "The Register",
+      "published": "2026-12-03T16:33:38Z",
+      "summary": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
+      "uk_focus": true
+    },
+    {
+      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+      "link": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+      "source": "The Register",
+      "published": "2026-12-03T16:30:00Z",
+      "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
+      "uk_focus": false
+    },
+    {
+      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+      "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "source": "The Guardian",
+      "published": "2026-12-03T16:23:58Z",
+      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with…",
+      "uk_focus": false
+    },
+    {
+      "title": "What are the concerns about encryption and what secrets are at stake?",
+      "link": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+      "source": "The Guardian",
+      "published": "2026-12-03T16:05:57Z",
+      "summary": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know US tech companies and security agencies on both sides of the Atlantic have urged organisations to adopt stronger standards of encryption amid concerns that AI advances are…",
+      "uk_focus": false
+    },
+    {
+      "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
+      "link": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/",
+      "source": "Graham Cluley",
+      "published": "2026-12-03T15:36:31Z",
+      "summary": "RSA cracked! The internet broken! The end of days! Even Elon Musk was spreading the rumours over the Thanksgiving weekend. The truth turned out to be a lot stranger. The attack would need a quantum computer so big there may not be enough matter in the universe to build it. Paul…",
+      "uk_focus": false
+    },
+    {
+      "title": "UK tells public services to stop paying the ransomware racket",
+      "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+      "source": "The Register",
+      "published": "2026-12-03T14:44:00Z",
+      "summary": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
+      "uk_focus": true
+    },
+    {
+      "title": "UK public sector ransomware payment ban resurfaces",
+      "link": "https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces",
+      "source": "Computer Weekly",
+      "published": "2026-12-03T14:24:00Z",
+      "summary": "The UK government is moving ahead with plans to institute a ransomware payment ban covering public sector bodies, but the debate over whether it will be effective is as intense as ever.",
+      "uk_focus": true
+    },
+    {
+      "title": "AI discoveries pose national security threat to encryption, says NCSC",
+      "link": "https://www.computerweekly.com/news/366655660/AI-discoveries-pose-national-security-threat-to-encryption-says-NCSC",
+      "source": "Computer Weekly",
+      "published": "2026-12-03T14:21:00Z",
+      "summary": "Breakthroughs in AI pose national security risk to encryption techniques and deadlines to upgrade to advanced post quantum cryptogram by 2031 can no longer be viewed as optional",
+      "uk_focus": true
+    },
+    {
+      "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+      "source": "The Register",
+      "published": "2026-12-03T14:01:00Z",
+      "summary": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
+      "uk_focus": false
+    },
+    {
+      "title": "Ransomware Attacks Hit Record Monthly High in November",
+      "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-03T14:00:00Z",
+      "summary": "Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increase from October, with N0n emerging as the most active group",
       "uk_focus": false
     },
     {
@@ -96,14 +216,6 @@
       "published": "2026-12-03T10:00:00Z",
       "summary": "Ofcom is set to enforce rules on fraudulent online advertising from 2027",
       "uk_focus": true
-    },
-    {
-      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-      "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-      "source": "The Guardian",
-      "published": "2026-12-03T09:59:37Z",
-      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as…",
-      "uk_focus": false
     },
     {
       "title": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
@@ -234,19 +346,19 @@
       "uk_focus": true
     },
     {
-      "title": "Outsourced IT? Make Cyber Essentials easier",
-      "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-      "source": "NCSC",
-      "published": "2026-12-02T12:00:00Z",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "uk_focus": true
-    },
-    {
       "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "source": "NCSC",
       "published": "2026-12-02T12:00:00Z",
       "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "uk_focus": true
+    },
+    {
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "source": "NCSC",
+      "published": "2026-12-02T12:00:00Z",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
       "uk_focus": true
     },
     {
@@ -279,142 +391,6 @@
       "source": "Computer Weekly",
       "published": "2026-12-02T08:49:00Z",
       "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
-      "uk_focus": false
-    },
-    {
-      "title": "Data dive: Mapping UK nuclear’s hyperscaler dependence",
-      "link": "https://www.computerweekly.com/news/366655482/Data-dive-Mapping-UK-nuclears-hyperscale-dependence",
-      "source": "Computer Weekly",
-      "published": "2026-12-02T07:30:00Z",
-      "summary": "Microsoft accounts for 62% of supplier links in the domains of 53 UK nuclear bodies. A third of the civil estate has no email anti-spoofing, and contractors are more dependent",
-      "uk_focus": true
-    },
-    {
-      "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
-      "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
-      "source": "The Guardian",
-      "published": "2026-12-02T07:00:26Z",
-      "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department…",
-      "uk_focus": true
-    },
-    {
-      "title": "Could hackers take control of your car?",
-      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T00:49:42Z",
-      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "uk_focus": false
-    },
-    {
-      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
-      "link": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-      "source": "The Register",
-      "published": "2026-12-01T23:38:28Z",
-      "summary": "Security safeguards were disabled for the test, but the models are evolving fast",
-      "uk_focus": false
-    },
-    {
-      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
-      "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-      "source": "The Register",
-      "published": "2026-12-01T19:15:38Z",
-      "summary": "Uncle Sam's alert follows similar disclosures from the UK and Canada",
-      "uk_focus": true
-    },
-    {
-      "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
-      "source": "The Guardian",
-      "published": "2026-12-01T18:32:33Z",
-      "summary": "Tech firms have a responsibility to protect humanity, yet their financial commitments push them to accelerate the very process that they warn could endanger it When the bosses of the two frontier AI firms, OpenAI and Anthropic, simultaneously warn that humans risk losing control…",
-      "uk_focus": false
-    },
-    {
-      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
-      "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
-      "source": "The Guardian",
-      "published": "2026-12-01T18:07:21Z",
-      "summary": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI’s frontier model has cracked the most difficult cyber-challenge ever set by the UK’s AI Security Institute (AISI), taking just over five hours to solve a problem that…",
-      "uk_focus": true
-    },
-    {
-      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
-      "link": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-      "source": "The Register",
-      "published": "2026-12-01T17:23:00Z",
-      "summary": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
-      "uk_focus": true
-    },
-    {
-      "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
-      "link": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
-      "source": "The Guardian",
-      "published": "2026-12-01T17:00:06Z",
-      "summary": "Nikhil Rathi says financial sector could be at risk because public authorities and banks have delayed building proper defences The boss of the UK’s financial regulator has likened the growing threat from cyber-attacks to 1939 when MPs, including Winston Churchill, told the…",
-      "uk_focus": true
-    },
-    {
-      "title": "Highest Paid US CISOs Earn Seven Times the Median Salary",
-      "link": "https://www.infosecurity-magazine.com/news/us-ciso-salaries-drop/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-01T17:00:00Z",
-      "summary": "The average compensation for US-based CISOs was $538,000 in 2026, with discrepancies between the top and bottom earners, IANS has found",
-      "uk_focus": false
-    },
-    {
-      "title": "AWS presents a new way to rein in rogue agents",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-      "source": "The Register",
-      "published": "2026-12-01T16:30:00Z",
-      "summary": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
-      "uk_focus": false
-    },
-    {
-      "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
-      "link": "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-01T16:15:00Z",
-      "summary": "For 90 days, the FBI will provide security actions organizations can take to defend against the moist advanced AI-driven cyber-attacks",
-      "uk_focus": false
-    },
-    {
-      "title": "Cisa responding to AOF-enabled cyber attacks across the US",
-      "link": "https://www.computerweekly.com/news/366655384/Cisa-responding-to-AOF-enabled-cyber-attacks-across-the-US",
-      "source": "Computer Weekly",
-      "published": "2026-12-01T15:39:00Z",
-      "summary": "US authorities say they are seeing multiple ongoing cyber intrusions linked to autonomous offensive frameworks such as Artex",
-      "uk_focus": false
-    },
-    {
-      "title": "NVIDIA and Microsoft Develop New AI Risk Controls for Open-Weight Models",
-      "link": "https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-01T15:30:00Z",
-      "summary": "NVIDIA has launched a new open-source toolkit for assessing and managing risks in open-weight AI models",
-      "uk_focus": false
-    },
-    {
-      "title": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
-      "link": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-01T15:00:00Z",
-      "summary": "Canada detects weeks of suspected AI-enabled intrusions, confirms export controls system breach",
-      "uk_focus": false
-    },
-    {
-      "title": "New TZRat Android Malware Abuses Debugging to Stream Screens",
-      "link": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-01T14:05:00Z",
-      "summary": "New TZRat Android RAT abuses wireless debugging to stream victims' screens without consent",
-      "uk_focus": false
-    },
-    {
-      "title": "Raspberry Pi moves to daily OS images in the name of security",
-      "link": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
-      "source": "The Register",
-      "published": "2026-12-01T14:02:00Z",
-      "summary": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot",
       "uk_focus": false
     }
   ]
