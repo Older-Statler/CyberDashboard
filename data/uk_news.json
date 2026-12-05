@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-05T07:26:26Z",
+  "generated_at": "2026-12-05T16:30:46Z",
   "window_hours": 48,
   "sources": [
     {
       "name": "NCSC",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "The Register",
       "status": "ok",
-      "count": 16
+      "count": 12
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 2
+      "count": 0
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 10
+      "count": 5
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 3
+      "count": 1
     },
     {
       "name": "ITPro",
@@ -49,6 +49,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
+      "source": "Graham Cluley",
+      "published": "2026-12-05T12:11:20Z",
+      "summary": "Hackers have stolen names, dates of birth, addresses and more from a Woolworths database holding up to 14 million Everyday Rewards members' details. Read more in my article on the Hot for Security blog.",
+      "uk_focus": false
+    },
     {
       "title": "Attackers batter open source medical record system a day after bugs disclosed",
       "link": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
@@ -200,126 +208,6 @@
       "published": "2026-12-03T16:33:38Z",
       "summary": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
       "uk_focus": true
-    },
-    {
-      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-      "link": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-      "source": "The Register",
-      "published": "2026-12-03T16:30:00Z",
-      "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
-      "uk_focus": false
-    },
-    {
-      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-      "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-      "source": "The Guardian",
-      "published": "2026-12-03T16:23:58Z",
-      "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with…",
-      "uk_focus": false
-    },
-    {
-      "title": "What are the concerns about encryption and what secrets are at stake?",
-      "link": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
-      "source": "The Guardian",
-      "published": "2026-12-03T16:05:57Z",
-      "summary": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know US tech companies and security agencies on both sides of the Atlantic have urged organisations to adopt stronger standards of encryption amid concerns that AI advances are…",
-      "uk_focus": false
-    },
-    {
-      "title": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
-      "link": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/",
-      "source": "Graham Cluley",
-      "published": "2026-12-03T15:36:31Z",
-      "summary": "RSA cracked! The internet broken! The end of days! Even Elon Musk was spreading the rumours over the Thanksgiving weekend. The truth turned out to be a lot stranger. The attack would need a quantum computer so big there may not be enough matter in the universe to build it. Paul…",
-      "uk_focus": false
-    },
-    {
-      "title": "UK tells public services to stop paying the ransomware racket",
-      "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
-      "source": "The Register",
-      "published": "2026-12-03T14:44:00Z",
-      "summary": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
-      "uk_focus": true
-    },
-    {
-      "title": "UK public sector ransomware payment ban resurfaces",
-      "link": "https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces",
-      "source": "Computer Weekly",
-      "published": "2026-12-03T14:24:00Z",
-      "summary": "The UK government is moving ahead with plans to institute a ransomware payment ban covering public sector bodies, but the debate over whether it will be effective is as intense as ever",
-      "uk_focus": true
-    },
-    {
-      "title": "AI discoveries pose national security threat to encryption, says NCSC",
-      "link": "https://www.computerweekly.com/news/366655660/AI-discoveries-pose-national-security-threat-to-encryption-says-NCSC",
-      "source": "Computer Weekly",
-      "published": "2026-12-03T14:21:00Z",
-      "summary": "Breakthroughs in AI pose national security risk to encryption techniques and deadlines to upgrade to advanced post-quantum cryptography by 2031 can no longer be viewed as optional",
-      "uk_focus": true
-    },
-    {
-      "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
-      "source": "The Register",
-      "published": "2026-12-03T14:01:00Z",
-      "summary": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
-      "uk_focus": false
-    },
-    {
-      "title": "Ransomware Attacks Hit Record Monthly High in November",
-      "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-03T14:00:00Z",
-      "summary": "Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increase from October, with N0n emerging as the most active group",
-      "uk_focus": false
-    },
-    {
-      "title": "Cryptographic agility: part of your PQC migration",
-      "link": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
-      "source": "NCSC",
-      "published": "2026-12-03T12:00:00Z",
-      "summary": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
-      "uk_focus": true
-    },
-    {
-      "title": "UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms",
-      "link": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-03T11:30:00Z",
-      "summary": "Public bodies and CNI face a ransom payment ban, while medium and large firms must report attacks",
-      "uk_focus": true
-    },
-    {
-      "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
-      "link": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-03T10:45:00Z",
-      "summary": "An attacker targeted Perplexity’s infrastructure using Cairn, an AI-driven offensive tool",
-      "uk_focus": false
-    },
-    {
-      "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
-      "link": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
-      "source": "The Register",
-      "published": "2026-12-03T10:30:00Z",
-      "summary": "The company lost millions of dollars",
-      "uk_focus": false
-    },
-    {
-      "title": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
-      "link": "https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-03T10:00:00Z",
-      "summary": "Ofcom is set to enforce rules on fraudulent online advertising from 2027",
-      "uk_focus": true
-    },
-    {
-      "title": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
-      "link": "https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-03T09:00:00Z",
-      "summary": "The NSA urges national security system providers to accelerate their PQC plans",
-      "uk_focus": false
     }
   ]
 }
