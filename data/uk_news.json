@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:47:55Z",
+  "generated_at": "2026-12-07T12:57:03Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,17 +10,17 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     {
       "name": "The Guardian",
@@ -34,9 +34,8 @@
     },
     {
       "name": "Graham Cluley",
-      "status": "error",
-      "count": 0,
-      "error": "mismatched tag: line 51, column 2"
+      "status": "ok",
+      "count": 0
     },
     {
       "name": "BBC News",
@@ -49,5 +48,62 @@
       "count": 0
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
+      "link": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
+      "source": "The Register",
+      "published": "2026-12-07T11:45:00Z",
+      "summary": "But, hey, it's never too early to start moving to better encryption",
+      "uk_focus": false
+    },
+    {
+      "title": "Reddit Withdraws Appeal Over £14.5m Data Privacy Fine",
+      "link": "https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-07T10:45:00Z",
+      "summary": "Reddit has withdrawn its appeal against a £14.5m ICO fine after regulators found the platform failed to lawfully process children’s personal data and verify users' age",
+      "uk_focus": true
+    },
+    {
+      "title": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
+      "link": "https://www.infosecurity-magazine.com/news/microsoft-exchange-server/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-07T10:45:00Z",
+      "summary": "A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release",
+      "uk_focus": false
+    },
+    {
+      "title": "MI6 Boss Warns of “Complex Cyber Disruption Ahead”",
+      "link": "https://www.infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-07T10:00:00Z",
+      "summary": "Secret Intelligence Service chief Blaise Metreweli wants AI vendors to invest more in defensive planning",
+      "uk_focus": false
+    },
+    {
+      "title": "Why DSAR readiness is really a test of your data governance",
+      "link": "https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance",
+      "source": "Computer Weekly",
+      "published": "2026-12-07T06:14:00Z",
+      "summary": "Meeting one-month subject access deadlines across scattered systems takes clear ROPAs, targeted search and disciplined redaction to avoid breaches, ICO complaints and reputational harm",
+      "uk_focus": true
+    },
+    {
+      "title": "Gartner: Why CISOs must take ownership of AI access management",
+      "link": "https://www.computerweekly.com/feature/Gartner-Why-CISOs-must-take-ownership-of-AI-access-management",
+      "source": "Computer Weekly",
+      "published": "2026-12-07T04:00:00Z",
+      "summary": "Identity is no longer simply a way to manage employee logins – it is a key component of securing distributed systems",
+      "uk_focus": false
+    },
+    {
+      "title": "AI is killing bug bounties. What does this mean for open source?",
+      "link": "https://www.computerweekly.com/opinion/AI-is-killing-bug-bounties-What-does-this-mean-for-open-source",
+      "source": "Computer Weekly",
+      "published": "2026-12-06T12:25:00Z",
+      "summary": "Pressure from AI will kill bug bounty programmes. CISOs, should redirect their but bounty budgets towards getting security fixes into production faster",
+      "uk_focus": false
+    }
+  ]
 }
