@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:13:29Z",
+  "generated_at": "2026-12-07T02:47:55Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Computer Weekly",
@@ -34,8 +34,9 @@
     },
     {
       "name": "Graham Cluley",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "error": "mismatched tag: line 51, column 2"
     },
     {
       "name": "BBC News",
@@ -48,22 +49,5 @@
       "count": 0
     }
   ],
-  "items": [
-    {
-      "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
-      "source": "Graham Cluley",
-      "published": "2026-12-05T12:11:20Z",
-      "summary": "Hackers have stolen names, dates of birth, addresses and more from a Woolworths database holding up to 14 million Everyday Rewards members' details. Read more in my article on the Hot for Security blog.",
-      "uk_focus": false
-    },
-    {
-      "title": "Attackers batter open source medical record system a day after bugs disclosed",
-      "link": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
-      "source": "The Register",
-      "published": "2026-12-04T21:50:23Z",
-      "summary": "If you use OpenEMR, update to the latest fixed version ASAP",
-      "uk_focus": false
-    }
-  ]
+  "items": []
 }
