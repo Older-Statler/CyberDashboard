@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:57:03Z",
+  "generated_at": "2026-12-08T02:52:33Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 1
+      "count": 11
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 3
+      "count": 6
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 3
+      "count": 5
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "ITPro",
@@ -50,11 +50,139 @@
   ],
   "items": [
     {
+      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+      "link": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+      "source": "The Register",
+      "published": "2026-12-08T01:44:54Z",
+      "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
+      "uk_focus": false
+    },
+    {
+      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+      "link": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+      "source": "The Register",
+      "published": "2026-12-07T22:38:15Z",
+      "summary": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
+      "uk_focus": false
+    },
+    {
+      "title": "Google pays $75K bounty for executing code in feedback forms",
+      "link": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+      "source": "The Register",
+      "published": "2026-12-07T20:03:00Z",
+      "summary": "Better to cough up a hefty bounty than deal with the fallout from an exploited flaw",
+      "uk_focus": false
+    },
+    {
+      "title": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
+      "link": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
+      "source": "The Register",
+      "published": "2026-12-07T19:30:00Z",
+      "summary": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU",
+      "uk_focus": false
+    },
+    {
+      "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+      "link": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+      "source": "The Register",
+      "published": "2026-12-07T19:02:00Z",
+      "summary": "Race to patch before attackers develop exploits is on",
+      "uk_focus": false
+    },
+    {
+      "title": "DoorDash data haul tops 273M email addresses",
+      "link": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+      "source": "The Register",
+      "published": "2026-12-07T17:42:00Z",
+      "summary": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances",
+      "uk_focus": false
+    },
+    {
+      "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+      "link": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+      "source": "The Register",
+      "published": "2026-12-07T16:15:00Z",
+      "summary": "Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected",
+      "uk_focus": false
+    },
+    {
+      "title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+      "link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-07T16:04:00Z",
+      "summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
+      "uk_focus": false
+    },
+    {
+      "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+      "link": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
+      "source": "The Register",
+      "published": "2026-12-07T16:00:00Z",
+      "summary": "SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve",
+      "uk_focus": false
+    },
+    {
+      "title": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
+      "link": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-07T15:00:00Z",
+      "summary": "OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256",
+      "uk_focus": false
+    },
+    {
+      "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+      "link": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+      "source": "The Register",
+      "published": "2026-12-07T14:45:00Z",
+      "summary": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
+      "uk_focus": false
+    },
+    {
+      "title": "AI is raising concerns over digital security: tell us how you are responding",
+      "link": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
+      "source": "The Guardian",
+      "published": "2026-12-07T13:16:42Z",
+      "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and…",
+      "uk_focus": false
+    },
+    {
+      "title": "LG battery biz pulls plug on factories worldwide after cyberattack",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+      "source": "The Register",
+      "published": "2026-12-07T13:15:00Z",
+      "summary": "Tesla and GM supplier scrambles to restore production as wider LG Group investigates suspected intrusion",
+      "uk_focus": false
+    },
+    {
+      "title": "Defenders brace for final Patch Tuesday of 2026",
+      "link": "https://www.computerweekly.com/news/366655704/Defenders-brace-for-final-Patch-Tuesday-of-2026",
+      "source": "Computer Weekly",
+      "published": "2026-12-07T12:58:00Z",
+      "summary": "Defenders face another late night on the last Patch Tuesday of 2026. Are updates containing over 1,000 flaws now just par for the course?",
+      "uk_focus": false
+    },
+    {
+      "title": "HSBC CIO’s orders to tech staff normal at this time of year, but message hints at ‘turning point’",
+      "link": "https://www.computerweekly.com/news/366655400/HSBC-CIOs-orders-to-tech-staff-normal-at-this-time-of-year-but-message-hints-at-turning-point",
+      "source": "Computer Weekly",
+      "published": "2026-12-07T11:55:00Z",
+      "summary": "Bank takes precautions in lead-up to the end of the year as warnings over artificial intelligence grow louder",
+      "uk_focus": false
+    },
+    {
       "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
       "link": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
       "source": "The Register",
       "published": "2026-12-07T11:45:00Z",
       "summary": "But, hey, it's never too early to start moving to better encryption",
+      "uk_focus": false
+    },
+    {
+      "title": "Trusting agentic AI starts with understanding what you're giving it",
+      "link": "https://www.computerweekly.com/opinion/Trusting-agentic-AI-starts-with-understanding-what-youre-giving-it",
+      "source": "Computer Weekly",
+      "published": "2026-12-07T11:08:00Z",
+      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
       "uk_focus": false
     },
     {
