@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:07:05Z",
+  "generated_at": "2026-12-09T00:38:56Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 12
+      "count": 15
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 6
+      "count": 8
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 9
+      "count": 11
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "ITPro",
@@ -35,12 +35,12 @@
     {
       "name": "Graham Cluley",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Tech Monitor",
@@ -49,6 +49,78 @@
     }
   ],
   "items": [
+    {
+      "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-09T00:33:11Z",
+      "summary": "Days earlier, the grocer's database containing customer details had also been breached.",
+      "uk_focus": false
+    },
+    {
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+      "source": "The Guardian",
+      "published": "2026-12-08T22:37:46Z",
+      "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company…",
+      "uk_focus": false
+    },
+    {
+      "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+      "link": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+      "source": "The Register",
+      "published": "2026-12-08T21:46:25Z",
+      "summary": "Record-setting year for Redmond's security flaws",
+      "uk_focus": false
+    },
+    {
+      "title": "UN refugee agency pleads with hackers not to release health data of 140,000 people",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people",
+      "source": "Graham Cluley",
+      "published": "2026-12-08T19:45:38Z",
+      "summary": "The United Nations' refugee agency has confirmed that hackers managed to breach its systems, and gained unauthorised access to the personal details of approximately 660,000 people in 11 countries. And if that wasn't bad enough, around 140,000 of those affected are said to have…",
+      "uk_focus": false
+    },
+    {
+      "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
+      "link": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+      "source": "The Register",
+      "published": "2026-12-08T18:46:00Z",
+      "summary": "Here's hoping you're in a kernel update-level holiday lull right about now",
+      "uk_focus": false
+    },
+    {
+      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+      "link": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+      "source": "The Register",
+      "published": "2026-12-08T16:46:00Z",
+      "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
+      "uk_focus": false
+    },
+    {
+      "title": "No holiday cheer for cyber teams on December Patch Tuesday",
+      "link": "https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday",
+      "source": "Computer Weekly",
+      "published": "2026-12-08T16:03:00Z",
+      "summary": "Microsoft closes out 2026 with yet another historically massive security update.",
+      "uk_focus": false
+    },
+    {
+      "title": "LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
+      "link": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-08T15:30:00Z",
+      "summary": "Jamf found Mac malware posing as TradingView that can secretly drive a victim's logged-in browser",
+      "uk_focus": false
+    },
+    {
+      "title": "Australia Post Breach Hits Five Million Customers and Staff",
+      "link": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-08T14:30:00Z",
+      "summary": "Australia Post said details on about five million customers and 335,000 staff were accessed",
+      "uk_focus": false
+    },
     {
       "title": "Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool",
       "link": "https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/",
@@ -64,6 +136,14 @@
       "published": "2026-12-08T12:00:00Z",
       "summary": "Learn how SIM swap fraud works, the warning signs to watch for, and why using passkeys can help protect you",
       "uk_focus": true
+    },
+    {
+      "title": "US State Department investigates breach of payment system",
+      "link": "https://www.computerweekly.com/news/366655709/US-State-Department-investigates-breach-of-payment-system",
+      "source": "Computer Weekly",
+      "published": "2026-12-08T11:51:00Z",
+      "summary": "An unclassified payment system operated by the State Department was compromised in a cyber attack and remains offline after almost two weeks.",
+      "uk_focus": false
     },
     {
       "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
