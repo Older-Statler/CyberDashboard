@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:38:56Z",
+  "generated_at": "2026-12-09T12:32:48Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 15
+      "count": 17
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 8
+      "count": 4
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 2
+      "count": 4
     },
     {
       "name": "ITPro",
@@ -40,7 +40,7 @@
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 2
+      "count": 5
     },
     {
       "name": "Tech Monitor",
@@ -50,11 +50,91 @@
   ],
   "items": [
     {
-      "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+      "title": "UK plans new powers to keep suspected hackers on a tight leash",
+      "link": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
+      "source": "The Register",
+      "published": "2026-12-09T12:01:23Z",
+      "summary": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
+      "uk_focus": true
+    },
+    {
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-09T11:01:36Z",
+      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "uk_focus": false
+    },
+    {
+      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-09T10:44:41Z",
+      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+      "uk_focus": true
+    },
+    {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-09T09:49:37Z",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "uk_focus": false
+    },
+    {
+      "title": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
+      "link": "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-09T09:35:00Z",
+      "summary": "The UK's National Cyber Action Plan includes ransomware payment ban and legislative reforms",
+      "uk_focus": true
+    },
+    {
+      "title": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
+      "link": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-09T09:00:00Z",
+      "summary": "Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year's total security fixes beyond 6600",
+      "uk_focus": false
+    },
+    {
+      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "link": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+      "source": "The Guardian",
+      "published": "2026-12-09T06:27:21Z",
+      "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email , free app or daily news podcast Woolworths is unable to say when its online shopping services will return after two cyber-attacks in a…",
+      "uk_focus": false
+    },
+    {
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
       "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-09T00:33:11Z",
-      "summary": "Days earlier, the grocer's database containing customer details had also been breached.",
+      "published": "2026-12-09T06:25:30Z",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "uk_focus": false
+    },
+    {
+      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+      "link": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+      "source": "The Register",
+      "published": "2026-12-09T06:17:35Z",
+      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
+      "uk_focus": false
+    },
+    {
+      "title": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost",
+      "source": "The Guardian",
+      "published": "2026-12-09T06:01:24Z",
+      "summary": "The frequency of data breaches is increasing, with Woolworths, Australia Post and Monash IVF all hacked in quick succession Get our breaking news email , free app or daily news podcast Two major cyber-attacks in the past week have resulted in millions of Australians’ data being…",
+      "uk_focus": false
+    },
+    {
+      "title": "AI may have become dangerously radioactive, Microsoft president warns",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+      "source": "The Register",
+      "published": "2026-12-09T01:55:55Z",
+      "summary": "Calls for government to take over research and cloudy rivals to vet users",
       "uk_focus": false
     },
     {
@@ -102,7 +182,7 @@
       "link": "https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday",
       "source": "Computer Weekly",
       "published": "2026-12-08T16:03:00Z",
-      "summary": "Microsoft closes out 2026 with yet another historically massive security update.",
+      "summary": "Microsoft closes out 2026 with yet another historically massive security update",
       "uk_focus": false
     },
     {
@@ -142,7 +222,7 @@
       "link": "https://www.computerweekly.com/news/366655709/US-State-Department-investigates-breach-of-payment-system",
       "source": "Computer Weekly",
       "published": "2026-12-08T11:51:00Z",
-      "summary": "An unclassified payment system operated by the State Department was compromised in a cyber attack and remains offline after almost two weeks.",
+      "summary": "An unclassified payment system operated by the State Department was compromised in a cyber attack and remains offline after almost two weeks",
       "uk_focus": false
     },
     {
@@ -311,70 +391,6 @@
       "source": "Computer Weekly",
       "published": "2026-12-07T12:58:00Z",
       "summary": "Defenders face another late night on the last Patch Tuesday of 2026. Are updates containing more than 1,000 flaws now just par for the course?",
-      "uk_focus": false
-    },
-    {
-      "title": "HSBC CIO’s orders to tech staff normal at this time of year, but message hints at ‘turning point’",
-      "link": "https://www.computerweekly.com/news/366655400/HSBC-CIOs-orders-to-tech-staff-normal-at-this-time-of-year-but-message-hints-at-turning-point",
-      "source": "Computer Weekly",
-      "published": "2026-12-07T11:55:00Z",
-      "summary": "Bank takes precautions in lead-up to the end of the year as warnings over artificial intelligence grow louder",
-      "uk_focus": false
-    },
-    {
-      "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
-      "link": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
-      "source": "The Register",
-      "published": "2026-12-07T11:45:00Z",
-      "summary": "But, hey, it's never too early to start moving to better encryption",
-      "uk_focus": false
-    },
-    {
-      "title": "Trusting agentic AI starts with understanding what you're giving it",
-      "link": "https://www.computerweekly.com/opinion/Trusting-agentic-AI-starts-with-understanding-what-youre-giving-it",
-      "source": "Computer Weekly",
-      "published": "2026-12-07T11:08:00Z",
-      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
-      "uk_focus": false
-    },
-    {
-      "title": "Reddit Withdraws Appeal Over £14.5m Data Privacy Fine",
-      "link": "https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-07T10:45:00Z",
-      "summary": "Reddit has withdrawn its appeal against a £14.5m ICO fine after regulators found the platform failed to lawfully process children’s personal data and verify users' age",
-      "uk_focus": true
-    },
-    {
-      "title": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
-      "link": "https://www.infosecurity-magazine.com/news/microsoft-exchange-server/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-07T10:45:00Z",
-      "summary": "A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release",
-      "uk_focus": false
-    },
-    {
-      "title": "MI6 Boss Warns of “Complex Cyber Disruption Ahead”",
-      "link": "https://www.infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-07T10:00:00Z",
-      "summary": "Secret Intelligence Service chief Blaise Metreweli wants AI vendors to invest more in defensive planning",
-      "uk_focus": false
-    },
-    {
-      "title": "Why DSAR readiness is really a test of your data governance",
-      "link": "https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance",
-      "source": "Computer Weekly",
-      "published": "2026-12-07T06:14:00Z",
-      "summary": "Meeting one-month subject access deadlines across scattered systems takes clear ROPAs, targeted search and disciplined redaction to avoid breaches, ICO complaints and reputational harm",
-      "uk_focus": true
-    },
-    {
-      "title": "Gartner: Why CISOs must take ownership of AI access management",
-      "link": "https://www.computerweekly.com/feature/Gartner-Why-CISOs-must-take-ownership-of-AI-access-management",
-      "source": "Computer Weekly",
-      "published": "2026-12-07T04:00:00Z",
-      "summary": "Identity is no longer simply a way to manage employee logins – it is a key component of securing distributed systems",
       "uk_focus": false
     }
   ]
