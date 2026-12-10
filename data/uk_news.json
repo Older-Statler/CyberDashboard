@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T12:32:48Z",
+  "generated_at": "2026-12-10T03:32:47Z",
   "window_hours": 48,
   "sources": [
     {
       "name": "NCSC",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "The Register",
       "status": "ok",
-      "count": 17
+      "count": 12
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 4
+      "count": 7
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 10
+      "count": 11
     },
     {
       "name": "The Guardian",
@@ -40,7 +40,7 @@
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Tech Monitor",
@@ -50,6 +50,126 @@
   ],
   "items": [
     {
+      "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
+      "link": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
+      "source": "The Register",
+      "published": "2026-12-10T02:21:12Z",
+      "summary": "More hacks roil nation after Woolworths closed web stores and told people to shop with DoorDash … which got attacked",
+      "uk_focus": false
+    },
+    {
+      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+      "link": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+      "source": "The Register",
+      "published": "2026-12-10T00:08:44Z",
+      "summary": "The Gentlemen came calling and the AI chipmaker didn't answer",
+      "uk_focus": false
+    },
+    {
+      "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+      "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+      "source": "The Register",
+      "published": "2026-12-09T20:52:52Z",
+      "summary": "Thanks, AI",
+      "uk_focus": false
+    },
+    {
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-09T19:19:54Z",
+      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+      "uk_focus": false
+    },
+    {
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-09T19:05:08Z",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "uk_focus": true
+    },
+    {
+      "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+      "link": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+      "source": "The Register",
+      "published": "2026-12-09T17:59:00Z",
+      "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
+      "uk_focus": false
+    },
+    {
+      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+      "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "source": "The Guardian",
+      "published": "2026-12-09T17:11:36Z",
+      "summary": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has…",
+      "uk_focus": true
+    },
+    {
+      "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+      "link": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-09T16:00:00Z",
+      "summary": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
+      "uk_focus": false
+    },
+    {
+      "title": "Anthropic bans use of Claude to break cryptography",
+      "link": "https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography",
+      "source": "Computer Weekly",
+      "published": "2026-12-09T15:40:00Z",
+      "summary": "Anthropic rolls out new restrictions on the use of its Claude AI model to probe the cryptographic algorithms that protect sensitive data all over the world.",
+      "uk_focus": false
+    },
+    {
+      "title": "Threat actors seize on Microsoft NemesIIS flaw",
+      "link": "https://www.computerweekly.com/news/366655794/Threat-actors-seize-on-Microsoft-NemesIIS-flaw",
+      "source": "Computer Weekly",
+      "published": "2026-12-09T15:26:00Z",
+      "summary": "An IIS flaw disclosed in the December Patch Tuesday update is being rapidly weaponised and exploited by threat actors.",
+      "uk_focus": false
+    },
+    {
+      "title": "Cobalt Strike Returns Online After AI-Driven Cyber Incident",
+      "link": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-09T14:30:00Z",
+      "summary": "Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident",
+      "uk_focus": false
+    },
+    {
+      "title": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
+      "link": "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-09T14:00:00Z",
+      "summary": "StormStealer pulls its final stage from a video that plays as a short black clip",
+      "uk_focus": false
+    },
+    {
+      "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
+      "link": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
+      "source": "The Register",
+      "published": "2026-12-09T13:23:00Z",
+      "summary": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
+      "uk_focus": false
+    },
+    {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-09T13:08:04Z",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "uk_focus": false
+    },
+    {
+      "title": "Security vulnerability in One Login still not fixed 18 months after discovery",
+      "link": "https://www.computerweekly.com/news/366655651/Security-vulnerability-in-One-Login-still-not-fixed-18-months-after-discovery",
+      "source": "Computer Weekly",
+      "published": "2026-12-09T13:08:00Z",
+      "summary": "A vulnerability that could allow attackers privileged administrator access to the UK government’s flagship digital identity system has yet to be resolved, more than 18 months after it was revealed",
+      "uk_focus": true
+    },
+    {
       "title": "UK plans new powers to keep suspected hackers on a tight leash",
       "link": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
       "source": "The Register",
@@ -58,28 +178,28 @@
       "uk_focus": true
     },
     {
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-09T11:01:36Z",
-      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "source": "NCSC",
+      "published": "2026-12-09T12:00:00Z",
+      "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+      "uk_focus": true
+    },
+    {
+      "title": "The Security Interviews: Abnormal AI’s Patti Titus and her squiggly career path",
+      "link": "https://www.computerweekly.com/news/366655688/The-Security-Interviews-Patti-Titus-Abnormal-AI",
+      "source": "Computer Weekly",
+      "published": "2026-12-09T11:25:00Z",
+      "summary": "Patti Titus may have followed an unconventional career path and ploughed her own distinctive furrow, but she has assumed the CISO role an impressive seven times and lived to tell the tale",
       "uk_focus": false
     },
     {
-      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
       "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-09T10:44:41Z",
       "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
       "uk_focus": true
-    },
-    {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-09T09:49:37Z",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "uk_focus": false
     },
     {
       "title": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
@@ -102,7 +222,7 @@
       "link": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
       "source": "The Guardian",
       "published": "2026-12-09T06:27:21Z",
-      "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email , free app or daily news podcast Woolworths is unable to say when its online shopping services will return after two cyber-attacks in a…",
+      "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast Woolworths is unable to say when its online…",
       "uk_focus": false
     },
     {
@@ -122,11 +242,11 @@
       "uk_focus": false
     },
     {
-      "title": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself",
+      "title": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and how to protect yourself",
       "link": "https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost",
       "source": "The Guardian",
       "published": "2026-12-09T06:01:24Z",
-      "summary": "The frequency of data breaches is increasing, with Woolworths, Australia Post and Monash IVF all hacked in quick succession Get our breaking news email , free app or daily news podcast Two major cyber-attacks in the past week have resulted in millions of Australians’ data being…",
+      "summary": "The frequency of data breaches is increasing, with Woolworths, Australia Post and Monash IVF all hacked in quick succession LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks…",
       "uk_focus": false
     },
     {
@@ -279,118 +399,6 @@
       "source": "Computer Weekly",
       "published": "2026-12-08T07:31:00Z",
       "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
-      "uk_focus": false
-    },
-    {
-      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
-      "link": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
-      "source": "The Register",
-      "published": "2026-12-08T01:44:54Z",
-      "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
-      "uk_focus": false
-    },
-    {
-      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
-      "link": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
-      "source": "The Register",
-      "published": "2026-12-07T22:38:15Z",
-      "summary": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
-      "uk_focus": false
-    },
-    {
-      "title": "Google pays $75K bounty for executing code in feedback forms",
-      "link": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
-      "source": "The Register",
-      "published": "2026-12-07T20:03:00Z",
-      "summary": "Better to cough up a hefty bounty than deal with the fallout from an exploited flaw",
-      "uk_focus": false
-    },
-    {
-      "title": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
-      "link": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
-      "source": "The Register",
-      "published": "2026-12-07T19:30:00Z",
-      "summary": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU",
-      "uk_focus": false
-    },
-    {
-      "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
-      "link": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
-      "source": "The Register",
-      "published": "2026-12-07T19:02:00Z",
-      "summary": "Race to patch before attackers develop exploits is on",
-      "uk_focus": false
-    },
-    {
-      "title": "DoorDash data haul tops 273M email addresses",
-      "link": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
-      "source": "The Register",
-      "published": "2026-12-07T17:42:00Z",
-      "summary": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances",
-      "uk_focus": false
-    },
-    {
-      "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
-      "link": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
-      "source": "The Register",
-      "published": "2026-12-07T16:15:00Z",
-      "summary": "Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected",
-      "uk_focus": false
-    },
-    {
-      "title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
-      "link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-07T16:04:00Z",
-      "summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
-      "uk_focus": false
-    },
-    {
-      "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
-      "link": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
-      "source": "The Register",
-      "published": "2026-12-07T16:00:00Z",
-      "summary": "SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve",
-      "uk_focus": false
-    },
-    {
-      "title": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
-      "link": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-07T15:00:00Z",
-      "summary": "OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256",
-      "uk_focus": false
-    },
-    {
-      "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
-      "link": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
-      "source": "The Register",
-      "published": "2026-12-07T14:45:00Z",
-      "summary": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
-      "uk_focus": false
-    },
-    {
-      "title": "AI is raising concerns over digital security: tell us how you are responding",
-      "link": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
-      "source": "The Guardian",
-      "published": "2026-12-07T13:16:42Z",
-      "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and…",
-      "uk_focus": false
-    },
-    {
-      "title": "LG battery biz pulls plug on factories worldwide after cyberattack",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
-      "source": "The Register",
-      "published": "2026-12-07T13:15:00Z",
-      "summary": "Tesla and GM supplier scrambles to restore production as wider LG Group investigates suspected intrusion",
-      "uk_focus": false
-    },
-    {
-      "title": "Defenders brace for final Patch Tuesday of 2026",
-      "link": "https://www.computerweekly.com/news/366655704/Defenders-brace-for-final-Patch-Tuesday-of-2026",
-      "source": "Computer Weekly",
-      "published": "2026-12-07T12:58:00Z",
-      "summary": "Defenders face another late night on the last Patch Tuesday of 2026. Are updates containing more than 1,000 flaws now just par for the course?",
       "uk_focus": false
     }
   ]
