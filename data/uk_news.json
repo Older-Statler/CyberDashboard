@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T03:32:47Z",
+  "generated_at": "2026-12-10T18:50:14Z",
   "window_hours": 48,
   "sources": [
     {
       "name": "NCSC",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "The Register",
@@ -15,7 +15,7 @@
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 7
+      "count": 5
     },
     {
       "name": "Infosecurity Magazine",
@@ -40,7 +40,7 @@
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Tech Monitor",
@@ -49,6 +49,110 @@
     }
   ],
   "items": [
+    {
+      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+      "link": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+      "source": "The Register",
+      "published": "2026-12-10T17:10:00Z",
+      "summary": "No workaround is available, but a patch is",
+      "uk_focus": false
+    },
+    {
+      "title": "Frontier AI agents keep mum about past indiscretions",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+      "source": "The Register",
+      "published": "2026-12-10T16:35:34Z",
+      "summary": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
+      "uk_focus": false
+    },
+    {
+      "title": "Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware",
+      "link": "https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-10T16:00:00Z",
+      "summary": "PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails",
+      "uk_focus": false
+    },
+    {
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-10T13:26:22Z",
+      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "uk_focus": false
+    },
+    {
+      "title": "AI Safety Institute proposes voluntary guardrails for frontier AI",
+      "link": "https://www.computerweekly.com/news/366655628/AI-Safety-Institute-proposes-voluntary-guardrails-for-frontier-AI",
+      "source": "Computer Weekly",
+      "published": "2026-12-10T13:01:00Z",
+      "summary": "Tamper-proof monitoring and independent risk assessment are among the draft recommendations of the state-backed organisation",
+      "uk_focus": false
+    },
+    {
+      "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
+      "link": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-10T12:45:00Z",
+      "summary": "ITRC data finds SMB breach volumes decreased in 2026 but customers are still paying the price",
+      "uk_focus": false
+    },
+    {
+      "title": "HashiCorp Halts HCP Terraform Over Unauthorized Access",
+      "link": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-10T12:30:00Z",
+      "summary": "HashiCorp suspended HCP Terraform while it investigates unauthorized access inside the service",
+      "uk_focus": false
+    },
+    {
+      "title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+      "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-10T11:45:00Z",
+      "summary": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
+      "uk_focus": false
+    },
+    {
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-10T11:25:53Z",
+      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "uk_focus": false
+    },
+    {
+      "title": "Smashing Security podcast #496: Did a router maker just burgle its own customers?",
+      "link": "https://grahamcluley.com/smashing-security-podcast-496/",
+      "source": "Graham Cluley",
+      "published": "2026-12-10T11:01:57Z",
+      "summary": "Your house is burgled, so you call a locksmith. They fix the lock, and everything seems fine. Two weeks later, your video doorbell shows someone letting themselves in again. It's the locksmith, and they've only just got round to mentioning it. That's basically what a router…",
+      "uk_focus": false
+    },
+    {
+      "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+      "link": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-10T10:51:00Z",
+      "summary": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information",
+      "uk_focus": false
+    },
+    {
+      "title": "E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit",
+      "link": "https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752",
+      "source": "The Register",
+      "published": "2026-12-10T10:01:00Z",
+      "summary": "Make sure you don’t have your business accounts ping an individual employee",
+      "uk_focus": false
+    },
+    {
+      "title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse",
+      "link": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-10T10:00:00Z",
+      "summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
+      "uk_focus": true
+    },
     {
       "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
       "link": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
@@ -118,7 +222,7 @@
       "link": "https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography",
       "source": "Computer Weekly",
       "published": "2026-12-09T15:40:00Z",
-      "summary": "Anthropic rolls out new restrictions on the use of its Claude AI model to probe the cryptographic algorithms that protect sensitive data all over the world.",
+      "summary": "Anthropic rolls out new restrictions on the use of its Claude AI model to probe the cryptographic algorithms that protect sensitive data all over the world",
       "uk_focus": false
     },
     {
@@ -126,7 +230,7 @@
       "link": "https://www.computerweekly.com/news/366655794/Threat-actors-seize-on-Microsoft-NemesIIS-flaw",
       "source": "Computer Weekly",
       "published": "2026-12-09T15:26:00Z",
-      "summary": "An IIS flaw disclosed in the December Patch Tuesday update is being rapidly weaponised and exploited by threat actors.",
+      "summary": "An IIS flaw disclosed in the December Patch Tuesday update is being rapidly weaponised and exploited by threat actors",
       "uk_focus": false
     },
     {
@@ -279,126 +383,6 @@
       "source": "Graham Cluley",
       "published": "2026-12-08T19:45:38Z",
       "summary": "The United Nations' refugee agency has confirmed that hackers managed to breach its systems, and gained unauthorised access to the personal details of approximately 660,000 people in 11 countries. And if that wasn't bad enough, around 140,000 of those affected are said to have…",
-      "uk_focus": false
-    },
-    {
-      "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
-      "link": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
-      "source": "The Register",
-      "published": "2026-12-08T18:46:00Z",
-      "summary": "Here's hoping you're in a kernel update-level holiday lull right about now",
-      "uk_focus": false
-    },
-    {
-      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-      "link": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
-      "source": "The Register",
-      "published": "2026-12-08T16:46:00Z",
-      "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
-      "uk_focus": false
-    },
-    {
-      "title": "No holiday cheer for cyber teams on December Patch Tuesday",
-      "link": "https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday",
-      "source": "Computer Weekly",
-      "published": "2026-12-08T16:03:00Z",
-      "summary": "Microsoft closes out 2026 with yet another historically massive security update",
-      "uk_focus": false
-    },
-    {
-      "title": "LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
-      "link": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-08T15:30:00Z",
-      "summary": "Jamf found Mac malware posing as TradingView that can secretly drive a victim's logged-in browser",
-      "uk_focus": false
-    },
-    {
-      "title": "Australia Post Breach Hits Five Million Customers and Staff",
-      "link": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-08T14:30:00Z",
-      "summary": "Australia Post said details on about five million customers and 335,000 staff were accessed",
-      "uk_focus": false
-    },
-    {
-      "title": "Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool",
-      "link": "https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-08T12:15:00Z",
-      "summary": "The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands",
-      "uk_focus": false
-    },
-    {
-      "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
-      "link": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
-      "source": "NCSC",
-      "published": "2026-12-08T12:00:00Z",
-      "summary": "Learn how SIM swap fraud works, the warning signs to watch for, and why using passkeys can help protect you",
-      "uk_focus": true
-    },
-    {
-      "title": "US State Department investigates breach of payment system",
-      "link": "https://www.computerweekly.com/news/366655709/US-State-Department-investigates-breach-of-payment-system",
-      "source": "Computer Weekly",
-      "published": "2026-12-08T11:51:00Z",
-      "summary": "An unclassified payment system operated by the State Department was compromised in a cyber attack and remains offline after almost two weeks",
-      "uk_focus": false
-    },
-    {
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-08T11:35:44Z",
-      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "uk_focus": false
-    },
-    {
-      "title": "Woolworths Australia Website Offline Following Suspected Cyber Incident",
-      "link": "https://www.infosecurity-magazine.com/news/woolworths-australia-website/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-08T11:30:00Z",
-      "summary": "Woolworths has taken its website offline and paused its loyalty program following a suspected cyber-attack, with investigations ongoing",
-      "uk_focus": false
-    },
-    {
-      "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail",
-      "source": "Graham Cluley",
-      "published": "2026-12-08T11:18:25Z",
-      "summary": "An Iran-linked hacking group has displayed bomb threats on inmates' tablets in US jails, and handed over 130GB of allegedly stolen data, including private calls, text messages and body-camera footage. Read more in my article on the Hot for Security blog.",
-      "uk_focus": false
-    },
-    {
-      "title": "LG Energy Recovers After Cyber-Attack Forced Global Shutdown",
-      "link": "https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-08T10:30:00Z",
-      "summary": "LG Energy says it has restarted production at 10 out of 15 plants following a cyber-attack",
-      "uk_focus": false
-    },
-    {
-      "title": "South African Port Giant Transnet Reboots After Malware Incident",
-      "link": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-08T09:30:00Z",
-      "summary": "Transnet declared a major incident impacting its NAVIS terminal operating system",
-      "uk_focus": false
-    },
-    {
-      "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
-      "link": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
-      "source": "The Register",
-      "published": "2026-12-08T07:53:55Z",
-      "summary": "Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down",
-      "uk_focus": false
-    },
-    {
-      "title": "Secure by design is not enough: We need trusted autonomy",
-      "link": "https://www.computerweekly.com/opinion/Secure-by-design-is-not-enough-We-need-trusted-autonomy",
-      "source": "Computer Weekly",
-      "published": "2026-12-08T07:31:00Z",
-      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
       "uk_focus": false
     }
   ]
