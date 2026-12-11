@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:50:14Z",
+  "generated_at": "2026-12-11T09:42:23Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 12
+      "count": 9
     },
     {
       "name": "Computer Weekly",
@@ -20,12 +20,12 @@
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 4
+      "count": 2
     },
     {
       "name": "ITPro",
@@ -35,12 +35,12 @@
     {
       "name": "Graham Cluley",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 7
+      "count": 5
     },
     {
       "name": "Tech Monitor",
@@ -49,6 +49,30 @@
     }
   ],
   "items": [
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-11T09:38:04Z",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "uk_focus": false
+    },
+    {
+      "title": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds",
+      "link": "https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-11T09:00:00Z",
+      "summary": "ISC2 has found that 25% of organizations have experienced cybersecurity layoffs in the past year, with AI viewed as a major contributing factor",
+      "uk_focus": false
+    },
+    {
+      "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+      "link": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+      "source": "The Guardian",
+      "published": "2026-12-11T08:34:21Z",
+      "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan The UK government is urgently investigating claims a security researcher accessed the personal information of world leaders, including passports and visa information…",
+      "uk_focus": true
+    },
     {
       "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
       "link": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
@@ -258,14 +282,6 @@
       "uk_focus": false
     },
     {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-09T13:08:04Z",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "uk_focus": false
-    },
-    {
       "title": "Security vulnerability in One Login still not fixed 18 months after discovery",
       "link": "https://www.computerweekly.com/news/366655651/Security-vulnerability-in-One-Login-still-not-fixed-18-months-after-discovery",
       "source": "Computer Weekly",
@@ -295,94 +311,6 @@
       "source": "Computer Weekly",
       "published": "2026-12-09T11:25:00Z",
       "summary": "Patti Titus may have followed an unconventional career path and ploughed her own distinctive furrow, but she has assumed the CISO role an impressive seven times and lived to tell the tale",
-      "uk_focus": false
-    },
-    {
-      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
-      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-09T10:44:41Z",
-      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-      "uk_focus": true
-    },
-    {
-      "title": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
-      "link": "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-09T09:35:00Z",
-      "summary": "The UK's National Cyber Action Plan includes ransomware payment ban and legislative reforms",
-      "uk_focus": true
-    },
-    {
-      "title": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
-      "link": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-09T09:00:00Z",
-      "summary": "Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year's total security fixes beyond 6600",
-      "uk_focus": false
-    },
-    {
-      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-      "link": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-      "source": "The Guardian",
-      "published": "2026-12-09T06:27:21Z",
-      "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast Woolworths is unable to say when its online…",
-      "uk_focus": false
-    },
-    {
-      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-09T06:25:30Z",
-      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-      "uk_focus": false
-    },
-    {
-      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
-      "link": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
-      "source": "The Register",
-      "published": "2026-12-09T06:17:35Z",
-      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
-      "uk_focus": false
-    },
-    {
-      "title": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and how to protect yourself",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost",
-      "source": "The Guardian",
-      "published": "2026-12-09T06:01:24Z",
-      "summary": "The frequency of data breaches is increasing, with Woolworths, Australia Post and Monash IVF all hacked in quick succession LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks…",
-      "uk_focus": false
-    },
-    {
-      "title": "AI may have become dangerously radioactive, Microsoft president warns",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
-      "source": "The Register",
-      "published": "2026-12-09T01:55:55Z",
-      "summary": "Calls for government to take over research and cloudy rivals to vet users",
-      "uk_focus": false
-    },
-    {
-      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-      "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-      "source": "The Guardian",
-      "published": "2026-12-08T22:37:46Z",
-      "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company…",
-      "uk_focus": false
-    },
-    {
-      "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
-      "link": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
-      "source": "The Register",
-      "published": "2026-12-08T21:46:25Z",
-      "summary": "Record-setting year for Redmond's security flaws",
-      "uk_focus": false
-    },
-    {
-      "title": "UN refugee agency pleads with hackers not to release health data of 140,000 people",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people",
-      "source": "Graham Cluley",
-      "published": "2026-12-08T19:45:38Z",
-      "summary": "The United Nations' refugee agency has confirmed that hackers managed to breach its systems, and gained unauthorised access to the personal details of approximately 660,000 people in 11 countries. And if that wasn't bad enough, around 140,000 of those affected are said to have…",
       "uk_focus": false
     }
   ]
