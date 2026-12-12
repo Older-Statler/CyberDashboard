@@ -21,7 +21,8 @@ jobs:
     # if every new step runs to its limit.
     # Sum of the step limits below plus setup, so a hung step is cut off
     # while there is still time left for the commit step.
-    timeout-minutes: 75
+    # Raised from 75 when the 12-minute KEV details step was added.
+    timeout-minutes: 90
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -95,6 +96,16 @@ jobs:
         continue-on-error: true
         timeout-minutes: 15
 
+      # Per-CVE detail for the KEV pop-up: NVD (one or two bulk requests),
+      # ATT&CK + CTID mappings (a few downloads), then up to 400 cvelistV5
+      # records inside a 6-minute budget. NVD_API_KEY is optional.
+      - name: Fetch KEV CVE details
+        env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+        run: python scripts/fetch_kev_details.py
+        continue-on-error: true
+        timeout-minutes: 12
+
       - name: Append today's trend counts
         run: python scripts/append_trend.py
         continue-on-error: true
@@ -112,6 +123,7 @@ jobs:
           # Not in the repo until its first successful fetch, and a missing
           # path would make `git add` fail the whole commit.
           if [ -f data/ransomware_trends.json ]; then git add data/ransomware_trends.json; fi
+          if [ -d data/kev_details ]; then git add data/kev_details; fi
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

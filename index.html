@@ -518,6 +518,24 @@
     <div class="drawer-body" id="ioc-drawer-body"></div>
   </div>
 
+  <!-- CVE detail pop-up: opened from a CVE id in the CISA KEV table (see
+       initCveModal in app.js). Like the IOC drawer, it lives outside
+       .topbar and main.page so those can be made inert while it is open. -->
+  <div id="cve-modal-backdrop" class="drawer-backdrop cve-backdrop" hidden></div>
+  <div id="cve-modal" class="cve-modal" role="dialog" aria-modal="true" aria-labelledby="cve-modal-title" aria-describedby="cve-modal-sub" tabindex="-1" hidden>
+    <div class="drawer-head">
+      <div class="drawer-heading">
+        <p class="drawer-kicker" id="cve-modal-kicker">CVE</p>
+        <h2 class="drawer-title cve-modal-title" id="cve-modal-title"></h2>
+        <p class="cve-modal-sub" id="cve-modal-sub"></p>
+      </div>
+      <div class="drawer-actions">
+        <button type="button" class="drawer-close" id="cve-modal-close" aria-label="Close CVE details">&times;</button>
+      </div>
+    </div>
+    <div class="drawer-body cve-modal-body" id="cve-modal-body"></div>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>

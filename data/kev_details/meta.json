@@ -1,0 +1,102 @@
+{
+ "generated_at": "2026-12-12T08:00:19Z",
+ "years": [
+  "2002",
+  "2004",
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "count": 1826,
+ "sources": {
+  "nvd": {
+   "status": "error",
+   "checked_at": "2026-12-12T07:58:17Z",
+   "note": "HTTPSConnectionPool(host='services.nvd.nist.gov', port=443): Max retries exceeded with url: /rest/json/cves/2.0?hasKev&resultsPerPage=2000&startIndex=0 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows"
+  },
+  "attack_mappings": {
+   "status": "ok",
+   "checked_at": "2026-12-12T07:58:18Z",
+   "fetched_at": "2026-12-12T07:58:18Z",
+   "version": "ATT&CK 16.1 / KEV 07.28.2025",
+   "count": 424
+  },
+  "attack_actors": {
+   "status": "ok",
+   "checked_at": "2026-12-12T07:58:19Z",
+   "fetched_at": "2026-12-12T07:58:19Z",
+   "count": 165
+  },
+  "cwe": {
+   "status": "error",
+   "checked_at": "2026-12-12T07:58:19Z",
+   "note": "HTTPSConnectionPool(host='cwe.mitre.org', port=443): Max retries exceeded with url: /data/csv/1000.csv.zip (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))"
+  },
+  "cvelist": {
+   "status": "ok",
+   "checked_at": "2026-12-12T08:00:19Z",
+   "fetched_at": "2026-12-12T08:00:19Z",
+   "fetched_this_run": 400,
+   "failed_this_run": 0,
+   "coverage": 1200
+  }
+ },
+ "cwe_names": {
+  "CWE-119": "Improper Restriction of Operations within the Bounds of a Memory Buffer",
+  "CWE-120": "Classic Buffer Overflow",
+  "CWE-121": "Stack-based Buffer Overflow",
+  "CWE-122": "Heap-based Buffer Overflow",
+  "CWE-125": "Out-of-bounds Read",
+  "CWE-1321": "Prototype Pollution",
+  "CWE-190": "Integer Overflow or Wraparound",
+  "CWE-20": "Improper Input Validation",
+  "CWE-200": "Exposure of Sensitive Information to an Unauthorized Actor",
+  "CWE-22": "Path Traversal",
+  "CWE-269": "Improper Privilege Management",
+  "CWE-276": "Incorrect Default Permissions",
+  "CWE-284": "Improper Access Control",
+  "CWE-287": "Improper Authentication",
+  "CWE-288": "Authentication Bypass Using an Alternate Path or Channel",
+  "CWE-290": "Authentication Bypass by Spoofing",
+  "CWE-306": "Missing Authentication for Critical Function",
+  "CWE-352": "Cross-Site Request Forgery (CSRF)",
+  "CWE-362": "Race Condition",
+  "CWE-400": "Uncontrolled Resource Consumption",
+  "CWE-416": "Use After Free",
+  "CWE-434": "Unrestricted Upload of File with Dangerous Type",
+  "CWE-476": "NULL Pointer Dereference",
+  "CWE-502": "Deserialization of Untrusted Data",
+  "CWE-611": "XML External Entity (XXE) Reference",
+  "CWE-639": "Authorization Bypass Through User-Controlled Key",
+  "CWE-77": "Command Injection",
+  "CWE-78": "OS Command Injection",
+  "CWE-787": "Out-of-bounds Write",
+  "CWE-79": "Cross-site Scripting (XSS)",
+  "CWE-798": "Use of Hard-coded Credentials",
+  "CWE-843": "Type Confusion",
+  "CWE-862": "Missing Authorization",
+  "CWE-863": "Incorrect Authorization",
+  "CWE-89": "SQL Injection",
+  "CWE-918": "Server-Side Request Forgery (SSRF)",
+  "CWE-94": "Code Injection"
+ }
+}

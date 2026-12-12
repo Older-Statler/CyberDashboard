@@ -41,6 +41,7 @@
     correlated: [],
     iocIndex: new Map(), // "type|value" -> correlation entries (with source item), see buildCorrelation
     drawer: null, // { type, value, trigger, scope, fromLink } while the IOC drawer is open
+    cveModal: null, // { cve, trigger, item, detail, meta, loading } while the CVE pop-up is open
     hashPendingIoc: null, // { type, value } from the URL fragment, opened once the data is complete
     dataComplete: false, // latest.json and the auxiliary files have loaded at least once
     triage: { ransomwareKev: [], epssCriticalKev: [], maliciousIps: [], topCorrelated: [] },
@@ -1208,6 +1209,483 @@
           last.focus();
           ev.preventDefault();
         } else if (!ev.shiftKey && (document.activeElement === last || !drawer.contains(document.activeElement))) {
+          first.focus();
+          ev.preventDefault();
+        }
+      }
+    });
+  }
+
+  // ---------- CVE detail pop-up (CISA KEV) ----------
+  //
+  // Clicking a CVE id in the KEV table opens a dialog with everything the
+  // dashboard knows about it: the KEV entry (from latest.json), EPSS, OTX
+  // pulses that tag it, and the per-CVE detail written daily by
+  // scripts/fetch_kev_details.py (NVD, CVE.org / CISA ADP, MITRE ATT&CK
+  // actors, CTID KEV -> ATT&CK mappings). That detail is sharded by CVE year
+  // under data/kev_details/ and loaded only when a CVE from that year is
+  // opened. A missing shard just leaves the KEV-only view: nothing breaks.
+  // Every value is untrusted feed data: escapeHtml() for text, safeUrl()
+  // for links.
+
+  const KEV_DETAILS_DIR = "data/kev_details/";
+  const CVE_ID_RE = /^CVE-(\d{4})-\d{4,7}$/;
+  const kevShardCache = new Map(); // year -> Promise<shard | null>
+  let kevMetaPromise = null;
+
+  function loadKevMeta() {
+    if (!kevMetaPromise) {
+      kevMetaPromise = fetchJsonBestEffort(`${KEV_DETAILS_DIR}meta.json`).then((m) => {
+        if (!m) kevMetaPromise = null; // try again next time
+        return m;
+      });
+    }
+    return kevMetaPromise;
+  }
+
+  function loadKevShard(year) {
+    if (!/^\d{4}$/.test(year)) return Promise.resolve(null);
+    if (!kevShardCache.has(year)) {
+      kevShardCache.set(
+        year,
+        fetchJsonBestEffort(`${KEV_DETAILS_DIR}${year}.json`).then((s) => {
+          if (!s) kevShardCache.delete(year);
+          return s;
+        })
+      );
+    }
+    return kevShardCache.get(year);
+  }
+
+  function safeUrl(u) {
+    return typeof u === "string" && /^https?:\/\/[^\s"<>]+$/i.test(u) ? u : null;
+  }
+
+  function kevItemFor(cve) {
+    return (state.snapshot?.feeds?.cisa_kev?.items || []).find((i) => i.cve_id === cve) || null;
+  }
+
+  function cveOpenButton(cve) {
+    return `<button type="button" class="link-btn cve-open mono" data-cve="${escapeHtml(cve)}" title="Open CVE details">${escapeHtml(cve)}</button>`;
+  }
+
+  function cvssClass(score) {
+    if (typeof score !== "number") return "badge-info";
+    if (score >= 7) return "badge-malicious";
+    if (score >= 4) return "badge-unclassified";
+    return "badge-info";
+  }
+
+  // Attack vector / complexity / privileges / interaction in words, from a
+  // CVSS 3.x or 4.0 vector (they share these four metrics).
+  const CVSS_WORDS = {
+    AV: { label: "Attack vector", N: "Network", A: "Adjacent network", L: "Local", P: "Physical" },
+    AC: { label: "Complexity", L: "Low", H: "High" },
+    PR: { label: "Privileges required", N: "None", L: "Low", H: "High" },
+    UI: { label: "User interaction", N: "None", R: "Required", P: "Passive", A: "Active" },
+  };
+
+  function cvssPlain(vec) {
+    if (typeof vec !== "string" || !/^CVSS:[34]/.test(vec)) return [];
+    const parts = Object.fromEntries(vec.split("/").map((p) => p.split(":")));
+    return Object.entries(CVSS_WORDS)
+      .filter(([k]) => parts[k] && CVSS_WORDS[k][parts[k]])
+      .map(([k, w]) => [w.label, w[parts[k]]]);
+  }
+
+  // A best guess at the ATT&CK exploitation technique from the CVSS vector,
+  // shown (and labelled as a guess) only when CTID has no mapping.
+  function likelyTechnique(vec) {
+    if (typeof vec !== "string") return null;
+    const p = Object.fromEntries(vec.split("/").map((x) => x.split(":")));
+    if (p.AV === "N" && p.UI === "N") return ["T1190", "Exploit Public-Facing Application"];
+    if (p.UI && p.UI !== "N") return ["T1203", "Exploitation for Client Execution"];
+    if (p.AV === "L" && p.PR && p.PR !== "N") return ["T1068", "Exploitation for Privilege Escalation"];
+    return null;
+  }
+
+  function daysBetween(fromIso, toDate) {
+    const d = new Date(`${fromIso}T00:00:00Z`);
+    if (Number.isNaN(d.getTime())) return null;
+    const today = Date.UTC(toDate.getUTCFullYear(), toDate.getUTCMonth(), toDate.getUTCDate());
+    return Math.round((d.getTime() - today) / 86400000);
+  }
+
+  function dueBadge(due) {
+    const n = due ? daysBetween(due, new Date()) : null;
+    if (n === null) return "";
+    if (n < 0) return `<span class="badge badge-malicious">past due by ${-n} day${n === -1 ? "" : "s"}</span>`;
+    if (n <= 7) return `<span class="badge badge-unclassified">${n === 0 ? "due today" : `${n} day${n === 1 ? "" : "s"} left`}</span>`;
+    return `<span class="badge badge-info">${n} days left</span>`;
+  }
+
+  function cveLinkList(rows) {
+    const items = rows.filter((r) => safeUrl(r.url));
+    if (!items.length) return "";
+    return `<ul class="drawer-links cve-refs">${items
+      .map((r) => {
+        const host = (() => {
+          try {
+            return new URL(r.url).hostname.replace(/^www\./, "");
+          } catch (e) {
+            return "";
+          }
+        })();
+        const tags = (r.tags || []).slice(0, 3).map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("");
+        return `<li>${extLink(r.url, r.text || host || r.url)} ${tags}${r.text || !host ? "" : `<span class="cve-url">${escapeHtml(r.url)}</span>`}</li>`;
+      })
+      .join("")}</ul>`;
+  }
+
+  function cveSection(id, title, body, note = "") {
+    return `<section class="drawer-section cve-section" id="cve-sec-${id}">
+      <div class="drawer-section-head"><h3>${escapeHtml(title)}</h3></div>
+      ${note ? `<p class="drawer-note">${note}</p>` : ""}${body}
+    </section>`;
+  }
+
+  function attackTechniqueUrl(id) {
+    const m = /^T(\d{4})(?:\.(\d{3}))?$/.exec(id || "");
+    return m ? `https://attack.mitre.org/techniques/T${m[1]}/${m[2] ? `${m[2]}/` : ""}` : null;
+  }
+
+  function attackActorUrl(a) {
+    const u = safeUrl(a.url);
+    if (u && u.startsWith("https://attack.mitre.org/")) return u;
+    return null;
+  }
+
+  function otxPulsesFor(cve) {
+    const lc = cve.toLowerCase();
+    return (state.snapshot?.feeds?.otx?.items || []).filter(
+      (p) => (p.tags || []).some((t) => String(t).toLowerCase() === lc) || String(p.name || "").toLowerCase().includes(lc)
+    );
+  }
+
+  function renderCveModal() {
+    const m = state.cveModal;
+    if (!m) return;
+    const { cve, detail, meta, loading } = m;
+    const item = kevItemFor(cve) || m.item || { cve_id: cve };
+    m.item = item;
+    const nvd = detail?.nvd || {};
+    const cna = detail?.cna || {};
+    const cweNames = meta?.cwe_names || {};
+
+    $("cve-modal-title").textContent = cve;
+    $("cve-modal-kicker").textContent = "CISA Known Exploited Vulnerability";
+    $("cve-modal-sub").textContent = [item.vendor_project, item.product].filter(Boolean).join(" / ") + (item.vulnerability_name ? ` · ${item.vulnerability_name}` : "");
+
+    const cvss = (nvd.cvss && nvd.cvss.length ? nvd.cvss : cna.cvss) || [];
+    const top = cvss[0];
+    const epss = epssFor(cve);
+    const ransom = item.known_ransomware_campaign_use === "Known";
+    const ssvc = cna.ssvc || null;
+
+    // ----- Summary badges
+    const chips = [];
+    if (top && typeof top.score === "number")
+      chips.push(`<span class="cve-chip ${cvssClass(top.score)}"><b>${top.score.toFixed(1)}</b> CVSS ${escapeHtml(top.v)} ${escapeHtml(top.sev || "")}</span>`);
+    if (epss)
+      chips.push(
+        `<span class="cve-chip ${epss.percentile >= 0.9 ? "badge-malicious" : "badge-info"}"><b>${(epss.epss * 100).toFixed(1)}%</b> EPSS · ${(epss.percentile * 100).toFixed(0)}th pct</span>`
+      );
+    chips.push(
+      ransom
+        ? `<span class="cve-chip badge-malicious"><b>Ransomware</b> known use</span>`
+        : `<span class="cve-chip badge-info"><b>Ransomware</b> ${escapeHtml(item.known_ransomware_campaign_use || "unknown")}</span>`
+    );
+    if (item.due_date) chips.push(`<span class="cve-chip badge-info"><b>Due</b> ${escapeHtml(item.due_date)}</span>${dueBadge(item.due_date)}`);
+    const summary = `<div class="cve-chips">${chips.join("")}</div>`;
+
+    const nav = `<nav class="cve-nav" aria-label="Sections">${[
+      ["vuln", "Vulnerability"],
+      ["threat", "Threat profile"],
+      ["attack", "Attack"],
+      ["fix", "Remediation"],
+    ]
+      .map(([id, t]) => `<button type="button" class="cve-nav-btn" data-cve-jump="cve-sec-${id}">${t}</button>`)
+      .join("")}</nav>`;
+
+    const loadingNote = loading ? `<p class="drawer-note cve-loading">Loading NVD / MITRE detail&hellip;</p>` : "";
+    const noDetail = !loading && !detail ? `<p class="drawer-note">No extended detail for this CVE yet. It is filled in by the daily intel run.</p>` : "";
+
+    // ----- Vulnerability
+    const desc = nvd.desc || cna.desc || item.short_description;
+    const cwes = [...new Set([...(nvd.cwe || []), ...(cna.cwe || []), ...(Array.isArray(item.cwes) ? item.cwes : [])])].filter((c) =>
+      /^CWE-\d{1,5}$/.test(c)
+    );
+    const cweHtml = cwes.length
+      ? cwes
+          .map((c) => {
+            const name = cweNames[c] ? ` ${cweNames[c]}` : "";
+            return `<div>${extLink(`https://cwe.mitre.org/data/definitions/${c.slice(4)}.html`, c)}${escapeHtml(name ? ` —${name}` : "")}</div>`;
+          })
+          .join("")
+      : "";
+    const cvssRows = cvss
+      .map(
+        (c) =>
+          `<tr><td>${escapeHtml(c.v)}</td><td><span class="badge ${cvssClass(c.score)}">${typeof c.score === "number" ? c.score.toFixed(1) : "—"} ${escapeHtml(c.sev || "")}</span></td><td class="mono cve-vec">${escapeHtml(c.vec || "")}</td><td>${escapeHtml(c.src || "")}</td></tr>`
+      )
+      .join("");
+    const products = (nvd.products && nvd.products.length ? nvd.products : cna.affected) || [];
+    const moreProducts = nvd.products_total > (nvd.products || []).length ? nvd.products_total - nvd.products.length : 0;
+    const vulnBody =
+      (desc ? `<p class="cve-desc">${escapeHtml(desc)}</p>` : "") +
+      (item.short_description && desc !== item.short_description
+        ? `<p class="drawer-note"><b>CISA summary:</b> ${escapeHtml(item.short_description)}</p>`
+        : "") +
+      drawerFields([
+        ["Weakness (CWE)", cweHtml],
+        ["Published", escapeHtml(nvd.published || cna.published || "")],
+        ["Last modified", escapeHtml(nvd.modified || "")],
+        ["NVD status", escapeHtml(nvd.status || "")],
+        ["Vendor / product", escapeHtml([item.vendor_project, item.product].filter(Boolean).join(" / "))],
+      ]) +
+      (cvssRows
+        ? `<table class="cve-cvss"><thead><tr><th>CVSS</th><th>Score</th><th>Vector</th><th>Source</th></tr></thead><tbody>${cvssRows}</tbody></table>`
+        : "") +
+      (products.length
+        ? `<h4 class="cve-sub">Affected products</h4><ul class="cve-products">${products.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}${
+            moreProducts ? `<li class="drawer-dim">and ${moreProducts.toLocaleString()} more configurations (see NVD)</li>` : ""
+          }</ul>`
+        : "");
+
+    // ----- Threat profile
+    const actors = Array.isArray(detail?.actors) ? detail.actors : [];
+    const kindLabel = { group: "Threat group", campaign: "Campaign", software: "Malware / tool" };
+    const actorHtml = actors.length
+      ? `<ul class="cve-actors">${actors
+          .map((a) => {
+            const url = attackActorUrl(a);
+            const name = escapeHtml(a.name || a.id || "?");
+            return `<li><span class="tag">${escapeHtml(kindLabel[a.kind] || a.kind || "")}</span> ${url ? extLink(url, a.name || a.id) : name}${a.id ? ` <span class="drawer-dim mono">${escapeHtml(a.id)}</span>` : ""}</li>`;
+          })
+          .join("")}</ul>`
+      : `<p class="drawer-dim">No MITRE ATT&amp;CK group, campaign or software cites this CVE.</p>`;
+    const pulses = otxPulsesFor(cve);
+    const pulseHtml = pulses.length
+      ? `<h4 class="cve-sub">OTX pulses in the current feed</h4><ul class="cve-actors">${pulses
+          .map(
+            (p) =>
+              `<li>${escapeHtml(p.name || "")} <span class="triage-date">${escapeHtml(drawerDate(p.created))}</span> ${drawerShowButton("otx", p.name || "", "Show in OTX table")}</li>`
+          )
+          .join("")}</ul>`
+      : "";
+    const watchTerm = state.kevWatch?.termFor?.get(cve);
+    const threatBody =
+      drawerFields([
+        [
+          "Ransomware use",
+          ransom
+            ? `<span class="ransomware-yes">Known</span> <span class="drawer-dim">CISA has seen this CVE used in ransomware campaigns</span>`
+            : escapeHtml(item.known_ransomware_campaign_use || "Unknown"),
+        ],
+        ["Exploitation (SSVC)", ssvc?.Exploitation ? `<span class="badge ${ssvc.Exploitation === "active" ? "badge-malicious" : "badge-unclassified"}">${escapeHtml(ssvc.Exploitation)}</span>` : ""],
+        ["Automatable", ssvc?.Automatable ? `<span class="badge ${ssvc.Automatable === "yes" ? "badge-malicious" : "badge-info"}">${escapeHtml(ssvc.Automatable)}</span>` : ""],
+        ["Technical impact", ssvc?.["Technical Impact"] ? `<span class="badge ${ssvc["Technical Impact"] === "total" ? "badge-malicious" : "badge-unclassified"}">${escapeHtml(ssvc["Technical Impact"])}</span>` : ""],
+        ["Exploit probability", epss ? `${(epss.epss * 100).toFixed(2)}% in the next 30 days (EPSS ${escapeHtml(epss.date || "")})` : ""],
+        ["Added to KEV", escapeHtml(item.date_added || "")],
+        ["Your watchlist", watchTerm ? `<span class="watch-term">${escapeHtml(watchTerm)}</span>` : ""],
+      ]) +
+      `<h4 class="cve-sub">Known threat actors</h4>${actorHtml}` +
+      pulseHtml;
+
+    // ----- Attack
+    const tech = Array.isArray(detail?.attack) ? detail.attack : [];
+    const groupsOrder = [
+      ["exploitation_technique", "How it is exploited"],
+      ["primary_impact", "Primary impact"],
+      ["secondary_impact", "Secondary impact"],
+    ];
+    const techGroups = groupsOrder
+      .map(([type, label]) => [label, tech.filter((t) => t.type === type)])
+      .concat([["Other", tech.filter((t) => !groupsOrder.some(([g]) => g === t.type))]])
+      .filter(([, list]) => list.length);
+    const techHtml = techGroups.length
+      ? techGroups
+          .map(
+            ([label, list]) =>
+              `<h4 class="cve-sub">${escapeHtml(label)}</h4><ul class="cve-tech">${list
+                .map((t) => {
+                  const url = attackTechniqueUrl(t.id);
+                  const title = `${t.id} ${t.name || ""}`.trim();
+                  return `<li>${url ? extLink(url, title) : escapeHtml(title)}${t.comment ? `<p class="drawer-note">${escapeHtml(t.comment)}</p>` : ""}</li>`;
+                })
+                .join("")}</ul>`
+          )
+          .join("")
+      : `<p class="drawer-dim">No ATT&amp;CK technique mapping for this CVE in MITRE CTID's KEV mappings.</p>`;
+    const vec = (cvss.find((c) => /^CVSS:[34]/.test(c.vec || "")) || {}).vec;
+    const plain = cvssPlain(vec);
+    const likely = techGroups.length ? null : likelyTechnique(vec);
+    const refs = [];
+    const seenUrl = new Set();
+    for (const r of [...(nvd.refs || []), ...(cna.refs || [])]) {
+      if (!r || !safeUrl(r.url) || seenUrl.has(r.url)) continue;
+      seenUrl.add(r.url);
+      refs.push(r);
+    }
+    const isTag = (r, re) => (r.tags || []).some((t) => re.test(t));
+    const exploitRefs = refs.filter((r) => isTag(r, /exploit/i));
+    const attackBody =
+      (plain.length ? drawerFields(plain.map(([k, v]) => [k, escapeHtml(v)])) : "") +
+      techHtml +
+      (likely
+        ? `<h4 class="cve-sub">Likely technique</h4><ul class="cve-tech"><li>${extLink(attackTechniqueUrl(likely[0]), `${likely[0]} ${likely[1]}`)}<p class="drawer-note">Inferred from the CVSS vector, not a curated mapping.</p></li></ul>`
+        : "") +
+      (exploitRefs.length ? `<h4 class="cve-sub">Exploit write-ups</h4>${cveLinkList(exploitRefs)}` : "");
+
+    // ----- Remediation
+    const noteUrls = String(item.notes || "")
+      .split(/\s*;\s*|\s+/)
+      .map((s) => s.trim())
+      .filter((s) => safeUrl(s));
+    const advisory = refs.filter((r) => isTag(r, /vendor.?advisory|patch|mitigation/i) && !noteUrls.includes(r.url));
+    const otherRefs = refs.filter((r) => !advisory.includes(r) && !exploitRefs.includes(r) && !noteUrls.includes(r.url));
+    const lookups = [
+      ["NVD", `https://nvd.nist.gov/vuln/detail/${cve}`],
+      ["CVE.org", `https://www.cve.org/CVERecord?id=${cve}`],
+      ["CISA KEV catalog", `https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=${cve}`],
+      ["FIRST EPSS", `https://api.first.org/data/v1/epss?cve=${cve}`],
+    ];
+    const fixBody =
+      drawerFields([
+        ["Required action", escapeHtml(item.required_action || "")],
+        ["Due date", item.due_date ? `${escapeHtml(item.due_date)} ${dueBadge(item.due_date)}` : ""],
+      ]) +
+      (noteUrls.length ? `<h4 class="cve-sub">CISA notes (vendor advisories)</h4>${cveLinkList(noteUrls.map((url) => ({ url })))}` : "") +
+      (advisory.length ? `<h4 class="cve-sub">Advisories and patches</h4>${cveLinkList(advisory)}` : "") +
+      (otherRefs.length ? `<details class="cve-more"><summary>Other references (${otherRefs.length})</summary>${cveLinkList(otherRefs)}</details>` : "") +
+      `<h4 class="cve-sub">Look up</h4><ul class="drawer-links">${lookups.map(([t, h]) => `<li>${extLink(h, t)}</li>`).join("")}</ul>`;
+
+    // ----- Sources footer
+    const src = meta?.sources || {};
+    const srcLabel = { nvd: "NVD", cvelist: "CVE.org / CISA ADP", attack_mappings: "CTID KEV→ATT&CK", attack_actors: "MITRE ATT&CK" };
+    const srcHtml = Object.keys(srcLabel)
+      .filter((k) => src[k])
+      .map((k) => {
+        const s = src[k];
+        const when = s.fetched_at ? fmtDate(s.fetched_at) : "never";
+        return `<span class="tag ${s.status === "ok" ? "" : "cve-src-err"}" title="${escapeHtml(s.note || "")}">${escapeHtml(srcLabel[k])}: ${escapeHtml(when)}</span>`;
+      })
+      .join("");
+
+    $("cve-modal-body").innerHTML =
+      `<section class="drawer-section drawer-summary">${summary}${nav}${loadingNote}${noDetail}</section>` +
+      cveSection("vuln", "Vulnerability", vulnBody) +
+      cveSection("threat", "Threat profile", threatBody) +
+      cveSection("attack", "Attack", attackBody, "Techniques from MITRE CTID's KEV → ATT&amp;CK mappings, where mapped.") +
+      cveSection("fix", "Remediation", fixBody) +
+      (srcHtml ? `<section class="drawer-section"><p class="drawer-note">Data as of: ${srcHtml}</p></section>` : "");
+  }
+
+  async function openCveModal(cve, trigger) {
+    const modal = $("cve-modal");
+    const mm = CVE_ID_RE.exec(cve || "");
+    if (!modal || !mm) return;
+    state.cveModal = { cve, trigger: trigger || null, detail: null, meta: null, loading: true, item: kevItemFor(cve) };
+    try {
+      renderCveModal();
+    } catch (e) {
+      state.cveModal = null;
+      console.error("CVE pop-up failed to render:", e);
+      return;
+    }
+    $("cve-modal-body").scrollTop = 0;
+    modal.hidden = false;
+    $("cve-modal-backdrop").hidden = false;
+    setBackgroundInert(true);
+    $("cve-modal-close").focus();
+
+    const [meta, shard] = await Promise.all([loadKevMeta(), loadKevShard(mm[1])]);
+    const m = state.cveModal;
+    if (!m || m.cve !== cve) return; // closed or switched meanwhile
+    m.meta = meta;
+    m.detail = shard?.cves?.[cve] || null;
+    m.loading = false;
+    const body = $("cve-modal-body");
+    const top = body.scrollTop;
+    try {
+      renderCveModal();
+    } catch (e) {
+      console.error("CVE pop-up failed to render detail:", e);
+    }
+    body.scrollTop = top;
+  }
+
+  function closeCveModal(restoreFocus = true) {
+    const m = state.cveModal;
+    if (!m) return;
+    state.cveModal = null;
+    $("cve-modal").hidden = true;
+    $("cve-modal-backdrop").hidden = true;
+    setBackgroundInert(false);
+    if (!restoreFocus) return;
+    let target = m.trigger && m.trigger.isConnected ? m.trigger : null;
+    if (!target && window.CSS?.escape) target = document.querySelector(`button[data-cve="${CSS.escape(m.cve)}"]`);
+    if (target) target.focus();
+  }
+
+  // Called at the end of render(): an open pop-up follows the refreshed KEV entry.
+  function refreshCveModal() {
+    if (!state.cveModal) return;
+    const body = $("cve-modal-body");
+    const top = body.scrollTop;
+    try {
+      renderCveModal();
+    } catch (e) {
+      console.error("CVE pop-up failed to refresh:", e);
+    }
+    body.scrollTop = top;
+  }
+
+  function initCveModal() {
+    const modal = $("cve-modal");
+    if (!modal) return;
+
+    document.addEventListener("click", (ev) => {
+      if (state.cveModal || state.drawer) return;
+      const trigger = ev.target.closest("button[data-cve]");
+      if (!trigger) return;
+      ev.preventDefault();
+      openCveModal(trigger.getAttribute("data-cve"), trigger);
+    });
+
+    $("cve-modal-close").addEventListener("click", () => closeCveModal());
+    $("cve-modal-backdrop").addEventListener("click", () => closeCveModal());
+
+    $("cve-modal-body").addEventListener("click", (ev) => {
+      const jump = ev.target.closest("[data-cve-jump]");
+      if (jump) {
+        const sec = $(jump.getAttribute("data-cve-jump"));
+        if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      const btn = ev.target.closest(".drawer-show");
+      if (!btn) return;
+      const feed = btn.getAttribute("data-drawer-feed");
+      closeCveModal(false);
+      scrollToMatch(feed, btn.getAttribute("data-drawer-q"));
+    });
+
+    document.addEventListener("keydown", (ev) => {
+      if (!state.cveModal) return;
+      if (ev.key === "Escape") {
+        ev.preventDefault();
+        closeCveModal();
+        return;
+      }
+      if (ev.key === "Tab") {
+        const els = Array.from(modal.querySelectorAll("button, a[href], summary")).filter((el) => !el.disabled && el.offsetParent !== null);
+        if (!els.length) return;
+        const first = els[0];
+        const last = els[els.length - 1];
+        if (ev.shiftKey && (document.activeElement === first || !modal.contains(document.activeElement))) {
+          last.focus();
+          ev.preventDefault();
+        } else if (!ev.shiftKey && (document.activeElement === last || !modal.contains(document.activeElement))) {
           first.focus();
           ev.preventDefault();
         }
@@ -2405,7 +2883,13 @@
 
     cisa_kev: {
       columns: [
-        { key: "cve_id", label: "CVE ID", sortValue: (i) => i.cve_id || "", render: (i) => `<span class="mono">${escapeHtml(i.cve_id)}</span>` },
+        {
+          key: "cve_id",
+          label: "CVE ID",
+          sortValue: (i) => i.cve_id || "",
+          // Opens the CVE detail pop-up (initCveModal).
+          render: (i) => (CVE_ID_RE.test(i.cve_id || "") ? cveOpenButton(i.cve_id) : `<span class="mono">${escapeHtml(i.cve_id)}</span>`),
+        },
         {
           key: "vendor_project",
           label: "Vendor / Product",
@@ -2608,6 +3092,7 @@
     syncTabs();
     renderSinceSummary();
     refreshIocDrawer();
+    refreshCveModal();
   }
 
   // ---------- Header clock ----------
@@ -4304,6 +4789,7 @@
       console.error("Vendor watchlist failed to initialize:", e);
     }
     initIocDrawer();
+    initCveModal();
     try {
       initShareLinks();
     } catch (e) {

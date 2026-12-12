@@ -58,6 +58,10 @@ def main():
                 "required_action": entry.get("requiredAction"),
                 "due_date": entry.get("dueDate"),
                 "known_ransomware_campaign_use": entry.get("knownRansomwareCampaignUse"),
+                # Vendor advisory / patch URLs (";"-separated) and CWE ids,
+                # shown in the CVE detail pop-up.
+                "notes": entry.get("notes"),
+                "cwes": entry.get("cwes") or [],
             }
             for entry in payload.get("vulnerabilities", [])
         ]
