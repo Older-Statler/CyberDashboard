@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T09:42:23Z",
+  "generated_at": "2026-12-12T03:10:15Z",
   "window_hours": 48,
   "sources": [
     {
       "name": "NCSC",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "The Register",
@@ -15,12 +15,12 @@
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 5
+      "count": 7
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "name": "The Guardian",
@@ -50,12 +50,156 @@
   ],
   "items": [
     {
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-12T00:28:04Z",
+      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+      "uk_focus": true
+    },
+    {
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "source": "The Guardian",
+      "published": "2026-12-11T22:48:21Z",
+      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites…",
+      "uk_focus": false
+    },
+    {
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "source": "The Register",
+      "published": "2026-12-11T21:14:28Z",
+      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+      "uk_focus": false
+    },
+    {
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
       "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-11T09:38:04Z",
+      "published": "2026-12-11T20:56:01Z",
       "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
       "uk_focus": false
+    },
+    {
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "link": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+      "source": "The Register",
+      "published": "2026-12-11T19:31:02Z",
+      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+      "uk_focus": false
+    },
+    {
+      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+      "link": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+      "source": "The Register",
+      "published": "2026-12-11T17:56:49Z",
+      "summary": "Repo slinger softens prompt language but leaves admins without an opt-out",
+      "uk_focus": false
+    },
+    {
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-11T16:21:44Z",
+      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+      "uk_focus": false
+    },
+    {
+      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+      "link": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+      "source": "The Register",
+      "published": "2026-12-11T15:48:14Z",
+      "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
+      "uk_focus": false
+    },
+    {
+      "title": "NCA puts UK cyber defenders to the test",
+      "link": "https://www.computerweekly.com/news/366655750/NCA-puts-UK-cyber-defenders-to-the-test",
+      "source": "Computer Weekly",
+      "published": "2026-12-11T14:19:00Z",
+      "summary": "Over 200 specialists from law enforcement and government took part in the largest ever cyber attack exercise ever held in the UK.",
+      "uk_focus": true
+    },
+    {
+      "title": "UK DIY chains pull websites offline after apparent cyber attack",
+      "link": "https://www.computerweekly.com/news/366655838/UK-DIY-chains-pull-websites-offline-after-apparent-cyber-attack",
+      "source": "Computer Weekly",
+      "published": "2026-12-11T14:14:00Z",
+      "summary": "UK home improvement retailers B&Q and Wickes, and trade supplier Travis Perkins are suffering an outage apparently caused by a ransomware attack.",
+      "uk_focus": true
+    },
+    {
+      "title": "VIP passports exposed by Swiss cheese border security",
+      "link": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+      "source": "The Register",
+      "published": "2026-12-11T14:01:00Z",
+      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
+      "uk_focus": false
+    },
+    {
+      "title": "Home Office ‘blocking’ prominent expert from giving evidence on ‘backdoor’ order, says Apple",
+      "link": "https://www.computerweekly.com/news/366655912/Home-Office-blocking-prominent-expert-from-giving-evidence-on-backdoor-order-says-Apple",
+      "source": "Computer Weekly",
+      "published": "2026-12-11T13:20:00Z",
+      "summary": "Apple told a court that the UK home secretary is interfering in its legal case against the Home Office by ‘circumscribing’ who Apple can appoint as an expert witness",
+      "uk_focus": true
+    },
+    {
+      "title": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
+      "link": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-11T13:15:00Z",
+      "summary": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle",
+      "uk_focus": false
+    },
+    {
+      "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+      "link": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+      "source": "The Guardian",
+      "published": "2026-12-11T12:46:46Z",
+      "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan The UK government is urgently investigating claims a security researcher accessed the personal information of world leaders, including prime ministers and royals,…",
+      "uk_focus": true
+    },
+    {
+      "title": "Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw",
+      "link": "https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-11T11:20:00Z",
+      "summary": "Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS",
+      "uk_focus": false
+    },
+    {
+      "title": "US investigates more hacks of defence infrastructure",
+      "link": "https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure",
+      "source": "Computer Weekly",
+      "published": "2026-12-11T10:25:00Z",
+      "summary": "US government bodies remain a key target in an ongoing wave of AI-linked cyber attacks, as reports emerge of multiple incidents affecting defensive infrastructure",
+      "uk_focus": false
+    },
+    {
+      "title": "GAIA-X needs a product, a price, and a support desk. Fast",
+      "link": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+      "source": "The Register",
+      "published": "2026-12-11T10:15:00Z",
+      "summary": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
+      "uk_focus": false
+    },
+    {
+      "title": "Cyber Bill is almost sorted but much work still to be done",
+      "link": "https://www.computerweekly.com/opinion/Cyber-Bill-is-almost-sorted-but-much-work-still-to-be-done",
+      "source": "Computer Weekly",
+      "published": "2026-12-11T09:44:00Z",
+      "summary": "The Cyber Security and Resilience Bill is heading towards statute, but its progress through Parliament cannot be an indicator that all the issues have been resolved",
+      "uk_focus": true
+    },
+    {
+      "title": "The UK's cyber ASBOs could work just as well… and that’s the problem",
+      "link": "https://www.computerweekly.com/opinion/The-UKs-cyber-ASBOs-could-work-just-as-well-and-thats-the-problem",
+      "source": "Computer Weekly",
+      "published": "2026-12-11T09:07:00Z",
+      "summary": "The UK's proposed Cyber Risk Orders - already being termed Cyber ASBOs - could end up being as successful as actual ASBOs, and that isn't a good thing.",
+      "uk_focus": true
     },
     {
       "title": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds",
@@ -64,14 +208,6 @@
       "published": "2026-12-11T09:00:00Z",
       "summary": "ISC2 has found that 25% of organizations have experienced cybersecurity layoffs in the past year, with AI viewed as a major contributing factor",
       "uk_focus": false
-    },
-    {
-      "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
-      "link": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
-      "source": "The Guardian",
-      "published": "2026-12-11T08:34:21Z",
-      "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan The UK government is urgently investigating claims a security researcher accessed the personal information of world leaders, including passports and visa information…",
-      "uk_focus": true
     },
     {
       "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
@@ -176,142 +312,6 @@
       "published": "2026-12-10T10:00:00Z",
       "summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
       "uk_focus": true
-    },
-    {
-      "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
-      "link": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
-      "source": "The Register",
-      "published": "2026-12-10T02:21:12Z",
-      "summary": "More hacks roil nation after Woolworths closed web stores and told people to shop with DoorDash … which got attacked",
-      "uk_focus": false
-    },
-    {
-      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
-      "link": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
-      "source": "The Register",
-      "published": "2026-12-10T00:08:44Z",
-      "summary": "The Gentlemen came calling and the AI chipmaker didn't answer",
-      "uk_focus": false
-    },
-    {
-      "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
-      "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
-      "source": "The Register",
-      "published": "2026-12-09T20:52:52Z",
-      "summary": "Thanks, AI",
-      "uk_focus": false
-    },
-    {
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-09T19:19:54Z",
-      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
-      "uk_focus": false
-    },
-    {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-09T19:05:08Z",
-      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-      "uk_focus": true
-    },
-    {
-      "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
-      "link": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
-      "source": "The Register",
-      "published": "2026-12-09T17:59:00Z",
-      "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
-      "uk_focus": false
-    },
-    {
-      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-      "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-      "source": "The Guardian",
-      "published": "2026-12-09T17:11:36Z",
-      "summary": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has…",
-      "uk_focus": true
-    },
-    {
-      "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
-      "link": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-09T16:00:00Z",
-      "summary": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
-      "uk_focus": false
-    },
-    {
-      "title": "Anthropic bans use of Claude to break cryptography",
-      "link": "https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography",
-      "source": "Computer Weekly",
-      "published": "2026-12-09T15:40:00Z",
-      "summary": "Anthropic rolls out new restrictions on the use of its Claude AI model to probe the cryptographic algorithms that protect sensitive data all over the world",
-      "uk_focus": false
-    },
-    {
-      "title": "Threat actors seize on Microsoft NemesIIS flaw",
-      "link": "https://www.computerweekly.com/news/366655794/Threat-actors-seize-on-Microsoft-NemesIIS-flaw",
-      "source": "Computer Weekly",
-      "published": "2026-12-09T15:26:00Z",
-      "summary": "An IIS flaw disclosed in the December Patch Tuesday update is being rapidly weaponised and exploited by threat actors",
-      "uk_focus": false
-    },
-    {
-      "title": "Cobalt Strike Returns Online After AI-Driven Cyber Incident",
-      "link": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-09T14:30:00Z",
-      "summary": "Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident",
-      "uk_focus": false
-    },
-    {
-      "title": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
-      "link": "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-09T14:00:00Z",
-      "summary": "StormStealer pulls its final stage from a video that plays as a short black clip",
-      "uk_focus": false
-    },
-    {
-      "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
-      "link": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
-      "source": "The Register",
-      "published": "2026-12-09T13:23:00Z",
-      "summary": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
-      "uk_focus": false
-    },
-    {
-      "title": "Security vulnerability in One Login still not fixed 18 months after discovery",
-      "link": "https://www.computerweekly.com/news/366655651/Security-vulnerability-in-One-Login-still-not-fixed-18-months-after-discovery",
-      "source": "Computer Weekly",
-      "published": "2026-12-09T13:08:00Z",
-      "summary": "A vulnerability that could allow attackers privileged administrator access to the UK government’s flagship digital identity system has yet to be resolved, more than 18 months after it was revealed",
-      "uk_focus": true
-    },
-    {
-      "title": "UK plans new powers to keep suspected hackers on a tight leash",
-      "link": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
-      "source": "The Register",
-      "published": "2026-12-09T12:01:23Z",
-      "summary": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
-      "uk_focus": true
-    },
-    {
-      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
-      "link": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
-      "source": "NCSC",
-      "published": "2026-12-09T12:00:00Z",
-      "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
-      "uk_focus": true
-    },
-    {
-      "title": "The Security Interviews: Abnormal AI’s Patti Titus and her squiggly career path",
-      "link": "https://www.computerweekly.com/news/366655688/The-Security-Interviews-Patti-Titus-Abnormal-AI",
-      "source": "Computer Weekly",
-      "published": "2026-12-09T11:25:00Z",
-      "summary": "Patti Titus may have followed an unconventional career path and ploughed her own distinctive furrow, but she has assumed the CISO role an impressive seven times and lived to tell the tale",
-      "uk_focus": false
     }
   ]
 }
