@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:10:15Z",
+  "generated_at": "2026-12-12T18:51:19Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 9
+      "count": 6
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 9
+      "count": 3
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 2
+      "count": 4
     },
     {
       "name": "ITPro",
@@ -40,7 +40,7 @@
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     {
       "name": "Tech Monitor",
@@ -50,18 +50,34 @@
   ],
   "items": [
     {
-      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+      "link": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+      "source": "The Guardian",
+      "published": "2026-12-12T16:29:55Z",
+      "summary": "UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems. The UK…",
+      "uk_focus": true
+    },
+    {
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "source": "The Guardian",
+      "published": "2026-12-12T11:22:22Z",
+      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after…",
+      "uk_focus": false
+    },
+    {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-12T00:28:04Z",
-      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "uk_focus": true
+      "published": "2026-12-12T11:14:55Z",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "uk_focus": false
     },
     {
       "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
       "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
       "source": "The Guardian",
-      "published": "2026-12-11T22:48:21Z",
+      "published": "2026-12-12T03:13:27Z",
       "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites…",
       "uk_focus": false
     },
@@ -210,108 +226,12 @@
       "uk_focus": false
     },
     {
-      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
-      "link": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
-      "source": "The Register",
-      "published": "2026-12-10T17:10:00Z",
-      "summary": "No workaround is available, but a patch is",
-      "uk_focus": false
-    },
-    {
-      "title": "Frontier AI agents keep mum about past indiscretions",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
-      "source": "The Register",
-      "published": "2026-12-10T16:35:34Z",
-      "summary": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
-      "uk_focus": false
-    },
-    {
-      "title": "Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware",
-      "link": "https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-10T16:00:00Z",
-      "summary": "PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails",
-      "uk_focus": false
-    },
-    {
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-10T13:26:22Z",
-      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-      "uk_focus": false
-    },
-    {
-      "title": "AI Safety Institute proposes voluntary guardrails for frontier AI",
-      "link": "https://www.computerweekly.com/news/366655628/AI-Safety-Institute-proposes-voluntary-guardrails-for-frontier-AI",
-      "source": "Computer Weekly",
-      "published": "2026-12-10T13:01:00Z",
-      "summary": "Tamper-proof monitoring and independent risk assessment are among the draft recommendations of the state-backed organisation",
-      "uk_focus": false
-    },
-    {
-      "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
-      "link": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-10T12:45:00Z",
-      "summary": "ITRC data finds SMB breach volumes decreased in 2026 but customers are still paying the price",
-      "uk_focus": false
-    },
-    {
-      "title": "HashiCorp Halts HCP Terraform Over Unauthorized Access",
-      "link": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-10T12:30:00Z",
-      "summary": "HashiCorp suspended HCP Terraform while it investigates unauthorized access inside the service",
-      "uk_focus": false
-    },
-    {
-      "title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
-      "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-10T11:45:00Z",
-      "summary": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
-      "uk_focus": false
-    },
-    {
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-10T11:25:53Z",
-      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
-      "uk_focus": false
-    },
-    {
-      "title": "Smashing Security podcast #496: Did a router maker just burgle its own customers?",
-      "link": "https://grahamcluley.com/smashing-security-podcast-496/",
+      "title": "Emperador ransomware: What you need to know",
+      "link": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know",
       "source": "Graham Cluley",
-      "published": "2026-12-10T11:01:57Z",
-      "summary": "Your house is burgled, so you call a locksmith. They fix the lock, and everything seems fine. Two weeks later, your video doorbell shows someone letting themselves in again. It's the locksmith, and they've only just got round to mentioning it. That's basically what a router…",
+      "published": "2026-12-11T07:22:31Z",
+      "summary": "Emperador ransomware has claimed 60+ victims, including a reported $80M Nestlé demand. Learn how its SystemKiller tool works and how to defend your business in my article on the Fortra blog.",
       "uk_focus": false
-    },
-    {
-      "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
-      "link": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-10T10:51:00Z",
-      "summary": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information",
-      "uk_focus": false
-    },
-    {
-      "title": "E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit",
-      "link": "https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752",
-      "source": "The Register",
-      "published": "2026-12-10T10:01:00Z",
-      "summary": "Make sure you don’t have your business accounts ping an individual employee",
-      "uk_focus": false
-    },
-    {
-      "title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse",
-      "link": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-10T10:00:00Z",
-      "summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
-      "uk_focus": true
     }
   ]
 }
