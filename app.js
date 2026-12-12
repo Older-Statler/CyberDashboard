@@ -31,6 +31,7 @@
     ransomwareVictims: null,
     ransomwareTrends: null,
     rwTrendDays: 30, // Ransomware tab trends window, one of RWT_WINDOWS
+    rwTableCountry: null, // Ransomware tab: country code (or RWT_UNKNOWN) picked in Top countries, filters the victims table
     ukNews: null,
     epssMovers: null, // data/epss_movers.json, see "EPSS movers"
     torExits: null,
@@ -2622,6 +2623,10 @@
     if (def?.isWatched && isWatchedOnly(feed)) {
       filtered = filtered.filter(def.isWatched);
     }
+    if (def?.extraFilter) {
+      const keep = def.extraFilter();
+      if (keep) filtered = filtered.filter(keep);
+    }
     if (ts.query) {
       const q = ts.query.toLowerCase();
       filtered = filtered.filter((item) => searchFn(item).toLowerCase().includes(q));
@@ -2669,6 +2674,9 @@
       td.colSpan = columns.length;
       td.className = "empty-note";
       td.textContent = `No rows match the current search or filters (0 of ${items.length.toLocaleString()}). Clear the search box or untick the filters to see them.`;
+      if (feed === "ransomware_victims" && state.rwTableCountry) {
+        td.textContent += " The trends cover 90 days, but this table holds only the latest victims, so a country can have none here.";
+      }
       tr.appendChild(td);
       tbody.appendChild(tr);
     }
@@ -3010,6 +3018,12 @@
         { key: "published", label: "Published", sortValue: (i) => i.published || "", render: (i) => fmtDate(i.published) },
       ],
       searchFn: (i) => `${i.group || ""} ${i.victim || ""} ${i.sector || ""} ${i.country || ""} ${i.domain || ""}`,
+      // The country picked in the trends' Top countries list: an exact
+      // match, since searching "US" would also hit "Business", "Industries"...
+      extraFilter: () => {
+        const cc = state.rwTableCountry;
+        return cc ? (i) => rwtCleanCountry(i.country) === cc : null;
+      },
       defaultSort: { key: "published", dir: "desc" },
       rowKey: (i) => i.url || i.victim,
       sinceCat: "rw",
@@ -3215,6 +3229,8 @@
   //   cc=<XX>           ransomware country filter (two letters)
   //   rwt=<7|30|90>     ransomware_victims only: trends window; omitted at
   //                     the default (30)
+  //   rwc=<XX|->        ransomware_victims only: victims table country
+  //                     filter from Top countries ("-" = not listed)
   //
   // e.g. #tab=cisa_kev&q=fortinet&sort=date_added:asc  or  #ioc=ip:1.2.3.4
   // A bare legacy anchor like #section-cisa_kev is read as its tab.
@@ -3231,7 +3247,7 @@
   const HASH_Q_MAX = 200;
   const HASH_IOC_MAX = 500;
   const HASH_SYNC_MS = 300;
-  const HASH_KEYS = new Set(["tab", "q", "sort", "uk", "ioc", "cc", "rwt"]);
+  const HASH_KEYS = new Set(["tab", "q", "sort", "uk", "ioc", "cc", "rwt", "rwc"]);
   const HASH_TABS = new Map([
     ["correlated", "section-correlated"],
     ["cisa_kev", "section-cisa_kev"],
@@ -3308,7 +3324,7 @@
   // Fragment -> validated view state. Never throws on any input string.
   function parseHashState(raw) {
     const p = readHashPairs(raw);
-    const h = { tab: null, q: null, sort: null, uk: false, ioc: null, cc: null, rwt: null, any: false };
+    const h = { tab: null, q: null, sort: null, uk: false, ioc: null, cc: null, rwt: null, rwc: null, any: false };
 
     const tab = p.get("tab");
     if (tab && HASH_TABS.has(tab)) h.tab = tab;
@@ -3335,7 +3351,10 @@
     const rwt = p.get("rwt");
     if (h.tab === "ransomware_victims" && /^\d{1,2}$/.test(rwt || "") && RWT_WINDOWS.includes(Number(rwt))) h.rwt = Number(rwt);
 
-    h.any = Boolean(h.tab || h.q || h.sort || h.uk || h.ioc || h.cc || h.rwt);
+    const rwc = p.get("rwc");
+    if (h.tab === "ransomware_victims" && rwc && (rwc === RWT_UNKNOWN || /^[A-Za-z]{2}$/.test(rwc))) h.rwc = rwc.toUpperCase();
+
+    h.any = Boolean(h.tab || h.q || h.sort || h.uk || h.ioc || h.cc || h.rwt || h.rwc);
     return h;
   }
 
@@ -3388,6 +3407,7 @@
 
     if ((h.cc || null) !== state.rwCountry) setRwCountry(h.cc);
     if ((h.rwt || RWT_DEFAULT_WINDOW) !== state.rwTrendDays) setRwTrendDays(h.rwt || RWT_DEFAULT_WINDOW);
+    if ((h.rwc || null) !== state.rwTableCountry) setRwTableCountry(h.rwc || state.rwTableCountry);
     syncTabs();
   }
 
@@ -3475,6 +3495,7 @@
     if (tabName === "ransomware_victims" && state.rwTrendDays !== RWT_DEFAULT_WINDOW && rwTrendsModel()) {
       pairs.push(["rwt", String(state.rwTrendDays)]);
     }
+    if (tabName === "ransomware_victims" && state.rwTableCountry) pairs.push(["rwc", state.rwTableCountry]);
 
     const ioc = full && (state.drawer || state.hashPendingIoc);
     if (ioc) pairs.push(["ioc", `${ioc.type}:${ioc.value}`]);
@@ -4411,7 +4432,15 @@
     return `<span class="rwt-delta ${cls}">${txt}<span class="sr-only"> vs prior ${n} days</span></span>`;
   }
 
-  // Top rows for one dimension. Groups and sectors filter the table below.
+  // Same rule as clean_country() in scripts/fetch_ransomware_trends.py, so a
+  // Top countries key matches the victims table's rows.
+  function rwtCleanCountry(value) {
+    const s = String(value || "").trim();
+    return /^[A-Za-z]{2}$/.test(s) ? s.toUpperCase() : RWT_UNKNOWN;
+  }
+
+  // Top rows for one dimension. Groups and sectors search the table below;
+  // countries filter it by exact country (see setRwTableCountry).
   function rwtListHtml(dim, cmp) {
     const { cur, prior } = cmp;
     const n = cur.n;
@@ -4420,17 +4449,27 @@
       .slice(0, RWT_TOP);
     if (!entries.length) return `<p class="rwt-empty">No victims in this window.</p>`;
     const max = entries[0][1];
-    const clickable = dim !== "countries";
+    const isCountry = dim === "countries";
     const rows = entries
       .map(([key, count]) => {
         const p = prior ? prior[dim].get(key) || 0 : null;
         const name = rwtName(dim, key);
         const pct = Math.max(4, Math.round((count / max) * 100));
         const vs = p === null ? "" : `; ${p.toLocaleString()} in the prior ${n} (${rwtSigned(count - p)})`;
-        const canFilter = clickable && key !== RWT_UNKNOWN;
-        const tip = `${name}: ${count.toLocaleString()} victim${count === 1 ? "" : "s"} in the last ${n} days${vs}${canFilter ? ". Click to search the recent-victims table" : ""}`;
-        const attr = canFilter ? ` data-rwt-q="${escapeHtml(key)}" tabindex="0" role="button"` : "";
-        return `<div class="rwt-row${canFilter ? " is-link" : ""}"${attr} title="${escapeHtml(tip)}">
+        const canFilter = isCountry || key !== RWT_UNKNOWN;
+        const active = isCountry && state.rwTableCountry === key;
+        const action = isCountry
+          ? active
+            ? ". Click to clear the recent-victims table's country filter"
+            : ". Click to filter the recent-victims table to this country"
+          : ". Click to search the recent-victims table";
+        const tip = `${name}: ${count.toLocaleString()} victim${count === 1 ? "" : "s"} in the last ${n} days${vs}${canFilter ? action : ""}`;
+        const attr = !canFilter
+          ? ""
+          : isCountry
+            ? ` data-rwt-cc="${escapeHtml(key)}" tabindex="0" role="button" aria-pressed="${active}"`
+            : ` data-rwt-q="${escapeHtml(key)}" tabindex="0" role="button"`;
+        return `<div class="rwt-row${canFilter ? " is-link" : ""}${active ? " is-active" : ""}"${attr} title="${escapeHtml(tip)}">
           <span class="bar-label">${escapeHtml(name)}</span>
           <span class="bar-track"><span class="bar-fill" style="width:${pct}%"></span></span>
           <span class="bar-count">${count.toLocaleString()}</span>
@@ -4505,6 +4544,25 @@
     $("rwt-rising").innerHTML = rwtRisingHtml(risingCmp);
   }
 
+  // Toggle the victims table's country filter (null clears it).
+  function setRwTableCountry(code) {
+    const cc = code && (code === RWT_UNKNOWN || /^[A-Z]{2}$/.test(code)) ? code : null;
+    state.rwTableCountry = cc && cc !== state.rwTableCountry ? cc : null;
+    // "New only" could hide every row of the country just picked.
+    if (state.rwTableCountry) state.since.newOnly.ransomware_victims = false;
+    renderRwTableCountry();
+    renderRwTrends();
+    renderFeed("ransomware_victims");
+  }
+
+  function renderRwTableCountry() {
+    const bar = $("rw-table-filter");
+    if (!bar) return;
+    const cc = state.rwTableCountry;
+    bar.hidden = !cc;
+    if (cc) $("rw-table-filter-btn").textContent = `${rwtName("countries", cc)} ✕`;
+  }
+
   function setRwTrendDays(n) {
     if (!RWT_WINDOWS.includes(n) || n === state.rwTrendDays) return;
     state.rwTrendDays = n;
@@ -4522,14 +4580,23 @@
     const lists = ["click", "keydown"];
     lists.forEach((type) =>
       wrap.addEventListener(type, (ev) => {
-        const row = ev.target.closest("[data-rwt-q]");
+        const row = ev.target.closest("[data-rwt-q], [data-rwt-cc]");
         if (!row) return;
         if (type === "keydown" && ev.key !== "Enter" && ev.key !== " ") return;
         ev.preventDefault();
         const table = document.querySelector("#section-ransomware_victims .table-wrap");
-        scrollToMatch("ransomware_victims", row.getAttribute("data-rwt-q"), table);
+        if (row.hasAttribute("data-rwt-q")) {
+          scrollToMatch("ransomware_victims", row.getAttribute("data-rwt-q"), table);
+          return;
+        }
+        const cc = row.getAttribute("data-rwt-cc");
+        setRwTableCountry(cc);
+        if (state.rwTableCountry) $("rw-table-filter").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        // The list was rebuilt; keep keyboard focus on the same country.
+        if (type === "keydown") wrap.querySelector(`[data-rwt-cc="${CSS.escape(cc)}"]`)?.focus();
       })
     );
+    $("rw-table-filter-btn")?.addEventListener("click", () => setRwTableCountry(null));
 
     // Hover / touch tooltip on the chart: the day under the pointer.
     const chart = $("rwt-chart");

@@ -2437,6 +2437,33 @@ html.is-framed body > :not(.framed-note) {
   cursor: pointer;
 }
 
+.rwt-row.is-active .bar-label {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.rwt-row.is-active .bar-fill {
+  box-shadow: var(--glow-danger);
+}
+
+.rw-table-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.rw-table-filter[hidden] {
+  display: none;
+}
+
+.rw-table-filter .rw-filter {
+  margin-left: 0;
+}
+
 .rwt-row.is-link:hover .bar-label,
 .rwt-row.is-link:focus-visible .bar-label {
   color: var(--text);
