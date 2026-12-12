@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T23:47:43Z",
+  "generated_at": "2026-12-12T22:31:34Z",
   "source": "ransomware.live /v2/victims/<year>/<month>",
   "date_field": "discovered",
   "days_kept": 90,
   "top_n": 15,
-  "through": "2026-12-10",
+  "through": "2026-12-11",
   "months": {
     "2026-09": {
       "fetched_at": "2026-11-15T14:11:28Z",
@@ -19,12 +19,11 @@
       "count": 1123
     },
     "2026-12": {
-      "fetched_at": "2026-12-11T23:47:43Z",
-      "count": 642
+      "fetched_at": "2026-12-12T22:31:34Z",
+      "count": 691
     }
   },
   "days": [
-    {"date":"2026-09-12","total":24,"groups":{"krybit":12,"medusalocker":4,"global":2,"AuditTeam":1,"Vexy Ransomware":1,"emperador":1,"rhysida":1,"securotrop":1,"unsafe":1},"countries":{"US":5,"IN":3,"-":2,"AE":2,"CA":1,"CN":1,"FR":1,"GB":1,"GE":1,"HR":1,"HT":1,"KE":1,"MA":1,"MX":1,"RU":1},"sectors":{"Manufacturing":5,"-":3,"Hospitality":3,"Professional Services":3,"Government & Defense":2,"Other":2,"Technology":2,"Transportation":2,"Education":1,"Healthcare":1},"other":{"countries":1}},
     {"date":"2026-09-13","total":11,"groups":{"AuditTeam":3,"qilin":2,"Barracuda":1,"Doommageddon":1,"Panzer":1,"emperador":1,"krybit":1,"shinyhunters":1},"countries":{"-":3,"IN":2,"DE":1,"FR":1,"GB":1,"RU":1,"TR":1,"US":1},"sectors":{"-":3,"Manufacturing":3,"Transportation":2,"Agriculture and Food Production":1,"Other":1,"Technology":1}},
     {"date":"2026-09-14","total":20,"groups":{"qilin":6,"Booba Project":2,"Eclipse":2,"chaos":2,"genesis":2,"lockbit5":2,"AuditTeam":1,"anubis":1,"insomnia":1,"unsafe":1},"countries":{"US":12,"-":2,"AR":1,"BR":1,"FI":1,"FR":1,"IT":1,"RU":1},"sectors":{"Professional Services":6,"Manufacturing":3,"Other":2,"Technology":2,"Transportation":2,"-":1,"Agriculture and Food Production":1,"Education":1,"Government & Defense":1,"Hospitality":1}},
     {"date":"2026-09-15","total":62,"groups":{"thegentlemen":30,"safepay":9,"qilin":7,"Storm":3,"akira":2,"interlock":2,"metaencryptor":2,"Dark Project":1,"Panzer":1,"ShadowByt3$":1,"Vexy Ransomware":1,"arcusmedia":1,"iah6477":1,"insomnia":1},"countries":{"US":18,"JP":5,"-":4,"CH":3,"DE":3,"ES":3,"IT":3,"PE":3,"BG":2,"BR":2,"IN":2,"AR":1,"AU":1,"CR":1,"FI":1},"sectors":{"Manufacturing":16,"-":6,"Technology":6,"Healthcare":5,"Other":5,"Retail & E-Commerce":5,"Agriculture and Food Production":4,"Professional Services":4,"Education":3,"Energy & Utilities":3,"Financial Services":3,"Government & Defense":2},"other":{"countries":10}},
@@ -113,6 +112,7 @@
     {"date":"2026-12-07","total":66,"groups":{"N0n":26,"2027 Dataleaks":10,"Vortex":5,"incransom":5,"lamashtu":3,"lockbit5":3,"BrainCipher":2,"SilentRansomGroup":2,"SoulGroup":2,"TheCabal":2,"medusalocker":2,"Alduin":1,"Spirals":1,"emperador":1,"qilin":1},"countries":{"US":29,"-":8,"AU":8,"GB":4,"CH":3,"DE":3,"CA":2,"NL":2,"FI":1,"FR":1,"IT":1,"SG":1,"TH":1,"TR":1,"TW":1},"sectors":{"Healthcare":17,"Retail & E-Commerce":17,"-":8,"Professional Services":6,"Manufacturing":5,"Technology":3,"Agriculture and Food Production":2,"Other":2,"Education":1,"Energy & Utilities":1,"Financial Services":1,"Government & Defense":1,"Hospitality":1,"Transportation":1}},
     {"date":"2026-12-08","total":41,"groups":{"BrainCipher":19,"Vortex":3,"payload":3,"play":3,"SilentRansomGroup":2,"aurora":2,"qilin":2,"AiLock":1,"Aoqin":1,"Kotik":1,"Wallstreet":1,"Whitearmor":1,"emperador":1,"morpheus":1},"countries":{"US":12,"CA":8,"-":5,"DE":4,"GB":3,"BR":2,"AU":1,"BD":1,"ES":1,"IR":1,"IT":1,"MX":1,"VN":1},"sectors":{"Technology":7,"Healthcare":6,"-":5,"Other":5,"Professional Services":5,"Manufacturing":3,"Energy & Utilities":2,"Financial Services":2,"Government & Defense":2,"Agriculture and Food Production":1,"Education":1,"Hospitality":1,"Retail & E-Commerce":1}},
     {"date":"2026-12-09","total":94,"groups":{"N0n":41,"Booba Project":12,"safepay":9,"qilin":6,"2027 Dataleaks":4,"pear":4,"rhysida":4,"aurora":3,"lockbit5":3,"BrainCipher":2,"incransom":2,"SilentRansomGroup":1,"azur":1,"blacknevas":1,"emperador":1},"countries":{"GB":43,"US":21,"-":5,"DE":5,"IT":4,"AU":1,"CA":1,"CH":1,"CO":1,"CZ":1,"DO":1,"IL":1,"JP":1,"MX":1,"NL":1},"sectors":{"Retail & E-Commerce":35,"Healthcare":9,"Financial Services":8,"Technology":8,"Education":7,"-":6,"Manufacturing":5,"Other":5,"Professional Services":5,"Government & Defense":4,"Agriculture and Food Production":2},"other":{"countries":6}},
-    {"date":"2026-12-10","total":98,"groups":{"thegentlemen":25,"N0n":24,"ven0m":10,"Orova":5,"qilin":4,"rhysida":4,"HYFLOCK":3,"Wallstreet":2,"aurora":2,"genesis":2,"2027 Dataleaks":1,"Alduin":1,"Eclipse":1,"Inception":1,"OBSOFT":1},"countries":{"US":39,"CH":10,"-":6,"CA":5,"DE":5,"AE":4,"BR":4,"GB":4,"IT":3,"SG":2,"AT":1,"CD":1,"CN":1,"FR":1,"HN":1},"sectors":{"-":33,"Professional Services":16,"Manufacturing":11,"Retail & E-Commerce":8,"Healthcare":7,"Other":7,"Financial Services":5,"Government & Defense":4,"Transportation":4,"Technology":2,"Agriculture and Food Production":1},"other":{"groups":12,"countries":11}}
+    {"date":"2026-12-10","total":98,"groups":{"thegentlemen":25,"N0n":24,"ven0m":10,"Orova":5,"qilin":4,"rhysida":4,"HYFLOCK":3,"Wallstreet":2,"aurora":2,"genesis":2,"2027 Dataleaks":1,"Alduin":1,"Eclipse":1,"Inception":1,"OBSOFT":1},"countries":{"US":39,"CH":10,"-":6,"CA":5,"DE":5,"AE":4,"BR":4,"GB":4,"IT":3,"SG":2,"AT":1,"CD":1,"CN":1,"FR":1,"HN":1},"sectors":{"-":33,"Professional Services":16,"Manufacturing":11,"Retail & E-Commerce":8,"Healthcare":7,"Other":7,"Financial Services":5,"Government & Defense":4,"Transportation":4,"Technology":2,"Agriculture and Food Production":1},"other":{"groups":12,"countries":11}},
+    {"date":"2026-12-11","total":56,"groups":{"thegentlemen":19,"2027 Dataleaks":7,"iah6477":6,"Dark Project":4,"Barracuda":2,"qilin":2,"rhysida":2,"Eclipse":1,"Kotik":1,"N0n":1,"OBSOFT":1,"Onslaught":1,"TheCabal":1,"Whitearmor":1,"anubis":1},"countries":{"US":20,"-":7,"GB":6,"DE":4,"TR":3,"CH":2,"TH":2,"AE":1,"BR":1,"EC":1,"ID":1,"IE":1,"IN":1,"MY":1,"NO":1},"sectors":{"Professional Services":10,"Technology":9,"Retail & E-Commerce":6,"Financial Services":5,"Manufacturing":5,"Healthcare":4,"Other":4,"Transportation":4,"-":3,"Agriculture and Food Production":3,"Education":1,"Energy & Utilities":1,"Hospitality":1},"other":{"groups":6,"countries":4}}
   ]
 }
