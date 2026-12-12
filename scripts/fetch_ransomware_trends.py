@@ -8,8 +8,8 @@ archive).
 
 Why this endpoint
 -----------------
-data/ransomware_victims.json comes from /v2/recentvictims, which returns
-only the latest ~100 victims. The "every 30 minutes" feed workflow
+data/ransomware_victims.json holds only the latest 200 victims
+(/v2/recentvictims topped up from this month listing). The "every 30 minutes" feed workflow
 actually runs every 5-8 hours, and busy days see well over 100 victims,
 so counting those snapshots would undercount. Instead this script uses
 

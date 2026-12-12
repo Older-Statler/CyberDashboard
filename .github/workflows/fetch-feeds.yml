@@ -60,11 +60,12 @@ jobs:
         run: python scripts/fetch_blocklistde.py
         continue-on-error: true
 
-      # Its own file, not part of latest.json. One request per run keeps
-      # well inside ransomware.live's 1 request/minute limit.
+      # Its own file, not part of latest.json. /recentvictims plus this
+      # month's listing (and last month's, 65s later, early in a month).
       - name: Fetch ransomware.live recent victims
         run: python scripts/fetch_ransomware_live.py
         continue-on-error: true
+        timeout-minutes: 8
 
       # UK cyber security headlines from public RSS feeds, last 48h.
       # Its own file, not part of latest.json.

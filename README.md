@@ -228,7 +228,7 @@ A full-width, dark "ops center" layout:
   recent-victims table. Counts are by ransomware.live's *discovered* date, like the 72h view.
   The window is shareable (`rwt=7|30|90`). `fetch_ransomware_trends.py` (daily) reads
   ransomware.live's month listing (`/v2/victims/YYYY/MM`), so counts are exact rather than
-  limited to the 100-victim snapshot. A normal day is one request; the previous month is
+  limited to the 200-victim snapshot. A normal day is one request; the previous month is
   re-counted during the first week of a month, and any gap in the 90-day window refills itself.
   `data/ransomware_trends.json` holds counts only (per day: total, top 15 per dimension plus
   "other"), no per-victim records. The area stays hidden until the file exists.
@@ -291,7 +291,7 @@ data/
   internetdb_view.json    # what the frontend loads: current IPs + badge fields only
   abuseipdb_view.json     #   (rebuilt daily by build_enrichment_views.py)
   spamhaus_drop.json      # full refresh every run — CIDR ranges + SBL IDs
-  ransomware_victims.json # full refresh every run — ~100 most recent victims
+  ransomware_victims.json # full refresh every run — 200 most recent victims
   trends.json             # daily per-feed count rollup, capped at 90 entries
   ransomware_trends.json  # 90 days of daily victim counts by group/country/sector (counts only)
   epss_movers.json        # top 100 EPSS risers + top 50 non-KEV CVEs, rebuilt daily
@@ -365,7 +365,10 @@ index.html / styles.css / app.js  # the dashboard itself
   `app.js`, `styles.css`) makes no calls to any external threat-intel API (only the
   jsDelivr globe libraries described above).
 - **ransomware.live is rate-limited to 1 request/minute per endpoint.** `fetch_ransomware_live.py`
-  only calls one endpoint (`/recentvictims`) once per 30-minute run, so this is trivially respected.
+  calls `/recentvictims` once per 30-minute run, then tops it up to 200 victims from the
+  current month's `/victims/YYYY/MM` listing (plus the previous month, 65 seconds later, early in
+  a month). If that top-up fails, for example a 429 when the daily trends job hits the same
+  endpoint at the same time, the run falls back to the ~100 from `/recentvictims`.
   `fetch_ransomware_trends.py` (daily) uses a different endpoint (`/victims/YYYY/MM`) and spaces
   its requests 65 seconds apart; its first run fetches up to 4 months, so it takes about 3.5
   minutes. In November 2026 ransomware.live's TLS certificate expired for a while; both scripts
