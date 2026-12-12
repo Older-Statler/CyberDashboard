@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:00:19Z",
+ "generated_at": "2026-12-12T08:04:48Z",
  "years": [
   "2002",
   "2004",
@@ -30,34 +30,34 @@
  "sources": {
   "nvd": {
    "status": "error",
-   "checked_at": "2026-12-12T07:58:17Z",
+   "checked_at": "2026-12-12T08:03:37Z",
    "note": "HTTPSConnectionPool(host='services.nvd.nist.gov', port=443): Max retries exceeded with url: /rest/json/cves/2.0?hasKev&resultsPerPage=2000&startIndex=0 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows"
   },
   "attack_mappings": {
    "status": "ok",
-   "checked_at": "2026-12-12T07:58:18Z",
-   "fetched_at": "2026-12-12T07:58:18Z",
+   "checked_at": "2026-12-12T08:03:38Z",
+   "fetched_at": "2026-12-12T08:03:38Z",
    "version": "ATT&CK 16.1 / KEV 07.28.2025",
    "count": 424
   },
   "attack_actors": {
    "status": "ok",
-   "checked_at": "2026-12-12T07:58:19Z",
-   "fetched_at": "2026-12-12T07:58:19Z",
+   "checked_at": "2026-12-12T08:03:39Z",
+   "fetched_at": "2026-12-12T08:03:39Z",
    "count": 165
   },
   "cwe": {
    "status": "error",
-   "checked_at": "2026-12-12T07:58:19Z",
+   "checked_at": "2026-12-12T08:03:39Z",
    "note": "HTTPSConnectionPool(host='cwe.mitre.org', port=443): Max retries exceeded with url: /data/csv/1000.csv.zip (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))"
   },
   "cvelist": {
    "status": "ok",
-   "checked_at": "2026-12-12T08:00:19Z",
-   "fetched_at": "2026-12-12T08:00:19Z",
-   "fetched_this_run": 400,
+   "checked_at": "2026-12-12T08:04:48Z",
+   "fetched_at": "2026-12-12T08:04:48Z",
+   "fetched_this_run": 227,
    "failed_this_run": 0,
-   "coverage": 1200
+   "coverage": 1826
   }
  },
  "cwe_names": {
