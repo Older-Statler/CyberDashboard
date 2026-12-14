@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:40:51Z",
+  "generated_at": "2026-12-14T13:29:16Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 0
+      "count": 5
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "name": "ITPro",
@@ -40,7 +40,7 @@
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Tech Monitor",
@@ -50,36 +50,124 @@
   ],
   "items": [
     {
+      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+      "source": "The Register",
+      "published": "2026-12-14T12:34:00Z",
+      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
+      "uk_focus": true
+    },
+    {
+      "title": "International Law Enforcement Dismantles Kazu Ransomware Operation",
+      "link": "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-14T11:35:00Z",
+      "summary": "An international law enforcement effort led to the arrest of an individual linked to the Kazu ransomware group",
+      "uk_focus": false
+    },
+    {
+      "title": "Remember Gumtree? Time to change that password",
+      "link": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+      "source": "The Register",
+      "published": "2026-12-14T11:33:00Z",
+      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations",
+      "uk_focus": false
+    },
+    {
+      "title": "Travelodge checks in with customers after booking system breach",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+      "source": "The Register",
+      "published": "2026-12-14T10:15:00Z",
+      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu",
+      "uk_focus": false
+    },
+    {
+      "title": "UK Holds Largest Ever Cyber-Attack Exercise",
+      "link": "https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-14T10:15:00Z",
+      "summary": "Hundreds of experts recently gathered for four-and-a-half-day cyber-preparedness exercise",
+      "uk_focus": true
+    },
+    {
+      "title": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
+      "link": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-14T08:57:00Z",
+      "summary": "A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX",
+      "uk_focus": false
+    },
+    {
+      "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+      "link": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+      "source": "The Register",
+      "published": "2026-12-14T06:29:00Z",
+      "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
+      "uk_focus": false
+    },
+    {
+      "title": "Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience",
+      "link": "https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience",
+      "source": "Computer Weekly",
+      "published": "2026-12-14T05:34:00Z",
+      "summary": "From working with OpenAI and Anthropic on emerging AI security capabilities to expanding its regional business, Cohesity is positioning data protection, cyber recovery and AI-powered data insights as pillars of its global strategy",
+      "uk_focus": false
+    },
+    {
+      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+      "source": "The Guardian",
+      "published": "2026-12-14T05:10:05Z",
+      "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial…",
+      "uk_focus": false
+    },
+    {
+      "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+      "link": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "source": "The Guardian",
+      "published": "2026-12-14T04:29:59Z",
+      "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a…",
+      "uk_focus": false
+    },
+    {
+      "title": "What happens when encryption expires before our secrets do?",
+      "link": "https://www.computerweekly.com/news/366655895/What-happens-when-encryption-expires-before-our-secrets-do",
+      "source": "Computer Weekly",
+      "published": "2026-12-14T04:20:00Z",
+      "summary": "Quantum computing threatens today's encryption standards. AI may threaten the shelf life of every encryption standard we invent tomorrow.",
+      "uk_focus": false
+    },
+    {
+      "title": "Where to put the human in an agentic workflow",
+      "link": "https://www.computerweekly.com/feature/Where-to-put-the-human-in-an-agentic-workflow",
+      "source": "Computer Weekly",
+      "published": "2026-12-14T04:00:00Z",
+      "summary": "We are often urged to put a human in the loop of an agentic workflow, which raises some interesting questions on how much oversight is needed",
+      "uk_focus": false
+    },
+    {
+      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+      "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+      "source": "The Register",
+      "published": "2026-12-14T01:08:39Z",
+      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+      "uk_focus": false
+    },
+    {
+      "title": "Eight ways to avoid giving your data away amid Australia’s cyber-attacks",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/australia-cyber-attacks-how-to-protect-personal-data-tips-shopping",
+      "source": "The Guardian",
+      "published": "2026-12-14T01:01:19Z",
+      "summary": "While businesses and government are ultimately responsible for data breaches, a few simple habits can reduce the information you hand over In the wake of a fortnight’s worth of cyber-attacks that have disrupted business and resulted in the privacy of tens of millions of…",
+      "uk_focus": false
+    },
+    {
       "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
       "link": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
       "source": "The Guardian",
       "published": "2026-12-12T16:29:55Z",
       "summary": "UK Atomic Energy Authority confirmed incident on Friday, but it has not disclosed cause or potential perpetrator The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems. The UK…",
       "uk_focus": true
-    },
-    {
-      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-      "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-      "source": "The Guardian",
-      "published": "2026-12-12T11:22:22Z",
-      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after…",
-      "uk_focus": false
-    },
-    {
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-12T11:14:55Z",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "uk_focus": false
-    },
-    {
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-      "source": "The Guardian",
-      "published": "2026-12-12T03:13:27Z",
-      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites…",
-      "uk_focus": false
     }
   ]
 }
