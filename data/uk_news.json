@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:29:16Z",
+  "generated_at": "2026-12-15T10:59:44Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 5
+      "count": 11
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 3
+      "count": 5
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 3
+      "count": 9
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "name": "ITPro",
@@ -35,7 +35,7 @@
     {
       "name": "Graham Cluley",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "BBC News",
@@ -45,10 +45,154 @@
     {
       "name": "Tech Monitor",
       "status": "ok",
-      "count": 0
+      "count": 1
     }
   ],
   "items": [
+    {
+      "title": "CMA orders Meta to allow rival AI agents on WhatsApp",
+      "link": "https://www.techmonitor.ai/news/cma-orders-meta-to-allow-rival-ai-agents-on-whatsapp",
+      "source": "Tech Monitor",
+      "published": "2026-12-15T10:57:22Z",
+      "summary": "The CMA has ordered Meta to allow rival AI agents on WhatsApp while investigating whether the company breached UK competition law.",
+      "uk_focus": true
+    },
+    {
+      "title": "G7 Issues New Advice to Boost SME Cybersecurity",
+      "link": "https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-15T10:30:00Z",
+      "summary": "G7 Cybersecurity Working Group calls for coordinated action to improve the cyber resilience of SMEs",
+      "uk_focus": false
+    },
+    {
+      "title": "Top Cryptographers Call for Loosening of AI Research Restrictions",
+      "link": "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "The world’s top crypto experts want access to AI models to study encryption weaknesses",
+      "uk_focus": false
+    },
+    {
+      "title": "AJ Bell admits intruder accessed customer account information",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+      "source": "The Register",
+      "published": "2026-12-15T09:28:00Z",
+      "summary": "Another British investment platform falls victim to a security breach in less than a week",
+      "uk_focus": true
+    },
+    {
+      "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
+      "link": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+      "source": "The Guardian",
+      "published": "2026-12-15T08:12:43Z",
+      "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast…",
+      "uk_focus": false
+    },
+    {
+      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+      "source": "The Register",
+      "published": "2026-12-14T21:15:00Z",
+      "summary": "From break-in to webshell and SYSTEM-level execution in under 13 hours",
+      "uk_focus": false
+    },
+    {
+      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+      "link": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+      "source": "The Register",
+      "published": "2026-12-14T20:36:27Z",
+      "summary": "The play's the thing, wherein we'll catch the model thinking",
+      "uk_focus": false
+    },
+    {
+      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+      "source": "The Register",
+      "published": "2026-12-14T17:10:38Z",
+      "summary": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course",
+      "uk_focus": false
+    },
+    {
+      "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+      "link": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
+      "source": "The Register",
+      "published": "2026-12-14T16:34:00Z",
+      "summary": "Predator spyware has been central to egregious digital privacy violations worldwide",
+      "uk_focus": false
+    },
+    {
+      "title": "Russia accused of cyber attack on UK energy sector",
+      "link": "https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector",
+      "source": "Computer Weekly",
+      "published": "2026-12-14T16:14:00Z",
+      "summary": "The prime minister has accused Russian intelligence services of orchestrating a targeted cyber attack on a UK energy facility during the summer of 2026",
+      "uk_focus": true
+    },
+    {
+      "title": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
+      "link": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-14T16:00:00Z",
+      "summary": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins",
+      "uk_focus": false
+    },
+    {
+      "title": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
+      "link": "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-14T15:43:00Z",
+      "summary": "The operation resulted in the seizure of over 300 servers used for hosting Akira’s operations and the arrest of an individual suspected of providing bulletproof hosting services to the group",
+      "uk_focus": false
+    },
+    {
+      "title": "UK police support Akira ransomware takedown",
+      "link": "https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown",
+      "source": "Computer Weekly",
+      "published": "2026-12-14T15:08:00Z",
+      "summary": "West Midlands cyber cops played a key role in a multinational operation targeting the Akira ransomware gang, using new legal powers to go after the cyber criminals' operational infrastructure",
+      "uk_focus": true
+    },
+    {
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+      "source": "The Register",
+      "published": "2026-12-14T14:31:00Z",
+      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
+      "uk_focus": false
+    },
+    {
+      "title": "UK Blames Russia's FSB For June Cyber-Attack on Energy Sector",
+      "link": "https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-14T14:30:00Z",
+      "summary": "Britain sanctioned FSB Centre 16, naming it as the unit behind a June attack on its energy sector",
+      "uk_focus": true
+    },
+    {
+      "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris",
+      "source": "Graham Cluley",
+      "published": "2026-12-14T14:16:50Z",
+      "summary": "If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be a sliver of good news. That's because leaving a game of Tetris lying around might be enough to derail an AI agent from hacking your company. Read more in my article on the Hot for…",
+      "uk_focus": false
+    },
+    {
+      "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
+      "link": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
+      "source": "The Guardian",
+      "published": "2026-12-14T14:12:53Z",
+      "summary": "Cattle farmers ‘are the ones that are going to be bearing the brunt’ of the backlog in meat supply chain, NSW online meat retailer says Get our breaking news email , free app or daily news podcast Independent greengrocers and produce retailers have seen a surge in customers as…",
+      "uk_focus": false
+    },
+    {
+      "title": "Monash IVF Patient Data Published Online Following Cyber-Attack",
+      "link": "https://www.infosecurity-magazine.com/news/monash-ivf-data-published/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-14T13:45:00Z",
+      "summary": "The Australian fertility provider has revealed that sensitive medical and financial data of patients was accessed by the threat actors",
+      "uk_focus": false
+    },
     {
       "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
       "link": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
@@ -160,14 +304,6 @@
       "published": "2026-12-14T01:01:19Z",
       "summary": "While businesses and government are ultimately responsible for data breaches, a few simple habits can reduce the information you hand over In the wake of a fortnight’s worth of cyber-attacks that have disrupted business and resulted in the privacy of tens of millions of…",
       "uk_focus": false
-    },
-    {
-      "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
-      "link": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
-      "source": "The Guardian",
-      "published": "2026-12-12T16:29:55Z",
-      "summary": "UK Atomic Energy Authority confirmed incident on Friday, but it has not disclosed cause or potential perpetrator The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems. The UK…",
-      "uk_focus": true
     }
   ]
 }
