@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:54:22Z",
+  "generated_at": "2026-12-16T22:58:18Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,12 +10,12 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 19
+      "count": 16
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Infosecurity Magazine",
@@ -50,6 +50,22 @@
   ],
   "items": [
     {
+      "title": "Critical Fortinet authentication bypass flaw under attack",
+      "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+      "source": "The Register",
+      "published": "2026-12-16T18:26:52Z",
+      "summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
+      "uk_focus": false
+    },
+    {
+      "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002",
+      "link": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-16T16:00:00Z",
+      "summary": "An attacker with no database account could run commands on unpatched servers, Xint showed",
+      "uk_focus": false
+    },
+    {
       "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
       "link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
       "source": "Infosecurity Magazine",
@@ -66,11 +82,27 @@
       "uk_focus": false
     },
     {
+      "title": "Liverpool fans caught up in third-party breach",
+      "link": "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach",
+      "source": "Computer Weekly",
+      "published": "2026-12-16T13:43:00Z",
+      "summary": "Football supporter data was compromised through a cyber attack on e-commerce platform Yotpo.",
+      "uk_focus": false
+    },
+    {
       "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
       "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
       "source": "Infosecurity Magazine",
       "published": "2026-12-16T13:30:00Z",
       "summary": "The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised",
+      "uk_focus": true
+    },
+    {
+      "title": "UK must plan better to combat evolving ransomware threat",
+      "link": "https://www.computerweekly.com/news/366655941/UK-must-plan-better-to-combat-evolving-ransomware-threat",
+      "source": "Computer Weekly",
+      "published": "2026-12-16T13:22:00Z",
+      "summary": "The UK and her allies have scored some great successes against the cyber criminal underworld, but these successes are forcing ransomware gangs to evolve to keep ahead.",
       "uk_focus": true
     },
     {
@@ -400,54 +432,6 @@
       "published": "2026-12-15T07:34:00Z",
       "summary": "UK quantum link marks ‘significant milestone’ for UK cyber resilience and helps to future-proof critical infrastructure, including financial services, public services, cloud and AI",
       "uk_focus": true
-    },
-    {
-      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
-      "source": "The Register",
-      "published": "2026-12-14T21:15:00Z",
-      "summary": "From break-in to webshell and SYSTEM-level execution in under 13 hours",
-      "uk_focus": false
-    },
-    {
-      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
-      "link": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
-      "source": "The Register",
-      "published": "2026-12-14T20:36:27Z",
-      "summary": "The play's the thing, wherein we'll catch the model thinking",
-      "uk_focus": false
-    },
-    {
-      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
-      "source": "The Register",
-      "published": "2026-12-14T17:10:38Z",
-      "summary": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course",
-      "uk_focus": false
-    },
-    {
-      "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
-      "link": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
-      "source": "The Register",
-      "published": "2026-12-14T16:34:00Z",
-      "summary": "Predator spyware has been central to egregious digital privacy violations worldwide",
-      "uk_focus": false
-    },
-    {
-      "title": "Russia accused of cyber attack on UK energy sector",
-      "link": "https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector",
-      "source": "Computer Weekly",
-      "published": "2026-12-14T16:14:00Z",
-      "summary": "The prime minister has accused Russian intelligence services of orchestrating a targeted cyber attack on a UK energy facility during the summer of 2026",
-      "uk_focus": true
-    },
-    {
-      "title": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
-      "link": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-14T16:00:00Z",
-      "summary": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins",
-      "uk_focus": false
     }
   ]
 }
