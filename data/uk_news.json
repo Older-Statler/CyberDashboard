@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:59:44Z",
+  "generated_at": "2026-12-16T05:00:49Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 11
+      "count": 19
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 5
+      "count": 9
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 9
+      "count": 13
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "ITPro",
@@ -49,6 +49,158 @@
     }
   ],
   "items": [
+    {
+      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+      "link": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+      "source": "The Register",
+      "published": "2026-12-16T03:50:45Z",
+      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+      "uk_focus": false
+    },
+    {
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "source": "The Register",
+      "published": "2026-12-16T00:27:41Z",
+      "summary": "Meet 'dynamic weird machine programming'",
+      "uk_focus": false
+    },
+    {
+      "title": "Conversations wrapped: why are Australian companies that get hacked treated as victims when they lose our data?",
+      "link": "https://www.theguardian.com/community/2026/dec/16/conversations-wrapped-australia-cyber-attacks-woolworths-australia-post-businesses-hack-data-breach",
+      "source": "The Guardian",
+      "published": "2026-12-15T22:57:28Z",
+      "summary": "A week after the Woolworths cyber-attack, Guardian Australia readers asked Josh Taylor and Josh Butler who should be held responsible: the companies that lose our data, or the AI firms whose tools make hacking easier Australian reader callout: tell us your experience with the…",
+      "uk_focus": false
+    },
+    {
+      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "source": "The Register",
+      "published": "2026-12-15T22:21:04Z",
+      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+      "uk_focus": false
+    },
+    {
+      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "link": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "source": "The Register",
+      "published": "2026-12-15T21:58:23Z",
+      "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
+      "uk_focus": false
+    },
+    {
+      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "link": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+      "source": "The Register",
+      "published": "2026-12-15T19:44:59Z",
+      "summary": "Crims put victim discovery on autopilot",
+      "uk_focus": false
+    },
+    {
+      "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
+      "link": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+      "source": "The Register",
+      "published": "2026-12-15T17:59:00Z",
+      "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help",
+      "uk_focus": false
+    },
+    {
+      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+      "link": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+      "source": "The Register",
+      "published": "2026-12-15T17:33:00Z",
+      "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
+      "uk_focus": false
+    },
+    {
+      "title": "Do your agents have the same privileged access as you?",
+      "link": "https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you",
+      "source": "Computer Weekly",
+      "published": "2026-12-15T16:24:00Z",
+      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+      "uk_focus": false
+    },
+    {
+      "title": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying",
+      "link": "https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-15T16:00:00Z",
+      "summary": "Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis",
+      "uk_focus": true
+    },
+    {
+      "title": "Trusting agentic AI needs evidence, not vendor claims",
+      "link": "https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims",
+      "source": "Computer Weekly",
+      "published": "2026-12-15T15:59:00Z",
+      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+      "uk_focus": false
+    },
+    {
+      "title": "Apple delays Watch features that overheard more than wearers bargained for",
+      "link": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+      "source": "The Register",
+      "published": "2026-12-15T15:46:00Z",
+      "summary": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
+      "uk_focus": false
+    },
+    {
+      "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
+      "link": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-15T15:00:00Z",
+      "summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
+      "uk_focus": false
+    },
+    {
+      "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+      "link": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+      "source": "The Register",
+      "published": "2026-12-15T14:51:57Z",
+      "summary": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
+      "uk_focus": false
+    },
+    {
+      "title": "What needs to be done to keep your data safe? – podcast",
+      "link": "https://www.theguardian.com/australia-news/audio/2026/dec/15/australia-cyber-attacks-keeping-your-data-safe-full-story-podcast",
+      "source": "The Guardian",
+      "published": "2026-12-15T14:00:01Z",
+      "summary": "Over the past two weeks, we’ve witnessed a relentless wave of cyber-attacks ripping through Australia and through your data. For millions of Australians, the fallout isn’t just abstract lines of code. It has resulted in empty supermarket shelves, apology emails from companies…",
+      "uk_focus": false
+    },
+    {
+      "title": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
+      "link": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-15T13:45:00Z",
+      "summary": "Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems",
+      "uk_focus": false
+    },
+    {
+      "title": "Cyber-attacks are on the rise: how are you adapting?",
+      "link": "https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
+      "source": "The Guardian",
+      "published": "2026-12-15T12:55:37Z",
+      "summary": "How do you feel about the wave of hacks on firms, countries and individuals? Are you changing your behaviour? The past year has been marked by a wave of hacking around the world: ranging from cyber-attacks on businesses such as Ryanair in Europe and Woolworths in Australia to…",
+      "uk_focus": false
+    },
+    {
+      "title": "Sainsbury’s latest UK business caught in Christmas cyber chaos",
+      "link": "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
+      "source": "Computer Weekly",
+      "published": "2026-12-15T12:00:00Z",
+      "summary": "Hackers struck Sainsbury’s catering and party services operation, with customer contact data compromised.",
+      "uk_focus": true
+    },
+    {
+      "title": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities",
+      "link": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-15T11:15:00Z",
+      "summary": "Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets",
+      "uk_focus": false
+    },
     {
       "title": "CMA orders Meta to allow rival AI agents on WhatsApp",
       "link": "https://www.techmonitor.ai/news/cma-orders-meta-to-allow-rival-ai-agents-on-whatsapp",
@@ -82,12 +234,36 @@
       "uk_focus": true
     },
     {
+      "title": "Inside Black Hat’s Network Operations Centre",
+      "link": "https://www.computerweekly.com/news/366655862/Inside-Black-Hats-Network-Operations-Centre",
+      "source": "Computer Weekly",
+      "published": "2026-12-15T09:11:00Z",
+      "summary": "A team of security professionals make tough decisions on what hacking activities to block as pen testers, and threat researchers gather to learn and test the latest security threats",
+      "uk_focus": false
+    },
+    {
       "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
       "link": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
       "source": "The Guardian",
       "published": "2026-12-15T08:12:43Z",
       "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast…",
       "uk_focus": false
+    },
+    {
+      "title": "How Cloud First turned public sector resilience into lock-in",
+      "link": "https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in",
+      "source": "Computer Weekly",
+      "published": "2026-12-15T07:34:00Z",
+      "summary": "After the 12 November Microsoft outage, years of market-led buying have left Whitehall deeply exposed – and whether the £1bn NCIP will fix that lock-in remains an open question",
+      "uk_focus": true
+    },
+    {
+      "title": "BT announces UK’s first intercity quantum-secure connection",
+      "link": "https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection",
+      "source": "Computer Weekly",
+      "published": "2026-12-15T07:34:00Z",
+      "summary": "UK quantum link marks ‘significant milestone’ for UK cyber resilience and helps to future-proof critical infrastructure, including financial services, public services, cloud and AI",
+      "uk_focus": true
     },
     {
       "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
@@ -263,46 +439,6 @@
       "source": "The Guardian",
       "published": "2026-12-14T05:10:05Z",
       "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial…",
-      "uk_focus": false
-    },
-    {
-      "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
-      "link": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-      "source": "The Guardian",
-      "published": "2026-12-14T04:29:59Z",
-      "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a…",
-      "uk_focus": false
-    },
-    {
-      "title": "What happens when encryption expires before our secrets do?",
-      "link": "https://www.computerweekly.com/news/366655895/What-happens-when-encryption-expires-before-our-secrets-do",
-      "source": "Computer Weekly",
-      "published": "2026-12-14T04:20:00Z",
-      "summary": "Quantum computing threatens today's encryption standards. AI may threaten the shelf life of every encryption standard we invent tomorrow.",
-      "uk_focus": false
-    },
-    {
-      "title": "Where to put the human in an agentic workflow",
-      "link": "https://www.computerweekly.com/feature/Where-to-put-the-human-in-an-agentic-workflow",
-      "source": "Computer Weekly",
-      "published": "2026-12-14T04:00:00Z",
-      "summary": "We are often urged to put a human in the loop of an agentic workflow, which raises some interesting questions on how much oversight is needed",
-      "uk_focus": false
-    },
-    {
-      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
-      "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
-      "source": "The Register",
-      "published": "2026-12-14T01:08:39Z",
-      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
-      "uk_focus": false
-    },
-    {
-      "title": "Eight ways to avoid giving your data away amid Australia’s cyber-attacks",
-      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/australia-cyber-attacks-how-to-protect-personal-data-tips-shopping",
-      "source": "The Guardian",
-      "published": "2026-12-14T01:01:19Z",
-      "summary": "While businesses and government are ultimately responsible for data breaches, a few simple habits can reduce the information you hand over In the wake of a fortnight’s worth of cyber-attacks that have disrupted business and resulted in the privacy of tens of millions of…",
       "uk_focus": false
     }
   ]
