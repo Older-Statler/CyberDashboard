@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T05:00:49Z",
+  "generated_at": "2026-12-16T15:54:22Z",
   "window_hours": 48,
   "sources": [
     {
       "name": "NCSC",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "The Register",
@@ -20,7 +20,7 @@
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 13
+      "count": 12
     },
     {
       "name": "The Guardian",
@@ -35,20 +35,156 @@
     {
       "name": "Graham Cluley",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Tech Monitor",
       "status": "ok",
-      "count": 1
+      "count": 2
     }
   ],
   "items": [
+    {
+      "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+      "link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-16T15:00:00Z",
+      "summary": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
+      "uk_focus": false
+    },
+    {
+      "title": "Max called a ‘customer service’ line for help. As soon as she hung up, scammers drained $15,500 from her account",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/17/max-called-a-customer-service-line-for-help-as-soon-as-she-hung-up-scammers-drained-15500-from-her-account",
+      "source": "The Guardian",
+      "published": "2026-12-16T14:00:43Z",
+      "summary": "Max had no reason to imagine she was not talking with legitimate staff. She’s now fighting to hold her scammers accountable Get our breaking news email , free app or daily news podcast As millions of Australians reel from a succession of major data breaches, the fallout doesn’t…",
+      "uk_focus": false
+    },
+    {
+      "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
+      "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-16T13:30:00Z",
+      "summary": "The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised",
+      "uk_focus": true
+    },
+    {
+      "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+      "link": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-16T12:16:00Z",
+      "summary": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
+      "uk_focus": false
+    },
+    {
+      "title": "Supporting the UK through the migration to post-quantum cryptography",
+      "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+      "source": "NCSC",
+      "published": "2026-12-16T12:00:00Z",
+      "summary": "How the NCSC will help organisations renew focus on PQC migration.",
+      "uk_focus": true
+    },
+    {
+      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+      "link": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+      "source": "The Register",
+      "published": "2026-12-16T11:45:00Z",
+      "summary": "Retail group urges password changes as breach exposes personal, order, and limited card details",
+      "uk_focus": false
+    },
+    {
+      "title": "Kyndryl debuts Claude Mythos service for vulnerability detection",
+      "link": "https://www.techmonitor.ai/news/kyndryl-debuts-claude-mythos-service-for-vulnerability-detection",
+      "source": "Tech Monitor",
+      "published": "2026-12-16T11:27:48Z",
+      "summary": "Kyndryl launched security service using Anthropic’s Claude Mythos to identify vulnerabilities across infrastructure and AI systems.",
+      "uk_focus": false
+    },
+    {
+      "title": "More UK retailers swamped by wave of breaches",
+      "link": "https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches",
+      "source": "Computer Weekly",
+      "published": "2026-12-16T10:26:00Z",
+      "summary": "The parent company of Homebase, The Range and Wilko becomes the latest UK retailer to succumb to a cyber incident",
+      "uk_focus": true
+    },
+    {
+      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "link": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "source": "The Register",
+      "published": "2026-12-16T10:14:00Z",
+      "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
+      "uk_focus": true
+    },
+    {
+      "title": "Nine in 10 Companies Report a Printer Compromise",
+      "link": "https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-16T10:00:00Z",
+      "summary": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years",
+      "uk_focus": false
+    },
+    {
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+      "source": "The Register",
+      "published": "2026-12-16T09:35:00Z",
+      "summary": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
+      "uk_focus": false
+    },
+    {
+      "title": "Crypto Attacks Triple to Hit $9bn in Losses",
+      "link": "https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-16T09:00:00Z",
+      "summary": "TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026",
+      "uk_focus": false
+    },
+    {
+      "title": "Security through obscurity is over: All software must now be open source",
+      "link": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "source": "The Register",
+      "published": "2026-12-16T08:32:00Z",
+      "summary": "Until we adopt radical transparency, the security beatings will continue",
+      "uk_focus": false
+    },
+    {
+      "title": "Agentic autonomy must be earned, not granted",
+      "link": "https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted",
+      "source": "Computer Weekly",
+      "published": "2026-12-16T08:25:00Z",
+      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+      "uk_focus": false
+    },
+    {
+      "title": "Have you protected your passwords? What to do if you’re caught in a data hack",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
+      "source": "The Guardian",
+      "published": "2026-12-16T08:00:33Z",
+      "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Cyber-attacks are on the rise: how are you adapting? Hardly a day goes by without a data hack affecting a well-known organisation. The investment platforms Hargreaves…",
+      "uk_focus": false
+    },
+    {
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-16T07:42:40Z",
+      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+      "uk_focus": false
+    },
+    {
+      "title": "Some RIPE Atlas location reports have been off the map for years",
+      "link": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+      "source": "The Register",
+      "published": "2026-12-16T06:13:40Z",
+      "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
+      "uk_focus": false
+    },
     {
       "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
       "link": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
@@ -190,7 +326,7 @@
       "link": "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
       "source": "Computer Weekly",
       "published": "2026-12-15T12:00:00Z",
-      "summary": "Hackers struck Sainsbury’s catering and party services operation, with customer contact data compromised.",
+      "summary": "Hackers struck Sainsbury’s catering and party services operation, with customer contact data compromised",
       "uk_focus": true
     },
     {
@@ -311,134 +447,6 @@
       "source": "Infosecurity Magazine",
       "published": "2026-12-14T16:00:00Z",
       "summary": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins",
-      "uk_focus": false
-    },
-    {
-      "title": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
-      "link": "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-14T15:43:00Z",
-      "summary": "The operation resulted in the seizure of over 300 servers used for hosting Akira’s operations and the arrest of an individual suspected of providing bulletproof hosting services to the group",
-      "uk_focus": false
-    },
-    {
-      "title": "UK police support Akira ransomware takedown",
-      "link": "https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown",
-      "source": "Computer Weekly",
-      "published": "2026-12-14T15:08:00Z",
-      "summary": "West Midlands cyber cops played a key role in a multinational operation targeting the Akira ransomware gang, using new legal powers to go after the cyber criminals' operational infrastructure",
-      "uk_focus": true
-    },
-    {
-      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
-      "source": "The Register",
-      "published": "2026-12-14T14:31:00Z",
-      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
-      "uk_focus": false
-    },
-    {
-      "title": "UK Blames Russia's FSB For June Cyber-Attack on Energy Sector",
-      "link": "https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-14T14:30:00Z",
-      "summary": "Britain sanctioned FSB Centre 16, naming it as the unit behind a June attack on its energy sector",
-      "uk_focus": true
-    },
-    {
-      "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris",
-      "source": "Graham Cluley",
-      "published": "2026-12-14T14:16:50Z",
-      "summary": "If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be a sliver of good news. That's because leaving a game of Tetris lying around might be enough to derail an AI agent from hacking your company. Read more in my article on the Hot for…",
-      "uk_focus": false
-    },
-    {
-      "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
-      "link": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
-      "source": "The Guardian",
-      "published": "2026-12-14T14:12:53Z",
-      "summary": "Cattle farmers ‘are the ones that are going to be bearing the brunt’ of the backlog in meat supply chain, NSW online meat retailer says Get our breaking news email , free app or daily news podcast Independent greengrocers and produce retailers have seen a surge in customers as…",
-      "uk_focus": false
-    },
-    {
-      "title": "Monash IVF Patient Data Published Online Following Cyber-Attack",
-      "link": "https://www.infosecurity-magazine.com/news/monash-ivf-data-published/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-14T13:45:00Z",
-      "summary": "The Australian fertility provider has revealed that sensitive medical and financial data of patients was accessed by the threat actors",
-      "uk_focus": false
-    },
-    {
-      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
-      "source": "The Register",
-      "published": "2026-12-14T12:34:00Z",
-      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
-      "uk_focus": true
-    },
-    {
-      "title": "International Law Enforcement Dismantles Kazu Ransomware Operation",
-      "link": "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-14T11:35:00Z",
-      "summary": "An international law enforcement effort led to the arrest of an individual linked to the Kazu ransomware group",
-      "uk_focus": false
-    },
-    {
-      "title": "Remember Gumtree? Time to change that password",
-      "link": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
-      "source": "The Register",
-      "published": "2026-12-14T11:33:00Z",
-      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations",
-      "uk_focus": false
-    },
-    {
-      "title": "Travelodge checks in with customers after booking system breach",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
-      "source": "The Register",
-      "published": "2026-12-14T10:15:00Z",
-      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu",
-      "uk_focus": false
-    },
-    {
-      "title": "UK Holds Largest Ever Cyber-Attack Exercise",
-      "link": "https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-14T10:15:00Z",
-      "summary": "Hundreds of experts recently gathered for four-and-a-half-day cyber-preparedness exercise",
-      "uk_focus": true
-    },
-    {
-      "title": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
-      "link": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-14T08:57:00Z",
-      "summary": "A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX",
-      "uk_focus": false
-    },
-    {
-      "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
-      "link": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
-      "source": "The Register",
-      "published": "2026-12-14T06:29:00Z",
-      "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
-      "uk_focus": false
-    },
-    {
-      "title": "Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience",
-      "link": "https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience",
-      "source": "Computer Weekly",
-      "published": "2026-12-14T05:34:00Z",
-      "summary": "From working with OpenAI and Anthropic on emerging AI security capabilities to expanding its regional business, Cohesity is positioning data protection, cyber recovery and AI-powered data insights as pillars of its global strategy",
-      "uk_focus": false
-    },
-    {
-      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-      "source": "The Guardian",
-      "published": "2026-12-14T05:10:05Z",
-      "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial…",
       "uk_focus": false
     }
   ]
