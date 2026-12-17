@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:23:44Z",
+  "generated_at": "2026-12-17T16:50:35Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 17
+      "count": 19
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 8
+      "count": 5
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 12
+      "count": 13
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     {
       "name": "ITPro",
@@ -45,10 +45,90 @@
     {
       "name": "Tech Monitor",
       "status": "ok",
-      "count": 3
+      "count": 2
     }
   ],
   "items": [
+    {
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "source": "The Register",
+      "published": "2026-12-17T15:34:00Z",
+      "summary": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+      "uk_focus": false
+    },
+    {
+      "title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+      "link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-17T15:05:00Z",
+      "summary": "A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language",
+      "uk_focus": false
+    },
+    {
+      "title": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
+      "link": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-17T15:00:00Z",
+      "summary": "Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer",
+      "uk_focus": false
+    },
+    {
+      "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+      "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+      "source": "The Register",
+      "published": "2026-12-17T14:20:00Z",
+      "summary": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
+      "uk_focus": false
+    },
+    {
+      "title": "Redis Swaps Signing Key After Attack on Its Build Systems",
+      "link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-17T14:00:00Z",
+      "summary": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
+      "uk_focus": false
+    },
+    {
+      "title": "ARTEX-Like Frameworks Account for Third of Critical Incidents",
+      "link": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-17T13:00:00Z",
+      "summary": "ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX",
+      "uk_focus": false
+    },
+    {
+      "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+      "link": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-17T12:30:00Z",
+      "summary": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
+      "uk_focus": false
+    },
+    {
+      "title": "MySQL database dump left online for anyone to download",
+      "link": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
+      "source": "The Register",
+      "published": "2026-12-17T12:27:00Z",
+      "summary": "Don't put your .sql backups in the public web root",
+      "uk_focus": false
+    },
+    {
+      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+      "link": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+      "source": "The Register",
+      "published": "2026-12-17T11:43:00Z",
+      "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+      "uk_focus": false
+    },
+    {
+      "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+      "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-17T11:20:00Z",
+      "summary": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
+      "uk_focus": false
+    },
     {
       "title": "A company has been hacked and my data has been stolen - what should I do?",
       "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
@@ -343,110 +423,6 @@
       "source": "The Register",
       "published": "2026-12-15T17:33:00Z",
       "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
-      "uk_focus": false
-    },
-    {
-      "title": "Do your agents have the same privileged access as you?",
-      "link": "https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you",
-      "source": "Computer Weekly",
-      "published": "2026-12-15T16:24:00Z",
-      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
-      "uk_focus": false
-    },
-    {
-      "title": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying",
-      "link": "https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-15T16:00:00Z",
-      "summary": "Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis",
-      "uk_focus": true
-    },
-    {
-      "title": "Trusting agentic AI needs evidence, not vendor claims",
-      "link": "https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims",
-      "source": "Computer Weekly",
-      "published": "2026-12-15T15:59:00Z",
-      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
-      "uk_focus": false
-    },
-    {
-      "title": "Apple delays Watch features that overheard more than wearers bargained for",
-      "link": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
-      "source": "The Register",
-      "published": "2026-12-15T15:46:00Z",
-      "summary": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
-      "uk_focus": false
-    },
-    {
-      "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
-      "link": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-15T15:00:00Z",
-      "summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
-      "uk_focus": false
-    },
-    {
-      "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-      "link": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
-      "source": "The Register",
-      "published": "2026-12-15T14:51:57Z",
-      "summary": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
-      "uk_focus": false
-    },
-    {
-      "title": "What needs to be done to keep your data safe? – podcast",
-      "link": "https://www.theguardian.com/australia-news/audio/2026/dec/15/australia-cyber-attacks-keeping-your-data-safe-full-story-podcast",
-      "source": "The Guardian",
-      "published": "2026-12-15T14:00:01Z",
-      "summary": "Over the past two weeks, we’ve witnessed a relentless wave of cyber-attacks ripping through Australia and through your data. For millions of Australians, the fallout isn’t just abstract lines of code. It has resulted in empty supermarket shelves, apology emails from companies…",
-      "uk_focus": false
-    },
-    {
-      "title": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
-      "link": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-15T13:45:00Z",
-      "summary": "Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems",
-      "uk_focus": false
-    },
-    {
-      "title": "Cyber-attacks are on the rise: how are you adapting?",
-      "link": "https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
-      "source": "The Guardian",
-      "published": "2026-12-15T12:55:37Z",
-      "summary": "How do you feel about the wave of hacks on firms, countries and individuals? Are you changing your behaviour? The past year has been marked by a wave of hacking around the world: ranging from cyber-attacks on businesses such as Ryanair in Europe and Woolworths in Australia to…",
-      "uk_focus": false
-    },
-    {
-      "title": "Sainsbury’s latest UK business caught in Christmas cyber chaos",
-      "link": "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
-      "source": "Computer Weekly",
-      "published": "2026-12-15T12:00:00Z",
-      "summary": "Hackers struck Sainsbury’s catering and party services operation, with customer contact data compromised",
-      "uk_focus": true
-    },
-    {
-      "title": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities",
-      "link": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-15T11:15:00Z",
-      "summary": "Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets",
-      "uk_focus": false
-    },
-    {
-      "title": "CMA orders Meta to allow rival AI agents on WhatsApp",
-      "link": "https://www.techmonitor.ai/news/cma-orders-meta-to-allow-rival-ai-agents-on-whatsapp",
-      "source": "Tech Monitor",
-      "published": "2026-12-15T10:57:22Z",
-      "summary": "The CMA has ordered Meta to allow rival AI agents on WhatsApp while investigating whether the company breached UK competition law.",
-      "uk_focus": true
-    },
-    {
-      "title": "G7 Issues New Advice to Boost SME Cybersecurity",
-      "link": "https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-15T10:30:00Z",
-      "summary": "G7 Cybersecurity Working Group calls for coordinated action to improve the cyber resilience of SMEs",
       "uk_focus": false
     }
   ]
