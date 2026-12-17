@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:08:00Z",
+  "generated_at": "2026-12-17T10:23:44Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,12 +10,12 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 16
+      "count": 17
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 10
+      "count": 8
     },
     {
       "name": "Infosecurity Magazine",
@@ -25,7 +25,7 @@
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "name": "ITPro",
@@ -35,26 +35,82 @@
     {
       "name": "Graham Cluley",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Tech Monitor",
       "status": "ok",
-      "count": 2
+      "count": 3
     }
   ],
   "items": [
     {
-      "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-17T10:07:16Z",
+      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "uk_focus": false
+    },
+    {
+      "title": "Google launches Gemini Titanium AI model for cyber defence",
+      "link": "https://www.techmonitor.ai/news/google-launches-gemini-titanium-ai-model-for-cyber-defence",
+      "source": "Tech Monitor",
+      "published": "2026-12-17T09:42:11Z",
+      "summary": "Google has released Gemini Titanium, a cybersecurity-focused AI model available to approved partners through Fairwind Beacon.",
+      "uk_focus": false
+    },
+    {
+      "title": "Kids' card details caught up in HyperJar payment processor breach",
+      "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+      "source": "The Register",
+      "published": "2026-12-17T09:30:00Z",
+      "summary": "Prepaid provider won't name affected partner or say how many customers were exposed",
+      "uk_focus": false
+    },
+    {
+      "title": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
+      "link": "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-17T08:23:00Z",
+      "summary": "The ICO has fined NHS Dumfries & Galloway following the theft of personal data on nearly half a million people",
+      "uk_focus": true
+    },
+    {
+      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+      "link": "https://grahamcluley.com/smashing-security-podcast-497/",
+      "source": "Graham Cluley",
+      "published": "2026-12-17T07:27:23Z",
+      "summary": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was sent in to steal and spent hours gaming instead. Meanwhile, scammers are stealing women's videos and swapping…",
+      "uk_focus": false
+    },
+    {
+      "title": "Meta urged to review Instagram memorialisation procedures following Noah Donohoe inquest",
+      "link": "https://www.computerweekly.com/news/366655845/Meta-urged-to-review-Instagram-memorialisation-procedures-following-Noah-Donohoe-inquest",
+      "source": "Computer Weekly",
+      "published": "2026-12-17T04:30:00Z",
+      "summary": "Concerns highlighted by Computer Weekly over the safeguards governing memorialisation of children’s Instagram accounts are expected to prompt intervention by the coroner at the inquest into the death of schoolboy Noah Donohoe",
+      "uk_focus": false
+    },
+    {
+      "title": "Redis recovering after attackers creamed creds, boosted backups",
+      "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+      "source": "The Register",
+      "published": "2026-12-17T03:56:04Z",
+      "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
+      "uk_focus": false
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
       "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-17T02:58:08Z",
-      "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "published": "2026-12-17T03:28:01Z",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
       "uk_focus": false
     },
     {
@@ -110,7 +166,7 @@
       "link": "https://www.computerweekly.com/news/366655941/UK-must-plan-better-to-combat-evolving-ransomware-threat",
       "source": "Computer Weekly",
       "published": "2026-12-16T13:22:00Z",
-      "summary": "The UK and her allies have scored some great successes against the cyber criminal underworld, but these successes are forcing ransomware gangs to evolve to keep ahead.",
+      "summary": "The UK and its allies have scored some great successes against the cyber criminal underworld, but these successes are forcing ransomware gangs to evolve to keep ahead",
       "uk_focus": true
     },
     {
@@ -392,54 +448,6 @@
       "published": "2026-12-15T10:30:00Z",
       "summary": "G7 Cybersecurity Working Group calls for coordinated action to improve the cyber resilience of SMEs",
       "uk_focus": false
-    },
-    {
-      "title": "Top Cryptographers Call for Loosening of AI Research Restrictions",
-      "link": "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-15T10:00:00Z",
-      "summary": "The world’s top crypto experts want access to AI models to study encryption weaknesses",
-      "uk_focus": false
-    },
-    {
-      "title": "AJ Bell admits intruder accessed customer account information",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
-      "source": "The Register",
-      "published": "2026-12-15T09:28:00Z",
-      "summary": "Another British investment platform falls victim to a security breach in less than a week",
-      "uk_focus": true
-    },
-    {
-      "title": "Inside Black Hat’s Network Operations Centre",
-      "link": "https://www.computerweekly.com/news/366655862/Inside-Black-Hats-Network-Operations-Centre",
-      "source": "Computer Weekly",
-      "published": "2026-12-15T09:11:00Z",
-      "summary": "A team of security professionals make tough decisions on what hacking activities to block as pen testers, and threat researchers gather to learn and test the latest security threats",
-      "uk_focus": false
-    },
-    {
-      "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
-      "link": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
-      "source": "The Guardian",
-      "published": "2026-12-15T08:12:43Z",
-      "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths…",
-      "uk_focus": false
-    },
-    {
-      "title": "How Cloud First turned public sector resilience into lock-in",
-      "link": "https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in",
-      "source": "Computer Weekly",
-      "published": "2026-12-15T07:34:00Z",
-      "summary": "After the 12 November Microsoft outage, years of market-led buying have left Whitehall deeply exposed – and whether the £1bn NCIP will fix that lock-in remains an open question",
-      "uk_focus": true
-    },
-    {
-      "title": "BT announces UK’s first intercity quantum-secure connection",
-      "link": "https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection",
-      "source": "Computer Weekly",
-      "published": "2026-12-15T07:34:00Z",
-      "summary": "UK quantum link marks ‘significant milestone’ for UK cyber resilience and helps to future-proof critical infrastructure, including financial services, public services, cloud and AI",
-      "uk_focus": true
     }
   ]
 }
