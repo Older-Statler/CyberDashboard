@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:20:41Z",
+  "generated_at": "2026-12-18T17:50:40Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Computer Weekly",
@@ -20,12 +20,12 @@
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 12
+      "count": 10
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "ITPro",
@@ -50,19 +50,35 @@
   ],
   "items": [
     {
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-18T16:25:48Z",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "uk_focus": false
+    },
+    {
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "The Register",
+      "published": "2026-12-18T14:27:00Z",
+      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+      "uk_focus": false
+    },
+    {
+      "title": "Critical Cisco Vulnerability Under Active Exploitation",
+      "link": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-18T13:15:00Z",
+      "summary": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
+      "uk_focus": false
+    },
+    {
       "title": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
       "link": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/",
       "source": "Infosecurity Magazine",
       "published": "2026-12-18T12:05:00Z",
       "summary": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
-      "uk_focus": false
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T11:56:13Z",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "uk_focus": false
     },
     {
@@ -90,11 +106,27 @@
       "uk_focus": false
     },
     {
+      "title": "The agentic tightrope: balancing AI autonomy with enterprise control",
+      "link": "https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control",
+      "source": "Computer Weekly",
+      "published": "2026-12-18T09:13:00Z",
+      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+      "uk_focus": false
+    },
+    {
+      "title": "Hire AI agents like you hire staff members",
+      "link": "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members",
+      "source": "Computer Weekly",
+      "published": "2026-12-18T08:30:00Z",
+      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
+      "uk_focus": false
+    },
+    {
       "title": "Three critical VMware vulns allow attackers to execute code on the host",
       "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
       "source": "The Register",
       "published": "2026-12-18T06:11:16Z",
-      "summary": "One’s a VM escape made possibly by a virtual SVGA device",
+      "summary": "One’s a VM escape made possible by a virtual SVGA device",
       "uk_focus": false
     },
     {
@@ -312,54 +344,6 @@
       "published": "2026-12-16T18:26:52Z",
       "summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
       "uk_focus": false
-    },
-    {
-      "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002",
-      "link": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-16T16:00:00Z",
-      "summary": "An attacker with no database account could run commands on unpatched servers, Xint showed",
-      "uk_focus": false
-    },
-    {
-      "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
-      "link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-16T15:00:00Z",
-      "summary": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
-      "uk_focus": false
-    },
-    {
-      "title": "Max called a ‘customer service’ line for help. As soon as she hung up, scammers drained $15,500 from her account",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/17/max-called-a-customer-service-line-for-help-as-soon-as-she-hung-up-scammers-drained-15500-from-her-account",
-      "source": "The Guardian",
-      "published": "2026-12-16T14:00:43Z",
-      "summary": "Max had no reason to imagine she was not talking with legitimate staff. She’s now fighting to hold her scammers accountable LIVE: Australia cyber-attack –latest news and updates Get our breaking news email , free app or daily news podcast As millions of Australians reel from a…",
-      "uk_focus": false
-    },
-    {
-      "title": "Liverpool fans caught up in third-party breach",
-      "link": "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach",
-      "source": "Computer Weekly",
-      "published": "2026-12-16T13:43:00Z",
-      "summary": "Football supporter data was compromised through a cyber attack on e-commerce platform Yotpo.",
-      "uk_focus": false
-    },
-    {
-      "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
-      "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-16T13:30:00Z",
-      "summary": "The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised",
-      "uk_focus": true
-    },
-    {
-      "title": "UK must plan better to combat evolving ransomware threat",
-      "link": "https://www.computerweekly.com/news/366655941/UK-must-plan-better-to-combat-evolving-ransomware-threat",
-      "source": "Computer Weekly",
-      "published": "2026-12-16T13:22:00Z",
-      "summary": "The UK and its allies have scored some great successes against the cyber criminal underworld, but these successes are forcing ransomware gangs to evolve to keep ahead",
-      "uk_focus": true
     }
   ]
 }
