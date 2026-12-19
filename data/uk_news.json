@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:06:42Z",
+  "generated_at": "2026-12-19T06:05:01Z",
   "window_hours": 48,
   "sources": [
     {
@@ -9,14 +9,13 @@
     },
     {
       "name": "The Register",
-      "status": "error",
-      "count": 0,
-      "error": "not well-formed (invalid token): line 7, column 22"
+      "status": "ok",
+      "count": 18
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Infosecurity Magazine",
@@ -41,7 +40,7 @@
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Tech Monitor",
@@ -59,11 +58,27 @@
       "uk_focus": false
     },
     {
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "source": "The Register",
+      "published": "2026-12-18T18:06:04Z",
+      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+      "uk_focus": false
+    },
+    {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-18T16:25:48Z",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "uk_focus": false
+    },
+    {
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "The Register",
+      "published": "2026-12-18T14:27:00Z",
+      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
       "uk_focus": false
     },
     {
@@ -83,11 +98,27 @@
       "uk_focus": false
     },
     {
+      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "link": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+      "source": "The Register",
+      "published": "2026-12-18T11:45:00Z",
+      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+      "uk_focus": true
+    },
+    {
       "title": "Employee Readiness for AI Cyber Threats Falls Short",
       "link": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/",
       "source": "Infosecurity Magazine",
       "published": "2026-12-18T09:45:00Z",
       "summary": "A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks",
+      "uk_focus": false
+    },
+    {
+      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+      "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+      "source": "The Register",
+      "published": "2026-12-18T09:30:00Z",
+      "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
       "uk_focus": false
     },
     {
@@ -107,6 +138,86 @@
       "uk_focus": false
     },
     {
+      "title": "Three critical VMware vulns allow attackers to execute code on the host",
+      "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+      "source": "The Register",
+      "published": "2026-12-18T06:11:16Z",
+      "summary": "One’s a VM escape made possible by a virtual SVGA device",
+      "uk_focus": false
+    },
+    {
+      "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+      "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+      "source": "The Register",
+      "published": "2026-12-18T01:00:00Z",
+      "summary": "SPONSORED EXPLAINER: Closing the dual exposure window",
+      "uk_focus": false
+    },
+    {
+      "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+      "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+      "source": "The Register",
+      "published": "2026-12-18T00:01:00Z",
+      "summary": "SPONSORED EXPLAINER: More threats, unified protection",
+      "uk_focus": false
+    },
+    {
+      "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+      "link": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+      "source": "The Register",
+      "published": "2026-12-17T23:32:20Z",
+      "summary": "CVE-2026-131524 allows attackers to get root and run rampant",
+      "uk_focus": false
+    },
+    {
+      "title": "Inception joins the ARTEX hacking party",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+      "source": "The Register",
+      "published": "2026-12-17T22:28:50Z",
+      "summary": "Unit 42 spotted the extortionists using the AI framework to target orgs",
+      "uk_focus": false
+    },
+    {
+      "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+      "link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+      "source": "The Register",
+      "published": "2026-12-17T22:02:00Z",
+      "summary": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
+      "uk_focus": false
+    },
+    {
+      "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+      "link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+      "source": "The Register",
+      "published": "2026-12-17T21:06:00Z",
+      "summary": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
+      "uk_focus": false
+    },
+    {
+      "title": "Imagine a social network without the surveillance",
+      "link": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
+      "source": "The Register",
+      "published": "2026-12-17T20:32:23Z",
+      "summary": "Nodle deploys Mutual Contact Discovery protocol to bring contacts together in private",
+      "uk_focus": false
+    },
+    {
+      "title": "Oracle squashes critical database bug that's been lurking since 2002",
+      "link": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+      "source": "The Register",
+      "published": "2026-12-17T17:35:00Z",
+      "summary": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
+      "uk_focus": true
+    },
+    {
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "source": "The Register",
+      "published": "2026-12-17T15:34:00Z",
+      "summary": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+      "uk_focus": false
+    },
+    {
       "title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
       "link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
       "source": "Infosecurity Magazine",
@@ -120,6 +231,14 @@
       "source": "Infosecurity Magazine",
       "published": "2026-12-17T15:00:00Z",
       "summary": "Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer",
+      "uk_focus": false
+    },
+    {
+      "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+      "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+      "source": "The Register",
+      "published": "2026-12-17T14:20:00Z",
+      "summary": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
       "uk_focus": false
     },
     {
@@ -147,6 +266,22 @@
       "uk_focus": false
     },
     {
+      "title": "MySQL database dump left online for anyone to download",
+      "link": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
+      "source": "The Register",
+      "published": "2026-12-17T12:27:00Z",
+      "summary": "Don't put your .sql backups in the public web root",
+      "uk_focus": false
+    },
+    {
+      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+      "link": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+      "source": "The Register",
+      "published": "2026-12-17T11:43:00Z",
+      "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+      "uk_focus": false
+    },
+    {
       "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
       "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
       "source": "Infosecurity Magazine",
@@ -171,6 +306,14 @@
       "uk_focus": false
     },
     {
+      "title": "Kids' card details caught up in HyperJar payment processor breach",
+      "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+      "source": "The Register",
+      "published": "2026-12-17T09:30:00Z",
+      "summary": "Prepaid provider won't name affected partner or say how many customers were exposed",
+      "uk_focus": false
+    },
+    {
       "title": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
       "link": "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/",
       "source": "Infosecurity Magazine",
@@ -184,22 +327,6 @@
       "source": "Graham Cluley",
       "published": "2026-12-17T07:27:23Z",
       "summary": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was sent in to steal and spent hours gaming instead. Meanwhile, scammers are stealing women's videos and swapping…",
-      "uk_focus": false
-    },
-    {
-      "title": "Meta urged to review Instagram memorialisation procedures following Noah Donohoe inquest",
-      "link": "https://www.computerweekly.com/news/366655845/Meta-urged-to-review-Instagram-memorialisation-procedures-following-Noah-Donohoe-inquest",
-      "source": "Computer Weekly",
-      "published": "2026-12-17T04:30:00Z",
-      "summary": "Concerns highlighted by Computer Weekly over the safeguards governing memorialisation of children’s Instagram accounts are expected to prompt intervention by the coroner at the inquest into the death of schoolboy Noah Donohoe",
-      "uk_focus": false
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-17T03:28:01Z",
-      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
       "uk_focus": false
     }
   ]
