@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:05:01Z",
+  "generated_at": "2026-12-19T11:52:04Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 18
+      "count": 17
     },
     {
       "name": "Computer Weekly",
@@ -20,7 +20,7 @@
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 10
+      "count": 8
     },
     {
       "name": "The Guardian",
@@ -35,20 +35,28 @@
     {
       "name": "Graham Cluley",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Tech Monitor",
       "status": "ok",
-      "count": 1
+      "count": 0
     }
   ],
   "items": [
+    {
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "source": "The Register",
+      "published": "2026-12-19T10:39:00Z",
+      "summary": "Turntag is the tenth known strain of ICS malware",
+      "uk_focus": false
+    },
     {
       "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
@@ -271,62 +279,6 @@
       "source": "The Register",
       "published": "2026-12-17T12:27:00Z",
       "summary": "Don't put your .sql backups in the public web root",
-      "uk_focus": false
-    },
-    {
-      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-      "link": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
-      "source": "The Register",
-      "published": "2026-12-17T11:43:00Z",
-      "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-      "uk_focus": false
-    },
-    {
-      "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
-      "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-17T11:20:00Z",
-      "summary": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
-      "uk_focus": false
-    },
-    {
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-17T10:07:16Z",
-      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-      "uk_focus": false
-    },
-    {
-      "title": "Google launches Gemini Titanium AI model for cyber defence",
-      "link": "https://www.techmonitor.ai/news/google-launches-gemini-titanium-ai-model-for-cyber-defence",
-      "source": "Tech Monitor",
-      "published": "2026-12-17T09:42:11Z",
-      "summary": "Google has released Gemini Titanium, a cybersecurity-focused AI model available to approved partners through Fairwind Beacon.",
-      "uk_focus": false
-    },
-    {
-      "title": "Kids' card details caught up in HyperJar payment processor breach",
-      "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
-      "source": "The Register",
-      "published": "2026-12-17T09:30:00Z",
-      "summary": "Prepaid provider won't name affected partner or say how many customers were exposed",
-      "uk_focus": false
-    },
-    {
-      "title": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
-      "link": "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-17T08:23:00Z",
-      "summary": "The ICO has fined NHS Dumfries & Galloway following the theft of personal data on nearly half a million people",
-      "uk_focus": true
-    },
-    {
-      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
-      "link": "https://grahamcluley.com/smashing-security-podcast-497/",
-      "source": "Graham Cluley",
-      "published": "2026-12-17T07:27:23Z",
-      "summary": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was sent in to steal and spent hours gaming instead. Meanwhile, scammers are stealing women's videos and swapping…",
       "uk_focus": false
     }
   ]
