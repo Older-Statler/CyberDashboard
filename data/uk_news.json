@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:13:39Z",
+  "generated_at": "2026-12-20T08:39:55Z",
   "window_hours": 48,
   "sources": [
     {
@@ -9,13 +9,14 @@
     },
     {
       "name": "The Register",
-      "status": "ok",
-      "count": 6
+      "status": "error",
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Infosecurity Magazine",
@@ -53,8 +54,8 @@
       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
       "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
       "source": "The Guardian",
-      "published": "2026-12-20T00:29:45Z",
-      "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks…",
+      "published": "2026-12-20T05:14:36Z",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks…",
       "uk_focus": false
     },
     {
@@ -66,14 +67,6 @@
       "uk_focus": false
     },
     {
-      "title": "Never-before-seen cyberweapon used in US water system attacks",
-      "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-      "source": "The Register",
-      "published": "2026-12-19T10:39:00Z",
-      "summary": "Turntag is the tenth known strain of ICS malware",
-      "uk_focus": false
-    },
-    {
       "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
       "source": "Graham Cluley",
@@ -82,27 +75,11 @@
       "uk_focus": false
     },
     {
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-      "source": "The Register",
-      "published": "2026-12-18T18:06:04Z",
-      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-      "uk_focus": false
-    },
-    {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-18T16:25:48Z",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "uk_focus": false
-    },
-    {
-      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "source": "The Register",
-      "published": "2026-12-18T14:27:00Z",
-      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
       "uk_focus": false
     },
     {
@@ -122,14 +99,6 @@
       "uk_focus": false
     },
     {
-      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-      "link": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-      "source": "The Register",
-      "published": "2026-12-18T11:45:00Z",
-      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
-      "uk_focus": true
-    },
-    {
       "title": "Employee Readiness for AI Cyber Threats Falls Short",
       "link": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/",
       "source": "Infosecurity Magazine",
@@ -138,35 +107,11 @@
       "uk_focus": false
     },
     {
-      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
-      "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-      "source": "The Register",
-      "published": "2026-12-18T09:30:00Z",
-      "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
-      "uk_focus": false
-    },
-    {
       "title": "The agentic tightrope: balancing AI autonomy with enterprise control",
       "link": "https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control",
       "source": "Computer Weekly",
       "published": "2026-12-18T09:13:00Z",
       "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
-      "uk_focus": false
-    },
-    {
-      "title": "Hire AI agents like you hire staff members",
-      "link": "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members",
-      "source": "Computer Weekly",
-      "published": "2026-12-18T08:30:00Z",
-      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
-      "uk_focus": false
-    },
-    {
-      "title": "Three critical VMware vulns allow attackers to execute code on the host",
-      "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-      "source": "The Register",
-      "published": "2026-12-18T06:11:16Z",
-      "summary": "One’s a VM escape made possible by a virtual SVGA device",
       "uk_focus": false
     }
   ]
