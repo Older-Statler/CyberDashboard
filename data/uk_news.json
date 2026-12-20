@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:39:55Z",
+  "generated_at": "2026-12-20T15:09:49Z",
   "window_hours": 48,
   "sources": [
     {
@@ -9,24 +9,23 @@
     },
     {
       "name": "The Register",
-      "status": "error",
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
+      "status": "ok",
+      "count": 2
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 3
+      "count": 0
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "ITPro",
@@ -51,6 +50,14 @@
   ],
   "items": [
     {
+      "title": "How long can organisations keep your data, and should you be concerned?",
+      "link": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+      "source": "The Guardian",
+      "published": "2026-12-20T12:00:05Z",
+      "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to…",
+      "uk_focus": false
+    },
+    {
       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
       "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
       "source": "The Guardian",
@@ -67,6 +74,14 @@
       "uk_focus": false
     },
     {
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "source": "The Register",
+      "published": "2026-12-19T10:39:00Z",
+      "summary": "Turntag is the tenth known strain of ICS malware",
+      "uk_focus": false
+    },
+    {
       "title": "Hostelworld admits breach after guests are hit by WhatsApp booking scam",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
       "source": "Graham Cluley",
@@ -75,43 +90,19 @@
       "uk_focus": false
     },
     {
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "source": "The Register",
+      "published": "2026-12-18T18:06:04Z",
+      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+      "uk_focus": false
+    },
+    {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-18T16:25:48Z",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "uk_focus": false
-    },
-    {
-      "title": "Critical Cisco Vulnerability Under Active Exploitation",
-      "link": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-18T13:15:00Z",
-      "summary": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
-      "uk_focus": false
-    },
-    {
-      "title": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
-      "link": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-18T12:05:00Z",
-      "summary": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
-      "uk_focus": false
-    },
-    {
-      "title": "Employee Readiness for AI Cyber Threats Falls Short",
-      "link": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-18T09:45:00Z",
-      "summary": "A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks",
-      "uk_focus": false
-    },
-    {
-      "title": "The agentic tightrope: balancing AI autonomy with enterprise control",
-      "link": "https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control",
-      "source": "Computer Weekly",
-      "published": "2026-12-18T09:13:00Z",
-      "summary": "Amid ongoing debate over the security of artificial intelligence, the Security Think Tank considers the subject of how to develop and maintain trust in agentic systems among buyers and end-users.",
       "uk_focus": false
     }
   ]
