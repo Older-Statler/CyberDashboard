@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:48:04Z",
+  "generated_at": "2026-12-22T14:22:47Z",
   "entries": {
     "111.35.36.48": {
       "ports": [
@@ -110682,28 +110682,28 @@
         9876
       ],
       "vulns": [
-        "CVE-2022-0934",
-        "CVE-2020-25686",
-        "CVE-2020-25681",
-        "CVE-2026-12969",
-        "CVE-2020-25685",
-        "CVE-2020-25683",
-        "CVE-2020-25687",
-        "CVE-2021-3448",
-        "CVE-2023-28450",
         "CVE-2026-12725",
+        "CVE-2020-25683",
+        "CVE-2022-0934",
+        "CVE-2026-12969",
         "CVE-2020-25682",
+        "CVE-2023-50387",
+        "CVE-2020-25681",
+        "CVE-2020-25686",
         "CVE-2020-25684",
-        "CVE-2023-50387"
+        "CVE-2023-28450",
+        "CVE-2020-25687",
+        "CVE-2020-25685",
+        "CVE-2021-3448"
       ],
       "cpes": [
-        "cpe:/a:thekelleys:dnsmasq:2.81",
-        "cpe:/h:green_packet:dx230"
+        "cpe:/h:green_packet:dx230",
+        "cpe:/a:thekelleys:dnsmasq:2.81"
       ],
       "hostnames": [],
       "tags": [],
       "no_data": false,
-      "checked_at": "2026-11-12T14:49:21Z"
+      "checked_at": "2026-12-22T14:21:33Z"
     },
     "120.71.13.43": {
       "ports": [
@@ -428992,111 +428992,114 @@
         22,
         80,
         3306,
+        8080,
         8787
       ],
       "vulns": [
-        "CVE-2024-20971",
-        "CVE-2026-34317",
-        "CVE-2024-21197",
-        "CVE-2024-21101",
-        "CVE-2024-21231",
-        "CVE-2024-21196",
-        "CVE-2024-21199",
-        "CVE-2024-20981",
-        "CVE-2024-21236",
-        "CVE-2024-21207",
-        "CVE-2026-21964",
-        "CVE-2024-20965",
-        "CVE-2024-21166",
-        "CVE-2024-21055",
-        "CVE-2024-21203",
-        "CVE-2024-21198",
-        "CVE-2026-34318",
-        "CVE-2024-21237",
-        "CVE-2025-50096",
-        "CVE-2024-21247",
-        "CVE-2024-20961",
-        "CVE-2024-21218",
-        "CVE-2024-21200",
-        "CVE-2024-21193",
-        "CVE-2025-50099",
-        "CVE-2025-50078",
-        "CVE-2024-21157",
-        "CVE-2025-50080",
-        "CVE-2024-21194",
-        "CVE-2025-50088",
-        "CVE-2025-50079",
-        "CVE-2024-21127",
-        "CVE-2024-20969",
-        "CVE-2025-50085",
-        "CVE-2025-50104",
-        "CVE-2024-21069",
-        "CVE-2024-21201",
-        "CVE-2024-21159",
-        "CVE-2024-21230",
-        "CVE-2024-21165",
-        "CVE-2024-21137",
-        "CVE-2025-50091",
-        "CVE-2024-20973",
-        "CVE-2025-50086",
-        "CVE-2024-21238",
-        "CVE-2024-21163",
-        "CVE-2024-21096",
-        "CVE-2024-21134",
-        "CVE-2024-21239",
-        "CVE-2024-21173",
-        "CVE-2024-21129",
-        "CVE-2024-21062",
-        "CVE-2025-50087",
         "CVE-2024-20985",
-        "CVE-2024-21162",
-        "CVE-2025-50100",
-        "CVE-2024-21130",
-        "CVE-2024-21102",
-        "CVE-2025-50083",
-        "CVE-2024-21047",
-        "CVE-2025-50093",
-        "CVE-2024-20977",
-        "CVE-2025-50084",
-        "CVE-2024-21125",
-        "CVE-2026-34319",
-        "CVE-2025-50102",
-        "CVE-2024-21241",
-        "CVE-2024-21219",
-        "CVE-2024-21061",
-        "CVE-2025-50082",
-        "CVE-2025-50077",
-        "CVE-2024-21213",
-        "CVE-2024-20967",
+        "CVE-2025-50099",
         "CVE-2024-20996",
-        "CVE-2024-21212",
+        "CVE-2024-21236",
+        "CVE-2024-21239",
+        "CVE-2025-50096",
+        "CVE-2025-50076",
+        "CVE-2024-21231",
+        "CVE-2024-21199",
+        "CVE-2024-20977",
+        "CVE-2024-21194",
+        "CVE-2024-20969",
+        "CVE-2025-50081",
         "CVE-2025-50098",
+        "CVE-2024-21212",
+        "CVE-2025-50080",
         "CVE-2025-50101",
-        "CVE-2025-50097",
+        "CVE-2024-21196",
+        "CVE-2024-21163",
+        "CVE-2024-21213",
+        "CVE-2024-21127",
+        "CVE-2024-20965",
+        "CVE-2024-21162",
+        "CVE-2024-20961",
+        "CVE-2025-50083",
+        "CVE-2025-50077",
+        "CVE-2026-21964",
+        "CVE-2024-21198",
+        "CVE-2025-50078",
+        "CVE-2024-21055",
+        "CVE-2024-21193",
+        "CVE-2024-21101",
+        "CVE-2024-20971",
+        "CVE-2024-21096",
+        "CVE-2024-20981",
+        "CVE-2024-21062",
+        "CVE-2025-50086",
         "CVE-2024-21160",
+        "CVE-2025-50085",
+        "CVE-2025-50097",
+        "CVE-2024-21125",
+        "CVE-2024-21197",
+        "CVE-2024-21165",
+        "CVE-2024-21207",
+        "CVE-2025-50087",
+        "CVE-2024-21238",
+        "CVE-2024-21069",
+        "CVE-2026-34318",
+        "CVE-2025-50079",
+        "CVE-2024-21241",
+        "CVE-2024-21157",
+        "CVE-2025-50088",
+        "CVE-2025-50102",
+        "CVE-2024-20963",
+        "CVE-2025-50091",
+        "CVE-2024-21237",
+        "CVE-2024-21173",
+        "CVE-2024-21230",
+        "CVE-2025-50104",
+        "CVE-2024-21130",
+        "CVE-2024-21166",
+        "CVE-2026-34317",
+        "CVE-2024-21247",
+        "CVE-2024-21061",
+        "CVE-2024-21134",
+        "CVE-2024-21200",
+        "CVE-2024-21135",
+        "CVE-2025-50092",
+        "CVE-2024-21102",
+        "CVE-2024-21087",
+        "CVE-2026-34319",
+        "CVE-2024-21219",
+        "CVE-2024-20967",
+        "CVE-2025-50084",
+        "CVE-2025-50100",
+        "CVE-2024-21201",
+        "CVE-2024-21203",
+        "CVE-2024-20973",
         "CVE-2024-21171",
         "CVE-2024-21142",
-        "CVE-2024-21087",
-        "CVE-2025-50092",
-        "CVE-2025-50081",
-        "CVE-2024-21135",
-        "CVE-2024-20963",
-        "CVE-2025-50076"
+        "CVE-2025-50082",
+        "CVE-2024-21159",
+        "CVE-2025-50093",
+        "CVE-2024-21047",
+        "CVE-2024-21129",
+        "CVE-2024-21137",
+        "CVE-2024-21218"
       ],
       "cpes": [
-        "cpe:/a:openbsd:openssh:9.6p1",
         "cpe:/a:oracle:mysql:8.0.35",
         "cpe:/o:canonical:ubuntu_linux",
-        "cpe:/a:autumn-27:artex"
+        "cpe:/a:autumn-27:artex",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/a:f5:nginx"
       ],
       "hostnames": [],
       "tags": [
-        "ai",
         "database",
-        "eol-product"
+        "eol-product",
+        "ai",
+        "pqc"
       ],
       "no_data": false,
-      "checked_at": "2026-11-20T15:38:24Z"
+      "checked_at": "2026-12-22T14:22:09Z"
     },
     "119.3.237.224": {
       "ports": [],
@@ -437064,22 +437067,13 @@
       "checked_at": "2026-11-21T14:48:13Z"
     },
     "106.53.28.109": {
-      "ports": [
-        22,
-        8080
-      ],
+      "ports": [],
       "vulns": [],
-      "cpes": [
-        "cpe:/a:openbsd:openssh:8.9p1",
-        "cpe:/a:marked_project:marked",
-        "cpe:/o:canonical:ubuntu_linux"
-      ],
+      "cpes": [],
       "hostnames": [],
-      "tags": [
-        "cloud"
-      ],
-      "no_data": false,
-      "checked_at": "2026-11-21T14:48:13Z"
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:01Z"
     },
     "122.114.225.205": {
       "ports": [
@@ -656610,6 +656604,5555 @@
       ],
       "no_data": false,
       "checked_at": "2026-12-21T15:48:04Z"
+    },
+    "178.254.177.155": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:32Z"
+    },
+    "64.89.162.52": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:32Z"
+    },
+    "196.190.16.141": {
+      "ports": [
+        23,
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/h:dlink:dsl-2640b"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:32Z"
+    },
+    "65.109.120.116": {
+      "ports": [
+        21,
+        26,
+        53,
+        80,
+        110,
+        143,
+        443,
+        465,
+        587,
+        993,
+        995,
+        2083,
+        2086,
+        2087,
+        2095,
+        2096,
+        3050,
+        3107,
+        3260,
+        4190,
+        5353,
+        8444
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:vercel:next.js",
+        "cpe:/a:facebook:react",
+        "cpe:/a:cpanel:cpanel",
+        "cpe:/a:powerdns:authoritative_server:5.1.7",
+        "cpe:/a:exim:exim:4.100.3",
+        "cpe:/a:cpanel:whm"
+      ],
+      "hostnames": [
+        "mail.findmyesim.io",
+        "webmail.ayaspen.com",
+        "mail.ayaspen.com",
+        "cpcalendars.ayaspen.com",
+        "ayaspen.com",
+        "cpcontacts.ayaspen.com",
+        "cpanel.ayaspen.com",
+        "65-109-120-116.cprapid.com",
+        "www.ayaspen.com",
+        "webdisk.ayaspen.com"
+      ],
+      "tags": [
+        "self-signed",
+        "open-dir",
+        "starttls"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:32Z"
+    },
+    "190.109.244.20": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:33Z"
+    },
+    "116.167.44.43": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:33Z"
+    },
+    "112.250.200.50": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:33Z"
+    },
+    "105.184.43.69": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:34Z"
+    },
+    "120.28.214.145": {
+      "ports": [
+        23,
+        53,
+        9876
+      ],
+      "vulns": [
+        "CVE-2026-12725",
+        "CVE-2020-25683",
+        "CVE-2022-0934",
+        "CVE-2026-12969",
+        "CVE-2020-25682",
+        "CVE-2023-50387",
+        "CVE-2020-25681",
+        "CVE-2020-25686",
+        "CVE-2020-25684",
+        "CVE-2023-28450",
+        "CVE-2020-25687",
+        "CVE-2020-25685",
+        "CVE-2021-3448"
+      ],
+      "cpes": [
+        "cpe:/h:green_packet:dx230",
+        "cpe:/a:thekelleys:dnsmasq:2.81"
+      ],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:34Z"
+    },
+    "45.9.156.209": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:34Z"
+    },
+    "122.241.86.96": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:34Z"
+    },
+    "112.233.208.42": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:34Z"
+    },
+    "5.255.99.64": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:35Z"
+    },
+    "151.241.178.36": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:35Z"
+    },
+    "42.235.92.227": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:35Z"
+    },
+    "221.194.101.131": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:36Z"
+    },
+    "103.66.148.82": {
+      "ports": [
+        2000,
+        8087
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "66-148-82.nasstecairnet.net.pk"
+      ],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:36Z"
+    },
+    "177.35.62.121": {
+      "ports": [
+        23,
+        53,
+        8000
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "b1233e79.virtua.com.br"
+      ],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:36Z"
+    },
+    "185.202.103.20": {
+      "ports": [
+        80,
+        111,
+        443,
+        445,
+        3510,
+        5555,
+        8080,
+        8443,
+        8444,
+        8787,
+        8899,
+        8910,
+        8915,
+        9000,
+        47080,
+        47990
+      ],
+      "vulns": [
+        "CVE-2023-40217",
+        "CVE-2026-2297",
+        "CVE-2026-7210",
+        "CVE-2024-7592",
+        "CVE-2023-44487",
+        "CVE-2026-6100",
+        "CVE-2025-12084",
+        "CVE-2026-3644",
+        "CVE-2023-36632",
+        "CVE-2024-9287",
+        "CVE-2009-2940",
+        "CVE-2026-15308",
+        "CVE-2025-13836",
+        "CVE-2023-27043",
+        "CVE-2026-3087",
+        "CVE-2025-23419",
+        "CVE-2025-13837",
+        "CVE-2021-32052",
+        "CVE-2009-3720",
+        "CVE-2025-13462",
+        "CVE-2025-12781",
+        "CVE-2026-4519",
+        "CVE-2024-6232",
+        "CVE-2020-29396",
+        "CVE-2026-4786",
+        "CVE-2026-6019",
+        "CVE-2026-0864"
+      ],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:vercel:next.js",
+        "cpe:/a:marked_project:marked",
+        "cpe:/a:python:python:3.12.3",
+        "cpe:/a:facebook:react",
+        "cpe:/a:python:python:3.10.12",
+        "cpe:/a:aipentest:cyberstrikeai:1.7.24"
+      ],
+      "hostnames": [
+        "s1945.infoallsend.com",
+        "my.local-ip.co"
+      ],
+      "tags": [
+        "eol-product",
+        "ai",
+        "self-signed",
+        "eol-os",
+        "pqc",
+        "open-dir",
+        "aof"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:36Z"
+    },
+    "185.202.103.22": {
+      "ports": [
+        80,
+        111,
+        445,
+        3301,
+        3510,
+        5555,
+        8080,
+        8443,
+        8444,
+        8787,
+        8899,
+        8910,
+        8915,
+        9000,
+        47080,
+        47990
+      ],
+      "vulns": [
+        "CVE-2023-36632",
+        "CVE-2026-2297",
+        "CVE-2026-7210",
+        "CVE-2025-13837",
+        "CVE-2025-12084",
+        "CVE-2026-4786",
+        "CVE-2009-3720",
+        "CVE-2026-4519",
+        "CVE-2024-9287",
+        "CVE-2026-6019",
+        "CVE-2025-13462",
+        "CVE-2021-32052",
+        "CVE-2026-3644",
+        "CVE-2026-6100",
+        "CVE-2025-12781",
+        "CVE-2024-7592",
+        "CVE-2025-23419",
+        "CVE-2026-3087",
+        "CVE-2020-29396",
+        "CVE-2009-2940",
+        "CVE-2023-27043",
+        "CVE-2025-13836",
+        "CVE-2026-0864",
+        "CVE-2023-40217",
+        "CVE-2023-44487",
+        "CVE-2024-6232",
+        "CVE-2026-15308"
+      ],
+      "cpes": [
+        "cpe:/a:vercel:next.js",
+        "cpe:/a:facebook:react",
+        "cpe:/a:python:python:3.10.12",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:marked_project:marked",
+        "cpe:/a:autumn-27:artex",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/a:python:python:3.12.3",
+        "cpe:/a:aipentest:cyberstrikeai:1.7.24"
+      ],
+      "hostnames": [
+        "s1947.infoallsend.com"
+      ],
+      "tags": [
+        "open-dir",
+        "aof",
+        "eol-os",
+        "self-signed",
+        "pqc",
+        "ai",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:37Z"
+    },
+    "2.59.152.80": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:37Z"
+    },
+    "27.124.40.65": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:37Z"
+    },
+    "178.16.55.223": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:38Z"
+    },
+    "196.251.107.253": {
+      "ports": [
+        22,
+        80,
+        443,
+        31337
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "roshaders.cc"
+      ],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:38Z"
+    },
+    "102.134.34.207": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:aipentest:cyberstrikeai:1.8.0",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:marked_project:marked",
+        "cpe:/a:f5:nginx",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:f5:nginx:1.24.0"
+      ],
+      "hostnames": [
+        "223580.com"
+      ],
+      "tags": [
+        "ai",
+        "eol-product",
+        "aof"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:38Z"
+    },
+    "102.134.34.155": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "creekpage.com"
+      ],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:38Z"
+    },
+    "202.79.173.219": {
+      "ports": [
+        21
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:pureftpd:pure-ftpd"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "starttls"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:39Z"
+    },
+    "103.1.43.226": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:39Z"
+    },
+    "103.1.43.244": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:39Z"
+    },
+    "124.198.132.199": {
+      "ports": [
+        3389
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "124.198.132.199.powered.by.rdp.sh"
+      ],
+      "tags": [
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:39Z"
+    },
+    "134.122.189.214": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:40Z"
+    },
+    "221.128.252.144": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:40Z"
+    },
+    "85.239.144.200": {
+      "ports": [
+        22,
+        80,
+        443,
+        8000
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419",
+        "CVE-2021-3618",
+        "CVE-2021-23017"
+      ],
+      "cpes": [
+        "cpe:/a:encode:uvicorn",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:f5:nginx:1.18.0",
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/a:python:python"
+      ],
+      "hostnames": [
+        "85-239-144-200.sslip.io"
+      ],
+      "tags": [
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:40Z"
+    },
+    "134.122.200.80": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:40Z"
+    },
+    "134.122.137.222": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:41Z"
+    },
+    "134.122.137.220": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:41Z"
+    },
+    "103.155.93.231": {
+      "ports": [
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "server1.kamon.la"
+      ],
+      "tags": [
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:41Z"
+    },
+    "134.122.189.199": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:41Z"
+    },
+    "92.118.39.117": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:42Z"
+    },
+    "134.122.173.238": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:42Z"
+    },
+    "85.11.167.225": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:42Z"
+    },
+    "134.122.173.237": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:42Z"
+    },
+    "204.194.53.74": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:43Z"
+    },
+    "92.118.39.115": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:43Z"
+    },
+    "85.11.167.86": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:43Z"
+    },
+    "202.95.12.192": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:43Z"
+    },
+    "134.122.154.74": {
+      "ports": [
+        80,
+        443,
+        8083
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx:1.28.3",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [
+        "s.333456.top",
+        "www.333456.top",
+        "app.333456.top",
+        "c.333456.top"
+      ],
+      "tags": [
+        "pqc",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:44Z"
+    },
+    "202.79.173.197": {
+      "ports": [
+        80,
+        443,
+        3000,
+        3306,
+        8888
+      ],
+      "vulns": [
+        "CVE-2022-39400",
+        "CVE-2024-21125",
+        "CVE-2025-50096",
+        "CVE-2022-21640",
+        "CVE-2023-22028",
+        "CVE-2023-22068",
+        "CVE-2025-50078",
+        "CVE-2024-21171",
+        "CVE-2024-21129",
+        "CVE-2024-20977",
+        "CVE-2023-21875",
+        "CVE-2024-21166",
+        "CVE-2025-50101",
+        "CVE-2022-21608",
+        "CVE-2023-22079",
+        "CVE-2025-50084",
+        "CVE-2023-22113",
+        "CVE-2023-22059",
+        "CVE-2023-22092",
+        "CVE-2024-21194",
+        "CVE-2024-21061",
+        "CVE-2023-22084",
+        "CVE-2024-21127",
+        "CVE-2025-50093",
+        "CVE-2025-50080",
+        "CVE-2024-21207",
+        "CVE-2022-21638",
+        "CVE-2024-21241",
+        "CVE-2022-39403",
+        "CVE-2024-21130",
+        "CVE-2022-21604",
+        "CVE-2024-21159",
+        "CVE-2024-21203",
+        "CVE-2024-21219",
+        "CVE-2024-21193",
+        "CVE-2023-21878",
+        "CVE-2024-21162",
+        "CVE-2025-50092",
+        "CVE-2024-21247",
+        "CVE-2026-21964",
+        "CVE-2022-39410",
+        "CVE-2026-34317",
+        "CVE-2025-50085",
+        "CVE-2022-21592",
+        "CVE-2024-20961",
+        "CVE-2024-21212",
+        "CVE-2024-21239",
+        "CVE-2022-21625",
+        "CVE-2025-50102",
+        "CVE-2022-21594",
+        "CVE-2025-50100",
+        "CVE-2024-21196",
+        "CVE-2024-20969",
+        "CVE-2023-21980",
+        "CVE-2024-21163",
+        "CVE-2024-21165",
+        "CVE-2022-39402",
+        "CVE-2025-50104",
+        "CVE-2022-21632",
+        "CVE-2024-20967",
+        "CVE-2022-21611",
+        "CVE-2025-50091",
+        "CVE-2023-22114",
+        "CVE-2024-21198",
+        "CVE-2024-21199",
+        "CVE-2022-21641",
+        "CVE-2024-21049",
+        "CVE-2022-21633",
+        "CVE-2023-21876",
+        "CVE-2023-21882",
+        "CVE-2024-21055",
+        "CVE-2023-22066",
+        "CVE-2024-21062",
+        "CVE-2023-21881",
+        "CVE-2024-21201",
+        "CVE-2025-50079",
+        "CVE-2024-21134",
+        "CVE-2023-22103",
+        "CVE-2024-21096",
+        "CVE-2023-21887",
+        "CVE-2025-50098",
+        "CVE-2024-21135",
+        "CVE-2023-22032",
+        "CVE-2026-34319",
+        "CVE-2025-50097",
+        "CVE-2024-21173",
+        "CVE-2024-20965",
+        "CVE-2023-22115",
+        "CVE-2024-21047",
+        "CVE-2025-50088",
+        "CVE-2023-22112",
+        "CVE-2024-21236",
+        "CVE-2022-21599",
+        "CVE-2024-21213",
+        "CVE-2026-34318",
+        "CVE-2024-21102",
+        "CVE-2024-21197",
+        "CVE-2024-21238",
+        "CVE-2024-21137",
+        "CVE-2024-21050",
+        "CVE-2024-20971",
+        "CVE-2023-22007",
+        "CVE-2022-39408",
+        "CVE-2022-21617",
+        "CVE-2025-50099",
+        "CVE-2023-21982",
+        "CVE-2023-22097",
+        "CVE-2024-21218",
+        "CVE-2024-21231",
+        "CVE-2025-50083",
+        "CVE-2024-21056",
+        "CVE-2023-21976",
+        "CVE-2023-22110",
+        "CVE-2024-20996",
+        "CVE-2024-21237",
+        "CVE-2023-22064",
+        "CVE-2024-20973",
+        "CVE-2023-22065",
+        "CVE-2023-21879",
+        "CVE-2024-21087",
+        "CVE-2024-21051",
+        "CVE-2025-50087",
+        "CVE-2023-21877",
+        "CVE-2023-21977",
+        "CVE-2023-22015",
+        "CVE-2025-50081",
+        "CVE-2024-21069",
+        "CVE-2024-21160",
+        "CVE-2025-50086",
+        "CVE-2023-22104",
+        "CVE-2024-21157",
+        "CVE-2023-22078",
+        "CVE-2024-21200",
+        "CVE-2023-21880",
+        "CVE-2022-21635",
+        "CVE-2025-50077",
+        "CVE-2024-20963",
+        "CVE-2024-21142",
+        "CVE-2023-22026",
+        "CVE-2023-21972",
+        "CVE-2024-20985",
+        "CVE-2025-50076",
+        "CVE-2023-21883",
+        "CVE-2025-50082",
+        "CVE-2024-21230",
+        "CVE-2023-22111",
+        "CVE-2024-21101",
+        "CVE-2024-20981",
+        "CVE-2023-22070",
+        "CVE-2022-21637",
+        "CVE-2024-20983"
+      ],
+      "cpes": [
+        "cpe:/a:expressjs:express",
+        "cpe:/a:f5:nginx",
+        "cpe:/a:nodejs:node.js",
+        "cpe:/a:oracle:mysql:8.0.29"
+      ],
+      "hostnames": [
+        "safewim.app",
+        "www.safewim.app"
+      ],
+      "tags": [
+        "database",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:44Z"
+    },
+    "209.99.190.83": {
+      "ports": [
+        22,
+        80
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:44Z"
+    },
+    "45.221.118.7": {
+      "ports": [
+        80,
+        443,
+        8888
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "www.668928.com",
+        "668928.com"
+      ],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:44Z"
+    },
+    "130.12.182.78": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:45Z"
+    },
+    "134.122.204.174": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:45Z"
+    },
+    "178.128.218.180": {
+      "ports": [
+        22,
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:openbsd:openssh:10.0p2",
+        "cpe:/o:debian:debian_linux"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:45Z"
+    },
+    "8.208.204.143": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:46Z"
+    },
+    "1.12.68.210": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:46Z"
+    },
+    "43.111.236.78": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:46Z"
+    },
+    "8.213.129.84": {
+      "ports": [
+        22
+      ],
+      "vulns": [
+        "CVE-2025-32728",
+        "CVE-2021-41617",
+        "CVE-2020-14145",
+        "CVE-2018-15919",
+        "CVE-2026-60002",
+        "CVE-2026-35414",
+        "CVE-2026-35388",
+        "CVE-2026-106585",
+        "CVE-2007-2768",
+        "CVE-2023-51385",
+        "CVE-2026-106586",
+        "CVE-2026-60001",
+        "CVE-2026-106584",
+        "CVE-2019-6109",
+        "CVE-2026-106553",
+        "CVE-2016-20012",
+        "CVE-2020-15778",
+        "CVE-2017-15906",
+        "CVE-2018-15473",
+        "CVE-2026-59999",
+        "CVE-2026-35387",
+        "CVE-2023-51767",
+        "CVE-2026-73281",
+        "CVE-2026-106587",
+        "CVE-2026-106583",
+        "CVE-2026-59998",
+        "CVE-2023-48795",
+        "CVE-2019-6111",
+        "CVE-2026-123158",
+        "CVE-2026-106555",
+        "CVE-2026-59996",
+        "CVE-2026-59997",
+        "CVE-2026-73282",
+        "CVE-2026-106552",
+        "CVE-2018-20685",
+        "CVE-2025-26465",
+        "CVE-2026-106582",
+        "CVE-2026-60000",
+        "CVE-2023-38408",
+        "CVE-2026-35385",
+        "CVE-2026-73283",
+        "CVE-2026-59995",
+        "CVE-2008-3844",
+        "CVE-2019-6110",
+        "CVE-2021-36368"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:7.4"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:46Z"
+    },
+    "47.251.171.251": {
+      "ports": [
+        10052
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:46Z"
+    },
+    "170.106.177.117": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:47Z"
+    },
+    "89.39.66.235": {
+      "ports": [
+        80
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:47Z"
+    },
+    "47.81.63.212": {
+      "ports": [
+        22,
+        80
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:getbootstrap:bootstrap",
+        "cpe:/a:jquery:jquery:3.5.1",
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:47Z"
+    },
+    "188.211.233.209": {
+      "ports": [
+        443
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:47Z"
+    },
+    "8.208.232.242": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:48Z"
+    },
+    "103.149.93.114": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:48Z"
+    },
+    "116.212.156.131": {
+      "ports": [
+        80,
+        1701,
+        3389,
+        4500
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "eol-os",
+        "vpn"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:48Z"
+    },
+    "47.85.165.136": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:48Z"
+    },
+    "147.139.197.22": {
+      "ports": [
+        80
+      ],
+      "vulns": [
+        "CVE-2019-20372",
+        "CVE-2016-0742",
+        "CVE-2021-3618",
+        "CVE-2017-7529",
+        "CVE-2016-1247",
+        "CVE-2017-20005",
+        "CVE-2018-16845",
+        "CVE-2016-0747",
+        "CVE-2016-4450",
+        "CVE-2016-0746",
+        "CVE-2021-23017"
+      ],
+      "cpes": [
+        "cpe:/a:f5:nginx:1.6.2"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:49Z"
+    },
+    "148.66.60.234": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:49Z"
+    },
+    "154.94.230.233": {
+      "ports": [
+        22,
+        5080
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:9.2p1",
+        "cpe:/o:debian:debian_linux",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:49Z"
+    },
+    "160.178.182.43": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:49Z"
+    },
+    "162.251.95.238": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:50Z"
+    },
+    "206.119.105.3": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:50Z"
+    },
+    "43.106.78.12": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:50Z"
+    },
+    "43.110.69.204": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:50Z"
+    },
+    "43.162.133.189": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:51Z"
+    },
+    "45.192.105.128": {
+      "ports": [
+        22,
+        135,
+        139,
+        443,
+        445,
+        3389
+      ],
+      "vulns": [
+        "CVE-2020-0796"
+      ],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/a:cloudflare:cloudflare"
+      ],
+      "hostnames": [
+        "old.www.cloudflare.com",
+        "www.cloudflare.com"
+      ],
+      "tags": [
+        "self-signed",
+        "eol-os",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:51Z"
+    },
+    "47.119.186.95": {
+      "ports": [
+        22,
+        80,
+        443
+      ],
+      "vulns": [
+        "CVE-2026-73283",
+        "CVE-2026-35387",
+        "CVE-2026-60000",
+        "CVE-2026-59995",
+        "CVE-2023-51767",
+        "CVE-2026-123158",
+        "CVE-2023-51385",
+        "CVE-2026-35388",
+        "CVE-2025-32728",
+        "CVE-2021-41617",
+        "CVE-2020-15778",
+        "CVE-2026-106585",
+        "CVE-2016-20012",
+        "CVE-2026-59996",
+        "CVE-2026-59999",
+        "CVE-2025-26465",
+        "CVE-2026-35385",
+        "CVE-2026-73281",
+        "CVE-2020-14145",
+        "CVE-2008-3844",
+        "CVE-2026-106586",
+        "CVE-2026-106555",
+        "CVE-2026-59998",
+        "CVE-2007-2768",
+        "CVE-2021-36368",
+        "CVE-2026-59997",
+        "CVE-2026-106553",
+        "CVE-2026-60001",
+        "CVE-2026-60002",
+        "CVE-2023-44487",
+        "CVE-2026-106587",
+        "CVE-2025-23419",
+        "CVE-2026-106582",
+        "CVE-2023-48795",
+        "CVE-2026-35414",
+        "CVE-2026-106584",
+        "CVE-2019-16905",
+        "CVE-2023-38408",
+        "CVE-2026-106583",
+        "CVE-2026-106552",
+        "CVE-2026-73282"
+      ],
+      "cpes": [
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/a:openbsd:openssh:8.0",
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "gh.91nuli.com",
+        "91nuli.com",
+        "www.91nuli.com"
+      ],
+      "tags": [
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:51Z"
+    },
+    "47.236.126.251": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:openbsd:openssh:9.2p1",
+        "cpe:/o:debian:debian_linux"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:51Z"
+    },
+    "47.236.205.92": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:52Z"
+    },
+    "47.245.149.60": {
+      "ports": [
+        443
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/a:autumn-27:artex:2.3.0",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [
+        "47-245-149-60.sslip.io"
+      ],
+      "tags": [
+        "ai",
+        "eol-product",
+        "cloud",
+        "aof"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:52Z"
+    },
+    "47.250.113.247": {
+      "ports": [
+        9001
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:52Z"
+    },
+    "47.250.50.182": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:53Z"
+    },
+    "47.253.227.102": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:53Z"
+    },
+    "47.80.30.70": {
+      "ports": [
+        443
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:autumn-27:artex:2.2.0",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [
+        "47-80-30-70.sslip.io"
+      ],
+      "tags": [
+        "cloud",
+        "ai",
+        "aof",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:53Z"
+    },
+    "47.84.230.167": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:53Z"
+    },
+    "47.84.239.67": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:54Z"
+    },
+    "47.85.102.59": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:10.2p1",
+        "cpe:/o:canonical:ubuntu_linux"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:54Z"
+    },
+    "47.87.96.103": {
+      "ports": [
+        22,
+        80,
+        443,
+        20001
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:9.2p1",
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/o:debian:debian_linux",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:autumn-27:artex:2.2.0"
+      ],
+      "hostnames": [
+        "47-87-96-103.sslip.io"
+      ],
+      "tags": [
+        "pqc",
+        "aof",
+        "eol-product",
+        "ai",
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:54Z"
+    },
+    "47.88.84.177": {
+      "ports": [
+        80
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:54Z"
+    },
+    "8.208.195.80": {
+      "ports": [
+        443
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/a:autumn-27:artex:2.3.0",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [
+        "8-208-195-80.sslip.io"
+      ],
+      "tags": [
+        "ai",
+        "eol-product",
+        "cloud",
+        "aof"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:55Z"
+    },
+    "8.215.41.137": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:55Z"
+    },
+    "8.219.240.27": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:55Z"
+    },
+    "8.220.85.39": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:56Z"
+    },
+    "104.248.89.83": {
+      "ports": [
+        22,
+        443,
+        1080
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "mptcp",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:56Z"
+    },
+    "125.77.166.45": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx",
+        "cpe:/a:openresty:openresty",
+        "cpe:/a:apache:http_server"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:56Z"
+    },
+    "136.116.98.123": {
+      "ports": [
+        8787
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:autumn-27:artex"
+      ],
+      "hostnames": [
+        "123.98.116.136.bc.googleusercontent.com"
+      ],
+      "tags": [
+        "aof",
+        "cloud",
+        "ai"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:56Z"
+    },
+    "147.124.213.132": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:57Z"
+    },
+    "154.81.37.254": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:57Z"
+    },
+    "154.89.194.229": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:57Z"
+    },
+    "165.99.43.25": {
+      "ports": [
+        22,
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:golang:go",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/a:caddyserver:caddy"
+      ],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:57Z"
+    },
+    "169.58.160.83": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:58Z"
+    },
+    "172.104.86.151": {
+      "ports": [
+        22,
+        80,
+        443,
+        8000
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:openbsd:openssh:9.2p1",
+        "cpe:/o:debian:debian_linux"
+      ],
+      "hostnames": [
+        "172-104-86-151.ip.linodeusercontent.com"
+      ],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:58Z"
+    },
+    "172.235.199.25": {
+      "ports": [
+        22,
+        80,
+        443,
+        8787,
+        9100,
+        11371
+      ],
+      "vulns": [
+        "CVE-2024-38477",
+        "CVE-2025-53020",
+        "CVE-2026-136280",
+        "CVE-2009-2299",
+        "CVE-2024-43204",
+        "CVE-2026-63045",
+        "CVE-2026-121991",
+        "CVE-2024-43394",
+        "CVE-2026-44185",
+        "CVE-2007-4723",
+        "CVE-2026-44186",
+        "CVE-2026-63718",
+        "CVE-2026-56153",
+        "CVE-2026-130902",
+        "CVE-2026-79768",
+        "CVE-2026-34032",
+        "CVE-2026-29167",
+        "CVE-2026-42535",
+        "CVE-2024-38473",
+        "CVE-2025-65082",
+        "CVE-2024-27316",
+        "CVE-2026-48913",
+        "CVE-2026-29170",
+        "CVE-2026-33007",
+        "CVE-2026-59797",
+        "CVE-2025-55753",
+        "CVE-2013-4365",
+        "CVE-2026-137827",
+        "CVE-2026-135118",
+        "CVE-2026-56449",
+        "CVE-2023-38709",
+        "CVE-2026-44119",
+        "CVE-2026-29168",
+        "CVE-2013-2765",
+        "CVE-2026-93546",
+        "CVE-2024-24795",
+        "CVE-2026-43951",
+        "CVE-2026-33006",
+        "CVE-2026-59685",
+        "CVE-2024-47252",
+        "CVE-2026-106023",
+        "CVE-2012-4001",
+        "CVE-2026-57941",
+        "CVE-2013-0942",
+        "CVE-2026-48005",
+        "CVE-2026-42528",
+        "CVE-2026-34356",
+        "CVE-2024-42516",
+        "CVE-2024-38472",
+        "CVE-2026-24072",
+        "CVE-2026-34355",
+        "CVE-2024-38475",
+        "CVE-2026-34059",
+        "CVE-2026-128881",
+        "CVE-2026-56154",
+        "CVE-2024-38476",
+        "CVE-2026-46729",
+        "CVE-2026-49975",
+        "CVE-2025-66200",
+        "CVE-2025-49630",
+        "CVE-2012-3526",
+        "CVE-2026-73636",
+        "CVE-2026-138782",
+        "CVE-2024-38474",
+        "CVE-2026-73637",
+        "CVE-2026-58415",
+        "CVE-2026-29169",
+        "CVE-2011-2688",
+        "CVE-2026-42356",
+        "CVE-2011-1176",
+        "CVE-2009-0796",
+        "CVE-2026-28780",
+        "CVE-2026-106165",
+        "CVE-2025-59775",
+        "CVE-2024-39573",
+        "CVE-2026-44631",
+        "CVE-2025-58098",
+        "CVE-2026-63686",
+        "CVE-2026-130807",
+        "CVE-2026-33523",
+        "CVE-2026-58577",
+        "CVE-2026-42536",
+        "CVE-2025-49812",
+        "CVE-2026-33857",
+        "CVE-2024-36387",
+        "CVE-2013-0941",
+        "CVE-2026-140065",
+        "CVE-2024-40898",
+        "CVE-2012-4360",
+        "CVE-2026-141404",
+        "CVE-2026-119618",
+        "CVE-2026-63292",
+        "CVE-2026-138785",
+        "CVE-2025-23048",
+        "CVE-2026-137884"
+      ],
+      "cpes": [
+        "cpe:/a:apache:http_server:2.4.58",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/a:autumn-27:artex"
+      ],
+      "hostnames": [
+        "172-235-199-25.ip.linodeusercontent.com"
+      ],
+      "tags": [
+        "cloud",
+        "ai",
+        "self-signed",
+        "cdn",
+        "pqc",
+        "aof"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:58Z"
+    },
+    "172.98.23.145": {
+      "ports": [
+        21,
+        80,
+        888,
+        3000,
+        8888
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:pureftpd:pure-ftpd",
+        "cpe:/a:newapi:new_api:1.0.0-rc.52",
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "ai",
+        "starttls"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:58Z"
+    },
+    "185.173.92.50": {
+      "ports": [
+        8787
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:59Z"
+    },
+    "23.153.36.62": {
+      "ports": [
+        80,
+        443,
+        8787
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419",
+        "CVE-2021-3618",
+        "CVE-2021-23017"
+      ],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx",
+        "cpe:/a:f5:nginx:1.18.0",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [
+        "apk.vv333.net",
+        "apk.vv333.cc"
+      ],
+      "tags": [
+        "pqc",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:21:59Z"
+    },
+    "221.14.114.226": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:59Z"
+    },
+    "38.86.250.222": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:59Z"
+    },
+    "43.106.87.160": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:21:59Z"
+    },
+    "43.108.8.145": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:00Z"
+    },
+    "45.207.231.13": {
+      "ports": [
+        443,
+        8888
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "hjdfb.com",
+        "bestindustrialsupply.com",
+        "bilibilixs.com",
+        "asianzootube.com",
+        "kayseriseo.com",
+        "jiangge818.com",
+        "todaysgeriatrics.com",
+        "mywebdex.com",
+        "kakakk.com"
+      ],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:00Z"
+    },
+    "45.61.136.169": {
+      "ports": [
+        22,
+        9443,
+        18443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:00Z"
+    },
+    "47.84.227.132": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:01Z"
+    },
+    "8.211.240.174": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:01Z"
+    },
+    "192.144.186.25": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:01Z"
+    },
+    "50.80.155.26": {
+      "ports": [
+        80,
+        1800,
+        3000,
+        8000,
+        8001,
+        8081,
+        8090
+      ],
+      "vulns": [
+        "CVE-2023-40217",
+        "CVE-2023-2729",
+        "CVE-2026-2297",
+        "CVE-2026-7210",
+        "CVE-2024-7592",
+        "CVE-2023-30861",
+        "CVE-2026-6100",
+        "CVE-2026-3644",
+        "CVE-2025-12084",
+        "CVE-2007-4559",
+        "CVE-2023-36632",
+        "CVE-2024-9287",
+        "CVE-2009-2940",
+        "CVE-2026-15308",
+        "CVE-2026-27205",
+        "CVE-2023-41740",
+        "CVE-2022-43932",
+        "CVE-2023-32956",
+        "CVE-2025-13836",
+        "CVE-2023-24329",
+        "CVE-2023-41738",
+        "CVE-2023-0142",
+        "CVE-2023-27043",
+        "CVE-2026-3087",
+        "CVE-2023-41739",
+        "CVE-2023-41105",
+        "CVE-2025-13837",
+        "CVE-2021-32052",
+        "CVE-2009-3720",
+        "CVE-2025-13462",
+        "CVE-2023-32955",
+        "CVE-2025-12781",
+        "CVE-2026-4519",
+        "CVE-2024-6232",
+        "CVE-2023-41741",
+        "CVE-2023-0077",
+        "CVE-2020-29396",
+        "CVE-2026-4786",
+        "CVE-2026-6019",
+        "CVE-2026-0864"
+      ],
+      "cpes": [
+        "cpe:/a:python:python",
+        "cpe:/a:apache:http_server",
+        "cpe:/a:vercel:next.js",
+        "cpe:/a:palletsprojects:flask:2.2.2",
+        "cpe:/a:python:python:3.11.2",
+        "cpe:/a:prototypejs:prototype:1.7.2",
+        "cpe:/a:facebook:react",
+        "cpe:/a:encode:uvicorn",
+        "cpe:/a:sencha:ext_js",
+        "cpe:/a:synology:router_manager:1.3.1-9346"
+      ],
+      "hostnames": [
+        "50-80-155-26.client.mchsi.com"
+      ],
+      "tags": [
+        "self-signed",
+        "ai"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:01Z"
+    },
+    "47.250.130.8": {
+      "ports": [
+        22,
+        80
+      ],
+      "vulns": [
+        "CVE-2025-32728",
+        "CVE-2021-41617",
+        "CVE-2020-14145",
+        "CVE-2018-15919",
+        "CVE-2026-60002",
+        "CVE-2026-35414",
+        "CVE-2026-35388",
+        "CVE-2026-106585",
+        "CVE-2007-2768",
+        "CVE-2023-51385",
+        "CVE-2026-106586",
+        "CVE-2026-60001",
+        "CVE-2026-106584",
+        "CVE-2019-6109",
+        "CVE-2026-106553",
+        "CVE-2016-20012",
+        "CVE-2020-15778",
+        "CVE-2017-15906",
+        "CVE-2018-15473",
+        "CVE-2026-59999",
+        "CVE-2026-35387",
+        "CVE-2023-51767",
+        "CVE-2026-73281",
+        "CVE-2026-106587",
+        "CVE-2026-106583",
+        "CVE-2026-59998",
+        "CVE-2023-48795",
+        "CVE-2019-6111",
+        "CVE-2026-123158",
+        "CVE-2026-106555",
+        "CVE-2026-59996",
+        "CVE-2026-59997",
+        "CVE-2026-73282",
+        "CVE-2026-106552",
+        "CVE-2018-20685",
+        "CVE-2025-26465",
+        "CVE-2026-106582",
+        "CVE-2026-60000",
+        "CVE-2023-38408",
+        "CVE-2026-35385",
+        "CVE-2026-73283",
+        "CVE-2026-59995",
+        "CVE-2008-3844",
+        "CVE-2019-6110",
+        "CVE-2021-36368"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:7.4"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:02Z"
+    },
+    "47.253.181.63": {
+      "ports": [
+        80
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:02Z"
+    },
+    "47.250.133.131": {
+      "ports": [
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:momentjs:moment"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:02Z"
+    },
+    "172.104.241.168": {
+      "ports": [
+        9999
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:10.2p1"
+      ],
+      "hostnames": [
+        "172-104-241-168.ip.linodeusercontent.com"
+      ],
+      "tags": [
+        "cloud",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:03Z"
+    },
+    "104.128.191.44": {
+      "ports": [
+        445
+      ],
+      "vulns": [
+        "CVE-2020-0796"
+      ],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:03Z"
+    },
+    "112.135.110.239": {
+      "ports": [
+        81,
+        7547,
+        10554
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "v4.dns.slt.lk"
+      ],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:03Z"
+    },
+    "35.241.100.129": {
+      "ports": [
+        22,
+        80,
+        8087
+      ],
+      "vulns": [
+        "CVE-2026-73283",
+        "CVE-2026-35387",
+        "CVE-2026-60000",
+        "CVE-2026-59995",
+        "CVE-2023-51767",
+        "CVE-2026-123158",
+        "CVE-2023-51385",
+        "CVE-2026-35388",
+        "CVE-2025-32728",
+        "CVE-2021-41617",
+        "CVE-2024-6387",
+        "CVE-2026-106585",
+        "CVE-2016-20012",
+        "CVE-2026-59996",
+        "CVE-2026-59999",
+        "CVE-2025-26465",
+        "CVE-2026-35385",
+        "CVE-2026-73281",
+        "CVE-2008-3844",
+        "CVE-2026-106586",
+        "CVE-2026-106555",
+        "CVE-2026-59998",
+        "CVE-2007-2768",
+        "CVE-2021-36368",
+        "CVE-2026-59997",
+        "CVE-2026-106553",
+        "CVE-2026-60001",
+        "CVE-2026-60002",
+        "CVE-2026-106587",
+        "CVE-2026-106582",
+        "CVE-2023-48795",
+        "CVE-2026-35414",
+        "CVE-2026-106584",
+        "CVE-2023-38408",
+        "CVE-2026-106583",
+        "CVE-2026-106552",
+        "CVE-2026-73282"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:8.7"
+      ],
+      "hostnames": [
+        "129.100.241.35.bc.googleusercontent.com"
+      ],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:03Z"
+    },
+    "209.248.24.168": {
+      "ports": [
+        111
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:04Z"
+    },
+    "154.219.124.38": {
+      "ports": [
+        21,
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:pureftpd:pure-ftpd",
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [],
+      "tags": [
+        "pqc",
+        "self-signed",
+        "starttls",
+        "mptcp",
+        "http3"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:04Z"
+    },
+    "186.241.74.140": {
+      "ports": [
+        22,
+        80,
+        443
+      ],
+      "vulns": [
+        "CVE-2026-4224",
+        "CVE-2015-20107",
+        "CVE-2022-26488",
+        "CVE-2022-45061",
+        "CVE-2025-12084",
+        "CVE-2007-4559",
+        "CVE-2020-10735",
+        "CVE-2009-3720",
+        "CVE-2021-28861",
+        "CVE-2026-6019",
+        "CVE-2021-3733",
+        "CVE-2026-15308",
+        "CVE-2025-13837",
+        "CVE-2023-24329",
+        "CVE-2022-0391",
+        "CVE-2020-29396",
+        "CVE-2013-0340",
+        "CVE-2021-4189",
+        "CVE-2023-27043",
+        "CVE-2023-36632",
+        "CVE-2016-3189",
+        "CVE-2024-7592",
+        "CVE-2024-9287",
+        "CVE-2021-3426",
+        "CVE-2009-2940",
+        "CVE-2025-13836",
+        "CVE-2026-0864",
+        "CVE-2023-44487",
+        "CVE-2026-7210",
+        "CVE-2022-37454",
+        "CVE-2025-12781",
+        "CVE-2023-40217",
+        "CVE-2025-23419",
+        "CVE-2026-4519",
+        "CVE-2019-12900",
+        "CVE-2022-42919",
+        "CVE-2018-25032",
+        "CVE-2021-3737",
+        "CVE-2025-13462",
+        "CVE-2026-3644",
+        "CVE-2021-29921",
+        "CVE-2026-3087",
+        "CVE-2024-6232"
+      ],
+      "cpes": [
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:python:python:3.9.2",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [
+        "tinquan.top",
+        "hdelf.com",
+        "cs.hdelf.com",
+        "yun.hdelf.com",
+        "www.hdelf.com"
+      ],
+      "tags": [
+        "self-signed",
+        "pqc",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:04Z"
+    },
+    "31.59.106.148": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:04Z"
+    },
+    "23.94.36.146": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:05Z"
+    },
+    "45.93.30.187": {
+      "ports": [
+        22,
+        8443,
+        8888,
+        31337
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:openbsd:openssh:10.0p2",
+        "cpe:/o:debian:debian_linux"
+      ],
+      "hostnames": [],
+      "tags": [
+        "c2",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:05Z"
+    },
+    "109.177.239.10": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:05Z"
+    },
+    "43.133.206.2": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:06Z"
+    },
+    "90.64.244.237": {
+      "ports": [
+        43,
+        53,
+        84,
+        85,
+        88,
+        135,
+        179,
+        195,
+        389,
+        443,
+        444,
+        554,
+        631,
+        636,
+        789,
+        1599,
+        1604,
+        1800,
+        1911,
+        1926,
+        1952,
+        2054,
+        2062,
+        2081,
+        2082,
+        2201,
+        2345,
+        2602,
+        3000,
+        3011,
+        3116,
+        3128,
+        3143,
+        3260,
+        3388,
+        3749,
+        4002,
+        4150,
+        4242,
+        4401,
+        4433,
+        4443,
+        4782,
+        4786,
+        4848,
+        4911,
+        5000,
+        5006,
+        5007,
+        5009,
+        5010,
+        5080,
+        5277,
+        5721,
+        5900,
+        6001,
+        6488,
+        6510,
+        7000,
+        7415,
+        7474,
+        7493,
+        7547,
+        7657,
+        7788,
+        7946,
+        8005,
+        8009,
+        8069,
+        8083,
+        8086,
+        8090,
+        8135,
+        8139,
+        8169,
+        8181,
+        8194,
+        8422,
+        8444,
+        8562,
+        8575,
+        8591,
+        8597,
+        8666,
+        8790,
+        8935,
+        8943,
+        9002,
+        9004,
+        9031,
+        9037,
+        9039,
+        9043,
+        9062,
+        9075,
+        9080,
+        9091,
+        9098,
+        9124,
+        9133,
+        9154,
+        9167,
+        9333,
+        9398,
+        9510,
+        9530,
+        9595,
+        9797,
+        9800,
+        9803,
+        9898,
+        9981,
+        9998,
+        9999,
+        10010,
+        10134,
+        10240,
+        10380,
+        10398,
+        10443,
+        10911,
+        11112,
+        11371,
+        12165,
+        12218,
+        12240,
+        12243,
+        12261,
+        12265,
+        12280,
+        12320,
+        12335,
+        12340,
+        12342,
+        12358,
+        12387,
+        12417,
+        12540,
+        12554,
+        12567,
+        12583,
+        13579,
+        14147,
+        15443,
+        16016,
+        16030,
+        16077,
+        16094,
+        16505,
+        16993,
+        18068,
+        18245,
+        18556,
+        20018,
+        20256,
+        20880,
+        21270,
+        21301,
+        21315,
+        21328,
+        22103,
+        25565,
+        28015,
+        35524,
+        42617,
+        42854,
+        44303,
+        44818,
+        46738,
+        46879,
+        49686,
+        50000,
+        50009,
+        50050,
+        50070,
+        50995,
+        51294,
+        52869,
+        53483,
+        55000,
+        62571,
+        63260
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "90-64-244-237.static.orange.sk"
+      ],
+      "tags": [
+        "self-signed",
+        "c2"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:06Z"
+    },
+    "154.40.137.129": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:06Z"
+    },
+    "87.58.199.109": {
+      "ports": [
+        22,
+        1337,
+        9200
+      ],
+      "vulns": [
+        "CVE-2026-133981"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:for_Windows_9.5",
+        "cpe:/a:oracle:jre",
+        "cpe:/a:elastic:elasticsearch:9.5.6"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "database"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:06Z"
+    },
+    "94.26.83.71": {
+      "ports": [
+        135,
+        139,
+        445,
+        1337,
+        8080,
+        8093,
+        8787
+      ],
+      "vulns": [
+        "CVE-2020-0796"
+      ],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:07Z"
+    },
+    "96.62.218.69": {
+      "ports": [
+        22,
+        80,
+        443,
+        3001
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:caddyserver:caddy",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/a:golang:go"
+      ],
+      "hostnames": [],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:07Z"
+    },
+    "167.148.201.196": {
+      "ports": [
+        135,
+        139,
+        445,
+        1337,
+        5986,
+        8080,
+        47001
+      ],
+      "vulns": [
+        "CVE-2020-0796"
+      ],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:07Z"
+    },
+    "96.62.218.76": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:07Z"
+    },
+    "15.235.95.183": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "vps-2d9c18bd.vps.ovh.ca"
+      ],
+      "tags": [
+        "mptcp",
+        "self-signed",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:07Z"
+    },
+    "216.236.58.16": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:08Z"
+    },
+    "118.99.38.16": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:08Z"
+    },
+    "118.99.38.15": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:08Z"
+    },
+    "198.177.125.196": {
+      "ports": [
+        22,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [
+        "nc-ph-5340.web-hosting.com"
+      ],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:09Z"
+    },
+    "183.146.137.189": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:09Z"
+    },
+    "46.4.49.254": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "static.254.49.4.46.clients.your-server.de"
+      ],
+      "tags": [
+        "self-signed",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:09Z"
+    },
+    "184.107.141.176": {
+      "ports": [
+        22,
+        80,
+        443,
+        8080
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:encode:uvicorn",
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/a:python:python"
+      ],
+      "hostnames": [
+        "farmbot.mooo.com"
+      ],
+      "tags": [
+        "pqc",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:09Z"
+    },
+    "204.152.192.56": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/o:canonical:ubuntu_linux"
+      ],
+      "hostnames": [],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:10Z"
+    },
+    "45.87.53.6": {
+      "ports": [
+        22,
+        5003,
+        8080,
+        8787,
+        8889
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:marked_project:marked",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx",
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/a:aipentest:cyberstrikeai:1.7.24"
+      ],
+      "hostnames": [
+        "n.sni-347-default.ssl.fastly.net"
+      ],
+      "tags": [
+        "self-signed",
+        "ai",
+        "aof",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:10Z"
+    },
+    "202.79.168.31": {
+      "ports": [
+        22,
+        80
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:10Z"
+    },
+    "112.121.176.100": {
+      "ports": [
+        5985
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:10Z"
+    },
+    "23.131.220.31": {
+      "ports": [
+        5985
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:11Z"
+    },
+    "23.131.220.30": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:11Z"
+    },
+    "115.68.101.113": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:11Z"
+    },
+    "60.205.141.25": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:12Z"
+    },
+    "38.60.197.71": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:12Z"
+    },
+    "47.99.156.31": {
+      "ports": [
+        443
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:12Z"
+    },
+    "64.176.236.75": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:10.5p1"
+      ],
+      "hostnames": [
+        "64.176.236.75.vultrusercontent.com"
+      ],
+      "tags": [
+        "cloud",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:12Z"
+    },
+    "176.125.243.244": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:13Z"
+    },
+    "95.217.92.40": {
+      "ports": [
+        22,
+        1337,
+        5357
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:for_Windows_7.7"
+      ],
+      "hostnames": [
+        "static.40.92.217.95.clients.your-server.de"
+      ],
+      "tags": [
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:13Z"
+    },
+    "98.159.97.167": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:13Z"
+    },
+    "47.253.146.1": {
+      "ports": [
+        22
+      ],
+      "vulns": [
+        "CVE-2025-32728",
+        "CVE-2021-41617",
+        "CVE-2020-14145",
+        "CVE-2026-60002",
+        "CVE-2026-35414",
+        "CVE-2026-35388",
+        "CVE-2026-106585",
+        "CVE-2007-2768",
+        "CVE-2023-51385",
+        "CVE-2026-106586",
+        "CVE-2026-60001",
+        "CVE-2026-106584",
+        "CVE-2019-16905",
+        "CVE-2026-106553",
+        "CVE-2016-20012",
+        "CVE-2020-15778",
+        "CVE-2026-59999",
+        "CVE-2026-35387",
+        "CVE-2023-51767",
+        "CVE-2026-73281",
+        "CVE-2026-106587",
+        "CVE-2026-106583",
+        "CVE-2026-59998",
+        "CVE-2023-48795",
+        "CVE-2026-123158",
+        "CVE-2026-106555",
+        "CVE-2026-59996",
+        "CVE-2026-59997",
+        "CVE-2026-73282",
+        "CVE-2026-106552",
+        "CVE-2025-26465",
+        "CVE-2026-106582",
+        "CVE-2026-60000",
+        "CVE-2023-38408",
+        "CVE-2026-35385",
+        "CVE-2026-73283",
+        "CVE-2026-59995",
+        "CVE-2008-3844",
+        "CVE-2021-36368"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:8.0"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:13Z"
+    },
+    "193.47.62.24": {
+      "ports": [
+        22,
+        80,
+        443,
+        8090
+      ],
+      "vulns": [
+        "CVE-2021-32052",
+        "CVE-2025-12084",
+        "CVE-2026-2297",
+        "CVE-2009-3720",
+        "CVE-2026-6019",
+        "CVE-2026-4786",
+        "CVE-2026-6100",
+        "CVE-2026-15308",
+        "CVE-2025-13837",
+        "CVE-2020-29396",
+        "CVE-2023-27043",
+        "CVE-2023-36632",
+        "CVE-2024-7592",
+        "CVE-2024-9287",
+        "CVE-2009-2940",
+        "CVE-2025-13836",
+        "CVE-2026-0864",
+        "CVE-2026-7210",
+        "CVE-2025-12781",
+        "CVE-2023-40217",
+        "CVE-2026-4519",
+        "CVE-2025-13462",
+        "CVE-2026-3644",
+        "CVE-2026-3087",
+        "CVE-2024-6232"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx",
+        "cpe:/a:python:python:3.10.12"
+      ],
+      "hostnames": [
+        "retractation-prime.net",
+        "www.retractation-prime.net"
+      ],
+      "tags": [
+        "scanner",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:14Z"
+    },
+    "47.84.239.168": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:14Z"
+    },
+    "8.220.215.35": {
+      "ports": [
+        22,
+        443,
+        9000
+      ],
+      "vulns": [
+        "CVE-2026-73283",
+        "CVE-2026-35387",
+        "CVE-2021-3618",
+        "CVE-2026-60000",
+        "CVE-2026-59995",
+        "CVE-2026-123158",
+        "CVE-2023-51767",
+        "CVE-2023-51385",
+        "CVE-2026-35388",
+        "CVE-2025-32728",
+        "CVE-2021-41617",
+        "CVE-2020-15778",
+        "CVE-2026-106585",
+        "CVE-2016-20012",
+        "CVE-2026-59996",
+        "CVE-2026-59999",
+        "CVE-2025-26465",
+        "CVE-2026-35385",
+        "CVE-2026-73281",
+        "CVE-2020-14145",
+        "CVE-2008-3844",
+        "CVE-2026-106586",
+        "CVE-2026-106555",
+        "CVE-2026-59998",
+        "CVE-2007-2768",
+        "CVE-2021-36368",
+        "CVE-2026-59997",
+        "CVE-2026-106553",
+        "CVE-2026-60001",
+        "CVE-2026-60002",
+        "CVE-2023-44487",
+        "CVE-2026-106587",
+        "CVE-2021-23017",
+        "CVE-2025-23419",
+        "CVE-2026-106582",
+        "CVE-2023-48795",
+        "CVE-2026-35414",
+        "CVE-2026-106584",
+        "CVE-2019-16905",
+        "CVE-2023-38408",
+        "CVE-2026-106583",
+        "CVE-2026-106552",
+        "CVE-2026-73282"
+      ],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:f5:nginx:1.18.0",
+        "cpe:/a:openbsd:openssh:8.0",
+        "cpe:/a:momentjs:moment"
+      ],
+      "hostnames": [
+        "v1.appfavour.com"
+      ],
+      "tags": [
+        "cloud",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:14Z"
+    },
+    "64.204.180.75": {
+      "ports": [
+        135,
+        445,
+        5985
+      ],
+      "vulns": [
+        "CVE-2020-0796"
+      ],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:14Z"
+    },
+    "47.236.242.160": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:15Z"
+    },
+    "47.84.238.243": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:15Z"
+    },
+    "8.211.13.56": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:15Z"
+    },
+    "47.85.19.216": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:15Z"
+    },
+    "43.108.37.164": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:15Z"
+    },
+    "47.237.185.235": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:16Z"
+    },
+    "47.84.250.246": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:16Z"
+    },
+    "89.213.118.187": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:16Z"
+    },
+    "8.213.156.70": {
+      "ports": [
+        7779
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:16Z"
+    },
+    "47.250.195.32": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:caddyserver:caddy",
+        "cpe:/a:golang:go"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:17Z"
+    },
+    "43.106.101.95": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:17Z"
+    },
+    "45.197.12.229": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:17Z"
+    },
+    "89.213.118.75": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:17Z"
+    },
+    "8.213.133.25": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:18Z"
+    },
+    "47.87.93.172": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:18Z"
+    },
+    "8.215.16.127": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:18Z"
+    },
+    "43.106.64.112": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:18Z"
+    },
+    "146.88.134.82": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:19Z"
+    },
+    "149.129.243.68": {
+      "ports": [
+        8880
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:19Z"
+    },
+    "150.40.126.170": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [
+        "vps37111.maxko-hosting.net"
+      ],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:19Z"
+    },
+    "152.175.97.82": {
+      "ports": [
+        22,
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:9.2p1",
+        "cpe:/o:debian:debian_linux",
+        "cpe:/a:f5:nginx",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [
+        "www.zhikews.cv",
+        "hosted-by.sakura.as"
+      ],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:19Z"
+    },
+    "154.213.183.68": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:19Z"
+    },
+    "178.83.203.191": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:20Z"
+    },
+    "185.181.61.89": {
+      "ports": [
+        80,
+        443,
+        32400
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx:1.30.4",
+        "cpe:/a:plex:media_server:1.43.5.11079",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [
+        "www1.ghosthunters.no"
+      ],
+      "tags": [
+        "self-signed",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:20Z"
+    },
+    "187.124.166.43": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:20Z"
+    },
+    "192.238.246.132": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:20Z"
+    },
+    "193.122.106.190": {
+      "ports": [
+        22,
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openresty:openresty",
+        "cpe:/a:openbsd:openssh:10.0p2",
+        "cpe:/a:f5:nginx",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/o:debian:debian_linux"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "pqc",
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:21Z"
+    },
+    "206.237.30.222": {
+      "ports": [
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "lp-9758fb3d7288b5a66f43.itxb.online",
+        "lp-46d852efe08caaa3c74d.itxb.online",
+        "lp-b9870574f5a61d901f0c.gwgegeg.top",
+        "lp-44be4d1739c7fd359f79.itxb.online",
+        "lp-70e541b48f2d69b87acc.gwgegeg.top",
+        "zq.itxb.online",
+        "lp-a7e675c8e29d902af8eb.gwgegeg.top",
+        "lp-ddbda28b1b95969b00f8.itxb.online",
+        "lp-aecf6fd913c973c8aca0.gwgegeg.top",
+        "lp-7e674ac738b9454a6bbd.itxb.online",
+        "lp-e00853a554d34db28024.itxb.online",
+        "lp-beacd6bfb676800f168e.gwgegeg.top",
+        "lp-5a9576a9d85c955d5ff0.itxb.online",
+        "lp-481cacc705b88fa5d3c0.gwgegeg.top",
+        "lp-e23eb48425d8643e4b48.itxb.online",
+        "lp-102db52fe18ad1235f6e.itxb.online",
+        "lp-4ffa06d01fb47410de85.gwgegeg.top",
+        "lp-2aecbd72175459a6f40d.itxb.online",
+        "lp-ef8d9595424731ce8abe.gwgegeg.top",
+        "lp-3ee936591bd2eab22823.gwgegeg.top",
+        "lp-2bc65bb4002e1febc057.gwgegeg.top",
+        "lp-7ce0730642c11956c503.gwgegeg.top",
+        "lp-2eef26480288129981a3.itxb.online",
+        "lp-34bd38d7c27a21dc5868.gwgegeg.top",
+        "lp-2169a83f90a5bbc430dd.itxb.online",
+        "lp-23f4ff4d30250afba3f2.gwgegeg.top"
+      ],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:21Z"
+    },
+    "216.250.250.101": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:21Z"
+    },
+    "223.130.139.50": {
+      "ports": [
+        80,
+        443,
+        3000
+      ],
+      "vulns": [
+        "CVE-2021-23017",
+        "CVE-2019-9511",
+        "CVE-2019-20372",
+        "CVE-2019-9513",
+        "CVE-2021-3618",
+        "CVE-2018-16845",
+        "CVE-2019-9516",
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:vercel:next.js",
+        "cpe:/a:f5:nginx:1.14.1",
+        "cpe:/a:facebook:react",
+        "cpe:/a:getbootstrap:bootstrap"
+      ],
+      "hostnames": [
+        "devsupporter.com",
+        "www.devsupporter.com"
+      ],
+      "tags": [
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:22Z"
+    },
+    "31.76.252.151": {
+      "ports": [
+        22,
+        443,
+        2222,
+        8443
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419",
+        "CVE-2021-3618",
+        "CVE-2021-23017"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx:1.18.0",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [
+        "nl.pokergate.online",
+        "31-76-252-151.rdns.vpspay.net"
+      ],
+      "tags": [
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:22Z"
+    },
+    "34.87.146.116": {
+      "ports": [
+        443
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "116.146.87.34.bc.googleusercontent.com"
+      ],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:22Z"
+    },
+    "38.76.219.158": {
+      "ports": [
+        80,
+        443,
+        3000
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:newapi:new_api:1.0.0-rc.30",
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "draw.zhongzhuan.store"
+      ],
+      "tags": [
+        "ai",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:22Z"
+    },
+    "43.135.162.149": {
+      "ports": [
+        22,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:10.2p1",
+        "cpe:/a:openresty:openresty",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx",
+        "cpe:/a:autumn-27:artex"
+      ],
+      "hostnames": [],
+      "tags": [
+        "ai",
+        "aof",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:23Z"
+    },
+    "45.192.106.9": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [
+        "CVE-2021-23017",
+        "CVE-2023-44487",
+        "CVE-2021-3618",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx:1.18.0",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:autumn-27:artex"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "eol-product",
+        "ai",
+        "aof"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:23Z"
+    },
+    "45.192.208.172": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:23Z"
+    },
+    "43.92.80.156": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:23Z"
+    },
+    "45.61.177.23": {
+      "ports": [
+        22,
+        137,
+        445,
+        3389,
+        8787
+      ],
+      "vulns": [
+        "CVE-2020-0796"
+      ],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/a:autumn-27:artex:2026.11.16"
+      ],
+      "hostnames": [
+        "23.177.61.45.static.cloudzy.com"
+      ],
+      "tags": [
+        "self-signed",
+        "ai",
+        "aof"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:24Z"
+    },
+    "47.236.101.21": {
+      "ports": [
+        3389
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:24Z"
+    },
+    "47.236.252.142": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:24Z"
+    },
+    "47.236.62.109": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:24Z"
+    },
+    "47.250.127.132": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:25Z"
+    },
+    "47.250.127.135": {
+      "ports": [
+        500,
+        10003
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "vpn"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:25Z"
+    },
+    "47.250.161.193": {
+      "ports": [
+        8880,
+        12401,
+        18107
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "proxy"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:25Z"
+    },
+    "47.254.216.124": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:25Z"
+    },
+    "47.94.83.154": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:26Z"
+    },
+    "5.104.86.108": {
+      "ports": [
+        22,
+        2020,
+        3000,
+        8081,
+        8090,
+        30003
+      ],
+      "vulns": [
+        "CVE-2022-32211",
+        "CVE-2022-32229",
+        "CVE-2021-32832",
+        "CVE-2021-32052",
+        "CVE-2023-23911",
+        "CVE-2023-23917",
+        "CVE-2022-35246",
+        "CVE-2022-35247",
+        "CVE-2022-32217",
+        "CVE-2025-12084",
+        "CVE-2021-22910",
+        "CVE-2021-22892",
+        "CVE-2024-39713",
+        "CVE-2022-32228",
+        "CVE-2023-6507",
+        "CVE-2009-3720",
+        "CVE-2023-33595",
+        "CVE-2023-28359",
+        "CVE-2025-5892",
+        "CVE-2026-6019",
+        "CVE-2026-4786",
+        "CVE-2022-35248",
+        "CVE-2026-30833",
+        "CVE-2026-23477",
+        "CVE-2026-6100",
+        "CVE-2026-48616",
+        "CVE-2026-15308",
+        "CVE-2026-65645",
+        "CVE-2026-58066",
+        "CVE-2025-13837",
+        "CVE-2022-32226",
+        "CVE-2020-29396",
+        "CVE-2026-27205",
+        "CVE-2026-30831",
+        "CVE-2022-35251",
+        "CVE-2023-28358",
+        "CVE-2024-45621",
+        "CVE-2023-28356",
+        "CVE-2023-27043",
+        "CVE-2026-65644",
+        "CVE-2026-29198",
+        "CVE-2024-7592",
+        "CVE-2024-9287",
+        "CVE-2024-46935",
+        "CVE-2022-32227",
+        "CVE-2009-2940",
+        "CVE-2025-13836",
+        "CVE-2023-28357",
+        "CVE-2024-47048",
+        "CVE-2022-35249",
+        "CVE-2026-0864",
+        "CVE-2026-7210",
+        "CVE-2026-48929",
+        "CVE-2022-30124",
+        "CVE-2025-12781",
+        "CVE-2026-28514",
+        "CVE-2023-28325",
+        "CVE-2026-22560",
+        "CVE-2026-4519",
+        "CVE-2022-32220",
+        "CVE-2022-35250",
+        "CVE-2022-32219",
+        "CVE-2024-46934",
+        "CVE-2025-13462",
+        "CVE-2026-3644",
+        "CVE-2022-32218",
+        "CVE-2026-3087",
+        "CVE-2024-6232"
+      ],
+      "cpes": [
+        "cpe:/a:palletsprojects:flask:3.0.1",
+        "cpe:/a:oracle:jre",
+        "cpe:/a:rocket.chat:rocket.chat:3.12.1",
+        "cpe:/a:mongodb:mongodb",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx",
+        "cpe:/a:python:python:3.12.0",
+        "cpe:/a:rocket.chat:rocket.chat",
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/a:atlassian:confluence",
+        "cpe:/a:nodejs:node.js",
+        "cpe:/a:autumn-27:artex:ps-deploy"
+      ],
+      "hostnames": [
+        "vmi3152048.contaboserver.net"
+      ],
+      "tags": [
+        "ai",
+        "aof",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:26Z"
+    },
+    "58.249.194.35": {
+      "ports": [
+        9092
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:26Z"
+    },
+    "8.208.204.81": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:26Z"
+    },
+    "8.208.207.187": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:27Z"
+    },
+    "8.210.59.76": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:27Z"
+    },
+    "8.211.248.91": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:27Z"
+    },
+    "85.11.181.1": {
+      "ports": [
+        25
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:27Z"
+    },
+    "89.150.149.107": {
+      "ports": [
+        80,
+        443,
+        2222,
+        7547
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:caddyserver:caddy",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/a:golang:go"
+      ],
+      "hostnames": [
+        "x5996956b.customers.hiper-net.dk"
+      ],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:28Z"
+    },
+    "93.127.142.189": {
+      "ports": [
+        22,
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:28Z"
+    },
+    "47.250.154.48": {
+      "ports": [
+        5432
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:postgresql:postgresql:13"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "self-signed",
+        "database"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:28Z"
+    },
+    "124.222.204.223": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:28Z"
+    },
+    "43.110.69.86": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:28Z"
+    },
+    "43.110.16.4": {
+      "ports": [
+        443
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "cf.magic-flow.top"
+      ],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:29Z"
+    },
+    "208.87.206.60": {
+      "ports": [
+        8080
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419",
+        "CVE-2021-3618",
+        "CVE-2021-23017"
+      ],
+      "cpes": [
+        "cpe:/a:f5:nginx:1.18.0"
+      ],
+      "hostnames": [],
+      "tags": [
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:29Z"
+    },
+    "47.253.104.247": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:29Z"
+    },
+    "8.216.38.70": {
+      "ports": [
+        22,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:f5:nginx:1.28.3",
+        "cpe:/a:openbsd:openssh:10.2p1",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "self-signed",
+        "pqc",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:30Z"
+    },
+    "146.190.98.251": {
+      "ports": [
+        22,
+        80,
+        3306,
+        8787,
+        8888,
+        8899,
+        18111,
+        18113
+      ],
+      "vulns": [
+        "CVE-2021-32052",
+        "CVE-2025-12084",
+        "CVE-2009-3720",
+        "CVE-2026-6019",
+        "CVE-2026-4786",
+        "CVE-2026-6100",
+        "CVE-2026-15308",
+        "CVE-2025-13837",
+        "CVE-2020-29396",
+        "CVE-2023-27043",
+        "CVE-2024-7592",
+        "CVE-2024-9287",
+        "CVE-2009-2940",
+        "CVE-2025-13836",
+        "CVE-2026-0864",
+        "CVE-2026-7210",
+        "CVE-2025-12781",
+        "CVE-2026-4519",
+        "CVE-2025-13462",
+        "CVE-2026-3644",
+        "CVE-2026-3087",
+        "CVE-2024-6232"
+      ],
+      "cpes": [
+        "cpe:/a:autumn-27:artex:1.0.5-1-g25f495c",
+        "cpe:/a:python:python:3.12.3",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/o:canonical:ubuntu_linux"
+      ],
+      "hostnames": [],
+      "tags": [
+        "pqc",
+        "aof",
+        "open-dir",
+        "ai",
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:30Z"
+    },
+    "47.80.61.39": {
+      "ports": [
+        22
+      ],
+      "vulns": [
+        "CVE-2026-73283",
+        "CVE-2026-35387",
+        "CVE-2026-60000",
+        "CVE-2026-59995",
+        "CVE-2023-51767",
+        "CVE-2026-123158",
+        "CVE-2023-51385",
+        "CVE-2026-35388",
+        "CVE-2025-32728",
+        "CVE-2021-41617",
+        "CVE-2017-15906",
+        "CVE-2020-15778",
+        "CVE-2019-6109",
+        "CVE-2026-106585",
+        "CVE-2016-20012",
+        "CVE-2026-59996",
+        "CVE-2026-59999",
+        "CVE-2025-26465",
+        "CVE-2026-35385",
+        "CVE-2026-73281",
+        "CVE-2020-14145",
+        "CVE-2008-3844",
+        "CVE-2026-106586",
+        "CVE-2026-106555",
+        "CVE-2019-6110",
+        "CVE-2026-59998",
+        "CVE-2018-15473",
+        "CVE-2007-2768",
+        "CVE-2021-36368",
+        "CVE-2026-59997",
+        "CVE-2026-106553",
+        "CVE-2026-60001",
+        "CVE-2026-60002",
+        "CVE-2026-106587",
+        "CVE-2018-15919",
+        "CVE-2018-20685",
+        "CVE-2019-6111",
+        "CVE-2026-106582",
+        "CVE-2023-48795",
+        "CVE-2026-35414",
+        "CVE-2026-106584",
+        "CVE-2023-38408",
+        "CVE-2026-106583",
+        "CVE-2026-106552",
+        "CVE-2026-73282"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:7.4"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:30Z"
+    },
+    "43.110.152.158": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:30Z"
+    },
+    "8.208.104.150": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:31Z"
+    },
+    "76.164.203.138": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:caddyserver:caddy",
+        "cpe:/a:golang:go"
+      ],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:31Z"
+    },
+    "43.108.40.26": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:9.2p1",
+        "cpe:/o:debian:debian_linux",
+        "cpe:/o:linux:linux_kernel"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:31Z"
+    },
+    "47.252.31.118": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:31Z"
+    },
+    "8.216.33.130": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:31Z"
+    },
+    "8.211.122.9": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:32Z"
+    },
+    "47.88.16.213": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:32Z"
+    },
+    "8.211.221.155": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:32Z"
+    },
+    "8.211.119.33": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:32Z"
+    },
+    "8.209.85.7": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:33Z"
+    },
+    "43.111.225.225": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:33Z"
+    },
+    "47.87.83.1": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:33Z"
+    },
+    "47.250.92.19": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:33Z"
+    },
+    "47.87.82.109": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:34Z"
+    },
+    "47.253.146.34": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:34Z"
+    },
+    "43.110.159.173": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:34Z"
+    },
+    "47.250.178.68": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:34Z"
+    },
+    "43.92.80.16": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:34Z"
+    },
+    "43.108.16.129": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:35Z"
+    },
+    "8.216.43.200": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:openbsd:openssh:9.2p1",
+        "cpe:/o:debian:debian_linux"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:35Z"
+    },
+    "8.221.121.40": {
+      "ports": [
+        80,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "www.haqiy.top"
+      ],
+      "tags": [
+        "pqc",
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:35Z"
+    },
+    "124.221.104.85": {
+      "ports": [
+        3000
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:36Z"
+    },
+    "47.250.94.193": {
+      "ports": [
+        22,
+        443
+      ],
+      "vulns": [
+        "CVE-2025-32728",
+        "CVE-2021-41617",
+        "CVE-2020-14145",
+        "CVE-2018-15919",
+        "CVE-2026-60002",
+        "CVE-2026-35414",
+        "CVE-2026-35388",
+        "CVE-2026-106585",
+        "CVE-2007-2768",
+        "CVE-2023-51385",
+        "CVE-2026-106586",
+        "CVE-2026-60001",
+        "CVE-2026-106584",
+        "CVE-2019-6109",
+        "CVE-2026-106553",
+        "CVE-2016-20012",
+        "CVE-2020-15778",
+        "CVE-2017-15906",
+        "CVE-2018-15473",
+        "CVE-2026-59999",
+        "CVE-2026-35387",
+        "CVE-2023-51767",
+        "CVE-2026-73281",
+        "CVE-2026-106587",
+        "CVE-2026-106583",
+        "CVE-2026-59998",
+        "CVE-2023-48795",
+        "CVE-2019-6111",
+        "CVE-2026-123158",
+        "CVE-2026-106555",
+        "CVE-2026-59996",
+        "CVE-2026-59997",
+        "CVE-2026-73282",
+        "CVE-2026-106552",
+        "CVE-2018-20685",
+        "CVE-2025-26465",
+        "CVE-2026-106582",
+        "CVE-2026-60000",
+        "CVE-2023-38408",
+        "CVE-2026-35385",
+        "CVE-2026-73283",
+        "CVE-2026-59995",
+        "CVE-2008-3844",
+        "CVE-2019-6110",
+        "CVE-2021-36368"
+      ],
+      "cpes": [
+        "cpe:/a:momentjs:moment",
+        "cpe:/a:openbsd:openssh:7.4"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:36Z"
+    },
+    "47.253.104.95": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:36Z"
+    },
+    "8.208.192.187": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:36Z"
+    },
+    "8.220.86.135": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:36Z"
+    },
+    "43.108.57.116": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:37Z"
+    },
+    "47.85.90.193": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:37Z"
+    },
+    "8.211.144.246": {
+      "ports": [
+        22,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/o:canonical:ubuntu_linux"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:37Z"
+    },
+    "147.139.163.16": {
+      "ports": [
+        443
+      ],
+      "vulns": [
+        "CVE-2019-20372",
+        "CVE-2025-23419",
+        "CVE-2021-3618",
+        "CVE-2023-44487",
+        "CVE-2021-23017"
+      ],
+      "cpes": [
+        "cpe:/a:facebook:react",
+        "cpe:/a:f5:nginx:1.16.1"
+      ],
+      "hostnames": [
+        "triputra-group.com"
+      ],
+      "tags": [
+        "cloud",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:38Z"
+    },
+    "47.251.140.164": {
+      "ports": [
+        1080
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:38Z"
+    },
+    "47.87.96.109": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:38Z"
+    },
+    "82.41.66.31": {
+      "ports": [
+        80,
+        443,
+        3001,
+        3100,
+        3306,
+        8888,
+        9090,
+        18080
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:nodejs:node.js",
+        "cpe:/a:vercel:next.js",
+        "cpe:/a:mariadb:mariadb",
+        "cpe:/a:facebook:react",
+        "cpe:/a:f5:nginx:1.22.1",
+        "cpe:/a:expressjs:express"
+      ],
+      "hostnames": [
+        "artex.ethereum-rpc.org"
+      ],
+      "tags": [
+        "eol-product",
+        "database"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:38Z"
+    },
+    "80.79.4.81": {
+      "ports": [
+        22,
+        2222
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [
+        "80-79-4-81.hosted-by-worldstream.net"
+      ],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:39Z"
+    },
+    "8.134.205.239": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:39Z"
+    },
+    "79.109.42.220": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:39Z"
+    },
+    "64.177.43.12": {
+      "ports": [
+        135,
+        5985
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [
+        "64.177.43.12.vultrusercontent.com"
+      ],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:39Z"
+    },
+    "54.37.76.224": {
+      "ports": [
+        111,
+        443,
+        444,
+        10250
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "pqc",
+        "devops",
+        "mptcp"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:40Z"
+    },
+    "51.75.63.212": {
+      "ports": [
+        80
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:golang:go",
+        "cpe:/a:caddyserver:caddy"
+      ],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:40Z"
+    },
+    "51.222.7.229": {
+      "ports": [
+        80
+      ],
+      "vulns": [
+        "CVE-2026-34059",
+        "CVE-2009-0796",
+        "CVE-2026-106023",
+        "CVE-2026-34355",
+        "CVE-2026-24072",
+        "CVE-2026-42536",
+        "CVE-2012-4001",
+        "CVE-2026-34356",
+        "CVE-2026-138782",
+        "CVE-2012-4360",
+        "CVE-2026-43951",
+        "CVE-2026-130807",
+        "CVE-2026-73636",
+        "CVE-2026-33007",
+        "CVE-2011-1176",
+        "CVE-2026-137827",
+        "CVE-2026-63686",
+        "CVE-2026-48005",
+        "CVE-2026-141404",
+        "CVE-2026-34032",
+        "CVE-2026-59797",
+        "CVE-2026-56153",
+        "CVE-2026-57941",
+        "CVE-2026-33857",
+        "CVE-2011-2688",
+        "CVE-2013-2765",
+        "CVE-2026-58577",
+        "CVE-2026-138785",
+        "CVE-2007-4723",
+        "CVE-2026-79768",
+        "CVE-2026-47360",
+        "CVE-2026-93546",
+        "CVE-2026-44186",
+        "CVE-2026-33006",
+        "CVE-2026-128881",
+        "CVE-2026-106165",
+        "CVE-2026-63045",
+        "CVE-2026-23918",
+        "CVE-2026-44185",
+        "CVE-2026-136280",
+        "CVE-2013-0941",
+        "CVE-2026-63718",
+        "CVE-2026-121991",
+        "CVE-2026-63292",
+        "CVE-2026-42356",
+        "CVE-2013-4365",
+        "CVE-2009-2299",
+        "CVE-2026-29168",
+        "CVE-2026-56449",
+        "CVE-2026-42528",
+        "CVE-2026-42535",
+        "CVE-2026-140065",
+        "CVE-2026-137884",
+        "CVE-2026-44631",
+        "CVE-2012-3526",
+        "CVE-2026-29169",
+        "CVE-2026-29170",
+        "CVE-2026-130902",
+        "CVE-2026-58415",
+        "CVE-2026-135118",
+        "CVE-2026-46729",
+        "CVE-2026-119618",
+        "CVE-2026-33523",
+        "CVE-2026-73637",
+        "CVE-2026-44119",
+        "CVE-2026-29167",
+        "CVE-2026-28780",
+        "CVE-2026-48913",
+        "CVE-2026-56154",
+        "CVE-2026-59685",
+        "CVE-2026-49975",
+        "CVE-2013-0942"
+      ],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:apache:http_server:2.4.66"
+      ],
+      "hostnames": [
+        "vps-480b36f0.vps.ovh.ca"
+      ],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:40Z"
+    },
+    "47.93.133.5": {
+      "ports": [
+        22
+      ],
+      "vulns": [
+        "CVE-2025-32728",
+        "CVE-2021-41617",
+        "CVE-2020-14145",
+        "CVE-2018-15919",
+        "CVE-2026-60002",
+        "CVE-2026-35414",
+        "CVE-2026-35388",
+        "CVE-2026-106585",
+        "CVE-2007-2768",
+        "CVE-2023-51385",
+        "CVE-2026-106586",
+        "CVE-2026-60001",
+        "CVE-2026-106584",
+        "CVE-2019-6109",
+        "CVE-2026-106553",
+        "CVE-2016-20012",
+        "CVE-2020-15778",
+        "CVE-2017-15906",
+        "CVE-2018-15473",
+        "CVE-2026-59999",
+        "CVE-2026-35387",
+        "CVE-2023-51767",
+        "CVE-2026-73281",
+        "CVE-2026-106587",
+        "CVE-2026-106583",
+        "CVE-2026-59998",
+        "CVE-2023-48795",
+        "CVE-2019-6111",
+        "CVE-2026-123158",
+        "CVE-2026-106555",
+        "CVE-2026-59996",
+        "CVE-2026-59997",
+        "CVE-2026-73282",
+        "CVE-2026-106552",
+        "CVE-2018-20685",
+        "CVE-2025-26465",
+        "CVE-2026-106582",
+        "CVE-2026-60000",
+        "CVE-2023-38408",
+        "CVE-2026-35385",
+        "CVE-2026-73283",
+        "CVE-2026-59995",
+        "CVE-2008-3844",
+        "CVE-2019-6110",
+        "CVE-2021-36368"
+      ],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:7.4"
+      ],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:40Z"
+    },
+    "47.252.30.17": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:41Z"
+    },
+    "47.107.165.169": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:41Z"
+    },
+    "45.38.198.116": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:41Z"
+    },
+    "45.197.2.161": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:41Z"
+    },
+    "45.192.99.131": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:42Z"
+    },
+    "43.248.11.174": {
+      "ports": [
+        80,
+        111,
+        443
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:caddyserver:caddy",
+        "cpe:/a:golang:go"
+      ],
+      "hostnames": [],
+      "tags": [],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:42Z"
+    },
+    "39.109.57.158": {
+      "ports": [
+        22,
+        80,
+        443
+      ],
+      "vulns": [
+        "CVE-2021-23017",
+        "CVE-2023-44487",
+        "CVE-2021-3618",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:autumn-27:artex:TGSEC-0.3.15",
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:f5:nginx",
+        "cpe:/a:f5:nginx:1.18.0"
+      ],
+      "hostnames": [],
+      "tags": [
+        "eol-product",
+        "ai",
+        "aof",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:42Z"
+    },
+    "202.162.99.146": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:42Z"
+    },
+    "191.217.212.140": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:42Z"
+    },
+    "186.244.247.136": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:43Z"
+    },
+    "182.16.62.2": {
+      "ports": [
+        80,
+        111,
+        443,
+        3306,
+        8088,
+        8091,
+        8788
+      ],
+      "vulns": [
+        "CVE-2023-44487",
+        "CVE-2025-23419"
+      ],
+      "cpes": [
+        "cpe:/a:encode:uvicorn",
+        "cpe:/a:mariadb:mariadb:10.11.18-MariaDB-0%2bdeb12u1",
+        "cpe:/a:f5:nginx",
+        "cpe:/a:python:python",
+        "cpe:/a:f5:nginx:1.22.1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed",
+        "database",
+        "pqc",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:43Z"
+    },
+    "182.103.206.149": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:43Z"
+    },
+    "179.43.183.154": {
+      "ports": [
+        22,
+        80,
+        443,
+        8099,
+        9090
+      ],
+      "vulns": [
+        "CVE-2021-3618",
+        "CVE-2021-32052",
+        "CVE-2025-12084",
+        "CVE-2026-2297",
+        "CVE-2009-3720",
+        "CVE-2026-6019",
+        "CVE-2026-4786",
+        "CVE-2026-6100",
+        "CVE-2026-15308",
+        "CVE-2025-13837",
+        "CVE-2020-29396",
+        "CVE-2024-6232",
+        "CVE-2023-27043",
+        "CVE-2023-36632",
+        "CVE-2024-7592",
+        "CVE-2024-9287",
+        "CVE-2009-2940",
+        "CVE-2026-0864",
+        "CVE-2023-44487",
+        "CVE-2026-7210",
+        "CVE-2021-23017",
+        "CVE-2025-12781",
+        "CVE-2023-40217",
+        "CVE-2025-23419",
+        "CVE-2026-4519",
+        "CVE-2025-13462",
+        "CVE-2026-3644",
+        "CVE-2026-3087",
+        "CVE-2025-13836"
+      ],
+      "cpes": [
+        "cpe:/a:python:python:3.10.12",
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:f5:nginx:1.18.0",
+        "cpe:/a:openbsd:openssh:8.9p1"
+      ],
+      "hostnames": [
+        "artex.179.43.183.154.sslip.io",
+        "hostedby.privatelayer.com"
+      ],
+      "tags": [
+        "pqc",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:43Z"
+    },
+    "174.138.72.4": {
+      "ports": [
+        22,
+        443,
+        5060,
+        8080
+      ],
+      "vulns": [
+        "CVE-2026-7210",
+        "CVE-2025-13837",
+        "CVE-2025-12084",
+        "CVE-2026-4786",
+        "CVE-2009-3720",
+        "CVE-2026-4519",
+        "CVE-2024-9287",
+        "CVE-2026-6019",
+        "CVE-2025-13462",
+        "CVE-2021-32052",
+        "CVE-2026-3644",
+        "CVE-2026-6100",
+        "CVE-2025-12781",
+        "CVE-2024-7592",
+        "CVE-2025-23419",
+        "CVE-2026-3087",
+        "CVE-2020-29396",
+        "CVE-2009-2940",
+        "CVE-2023-27043",
+        "CVE-2025-13836",
+        "CVE-2026-0864",
+        "CVE-2023-44487",
+        "CVE-2024-6232",
+        "CVE-2026-15308"
+      ],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:autumn-27:artex",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/o:linux:linux_kernel",
+        "cpe:/a:f5:nginx:1.24.0",
+        "cpe:/a:python:python:3.12.3"
+      ],
+      "hostnames": [
+        "artex-174-138-72-4.sslip.io"
+      ],
+      "tags": [
+        "aof",
+        "pqc",
+        "cloud",
+        "ai",
+        "eol-product"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:44Z"
+    },
+    "47.87.83.219": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:44Z"
+    },
+    "173.255.238.186": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:44Z"
+    },
+    "172.105.193.225": {
+      "ports": [
+        22
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:openbsd:openssh:8.9p1",
+        "cpe:/o:canonical:ubuntu_linux"
+      ],
+      "hostnames": [
+        "172-105-193-225.ip.linodeusercontent.com"
+      ],
+      "tags": [
+        "cloud"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:44Z"
+    },
+    "168.110.40.56": {
+      "ports": [
+        22,
+        80,
+        3001
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:10.2p1"
+      ],
+      "hostnames": [],
+      "tags": [
+        "cloud",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:45Z"
+    },
+    "156.9.189.143": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:45Z"
+    },
+    "154.82.81.71": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:45Z"
+    },
+    "154.64.254.5": {
+      "ports": [
+        80,
+        3389,
+        5357,
+        5985,
+        8889
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [],
+      "tags": [
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:46Z"
+    },
+    "154.213.182.48": {
+      "ports": [
+        5985
+      ],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [
+        "eol-os"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:46Z"
+    },
+    "154.213.181.184": {
+      "ports": [
+        22,
+        80,
+        443,
+        3389,
+        7000
+      ],
+      "vulns": [],
+      "cpes": [
+        "cpe:/o:canonical:ubuntu_linux",
+        "cpe:/a:openbsd:openssh:9.6p1",
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "www.fdhgfdgfd23659.shop"
+      ],
+      "tags": [
+        "self-signed",
+        "pqc"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:46Z"
+    },
+    "150.129.80.66": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:46Z"
+    },
+    "140.235.98.212": {
+      "ports": [
+        22,
+        443,
+        8787
+      ],
+      "vulns": [
+        "CVE-2026-106583",
+        "CVE-2026-35414",
+        "CVE-2026-123158",
+        "CVE-2026-73283",
+        "CVE-2026-106555",
+        "CVE-2026-59998",
+        "CVE-2025-32728",
+        "CVE-2026-59995",
+        "CVE-2008-3844",
+        "CVE-2007-2768",
+        "CVE-2026-73281",
+        "CVE-2026-106587",
+        "CVE-2025-26466",
+        "CVE-2026-35388",
+        "CVE-2023-51767",
+        "CVE-2026-106582",
+        "CVE-2026-106585",
+        "CVE-2026-59996",
+        "CVE-2026-59997",
+        "CVE-2026-106584",
+        "CVE-2026-60002",
+        "CVE-2026-59999",
+        "CVE-2026-60000",
+        "CVE-2026-106553",
+        "CVE-2025-26465",
+        "CVE-2026-106552",
+        "CVE-2026-60001",
+        "CVE-2026-106586",
+        "CVE-2026-73282",
+        "CVE-2026-35385",
+        "CVE-2026-35387"
+      ],
+      "cpes": [
+        "cpe:/a:autumn-27:artex:0.4.8",
+        "cpe:/a:openbsd:openssh:9.9",
+        "cpe:/a:f5:nginx"
+      ],
+      "hostnames": [
+        "host-by.dmit.com"
+      ],
+      "tags": [
+        "ai",
+        "pqc",
+        "aof",
+        "self-signed"
+      ],
+      "no_data": false,
+      "checked_at": "2026-12-22T14:22:47Z"
+    },
+    "108.186.84.139": {
+      "ports": [],
+      "vulns": [],
+      "cpes": [],
+      "hostnames": [],
+      "tags": [],
+      "no_data": true,
+      "checked_at": "2026-12-22T14:22:47Z"
     }
   }
 }
