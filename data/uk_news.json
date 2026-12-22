@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:55:24Z",
+  "generated_at": "2026-12-22T15:42:10Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,22 +10,22 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 2
+      "count": 4
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 0
+      "count": 2
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 6
+      "count": 10
     },
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "ITPro",
@@ -35,7 +35,7 @@
     {
       "name": "Graham Cluley",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "BBC News",
@@ -49,6 +49,70 @@
     }
   ],
   "items": [
+    {
+      "title": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+      "link": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-22T15:00:00Z",
+      "summary": "One operator's skimmer moved card data over WebRTC, out of sight of request logs and CSP rules",
+      "uk_focus": false
+    },
+    {
+      "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
+      "link": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-22T14:00:00Z",
+      "summary": "Fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer",
+      "uk_focus": false
+    },
+    {
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "source": "The Register",
+      "published": "2026-12-22T12:18:08Z",
+      "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+      "uk_focus": false
+    },
+    {
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "source": "The Register",
+      "published": "2026-12-22T11:26:00Z",
+      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+      "uk_focus": false
+    },
+    {
+      "title": "Windows Updates Left Unpatched Weeks After Release",
+      "link": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-22T10:05:00Z",
+      "summary": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
+      "uk_focus": false
+    },
+    {
+      "title": "Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years",
+      "source": "Graham Cluley",
+      "published": "2026-12-22T09:36:25Z",
+      "summary": "A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over eight years in prison. Read more in my article on the Hot for Security blog.",
+      "uk_focus": false
+    },
+    {
+      "title": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
+      "link": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/",
+      "source": "Infosecurity Magazine",
+      "published": "2026-12-22T09:15:00Z",
+      "summary": "The UK’s data protection regulator has chosen not to fine HMRC for a breach impacting 8.5 million taxpayers",
+      "uk_focus": true
+    },
+    {
+      "title": "Top 10 cyber crime stories of 2026",
+      "link": "https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026",
+      "source": "Computer Weekly",
+      "published": "2026-12-22T04:00:00Z",
+      "summary": "While 2026 saw no repeat of the major cyber attacks that hit M&S and Jaguar Land Rover, cyber criminals remained as active as ever this year. Learn more in Computer Weekly’s top 10 cyber crime stories of 2026.",
+      "uk_focus": false
+    },
     {
       "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
       "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
@@ -122,6 +186,14 @@
       "uk_focus": true
     },
     {
+      "title": "Eurostar warns customers after cyber attack",
+      "link": "https://www.computerweekly.com/news/366656132/Eurostar-warns-customers-after-cyber-attack",
+      "source": "Computer Weekly",
+      "published": "2026-12-21T09:05:00Z",
+      "summary": "Rail operator says no customer data was compromised in cyber security incident but urges vigilance.",
+      "uk_focus": false
+    },
+    {
       "title": "VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures",
       "link": "https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/",
       "source": "Infosecurity Magazine",
@@ -135,14 +207,6 @@
       "source": "The Guardian",
       "published": "2026-12-20T19:07:28Z",
       "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks…",
-      "uk_focus": false
-    },
-    {
-      "title": "How long can organisations keep your data, and should you be concerned?",
-      "link": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-      "source": "The Guardian",
-      "published": "2026-12-20T12:00:05Z",
-      "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to…",
       "uk_focus": false
     }
   ]
