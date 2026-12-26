@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:43:13Z",
+  "generated_at": "2026-12-26T14:47:49Z",
   "window_hours": 48,
   "sources": [
     {
@@ -9,19 +9,18 @@
     },
     {
       "name": "The Register",
-      "status": "error",
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://api.theregister.com/api/v1/article?orderBy=published&site_id=2&remapper=rss&query=tag:security"
+      "status": "ok",
+      "count": 2
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Infosecurity Magazine",
       "status": "ok",
-      "count": 3
+      "count": 0
     },
     {
       "name": "The Guardian",
@@ -36,7 +35,7 @@
     {
       "name": "Graham Cluley",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "BBC News",
@@ -51,43 +50,19 @@
   ],
   "items": [
     {
-      "title": "ICO failed to halt child benefit fiasco despite known failures",
-      "link": "https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures",
-      "source": "Computer Weekly",
-      "published": "2026-12-24T12:30:00Z",
-      "summary": "Cabinet Office minutes show the ICO had representatives on a government board that approved a data-sharing programme that wrongly stopped child benefit payments to thousands of families",
-      "uk_focus": true
-    },
-    {
-      "title": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
-      "link": "https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-24T11:15:00Z",
-      "summary": "Unit 221B researcher Allison Nixon says many peers have stopped working on cases involving The Com",
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "link": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "source": "The Register",
+      "published": "2026-12-24T19:24:22Z",
+      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
       "uk_focus": false
     },
     {
-      "title": "HAECHI VII Operation Yields $142m in Seized Assets",
-      "link": "https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-24T10:30:00Z",
-      "summary": "Over 5000 suspects identified in crackdown on cyber-enabled financial crime, known as HAECHI VII",
-      "uk_focus": false
-    },
-    {
-      "title": "Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365",
-      "link": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/",
-      "source": "Infosecurity Magazine",
-      "published": "2026-12-24T09:00:00Z",
-      "summary": "A fake Adobe page checked its own code before sending people to a bogus Microsoft login",
-      "uk_focus": false
-    },
-    {
-      "title": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking",
-      "source": "Graham Cluley",
-      "published": "2026-12-24T08:58:37Z",
-      "summary": "Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for Security blog.",
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "source": "The Register",
+      "published": "2026-12-24T16:48:25Z",
+      "summary": "Publicly disclosed, but no known exploitation - yet",
       "uk_focus": false
     }
   ]
