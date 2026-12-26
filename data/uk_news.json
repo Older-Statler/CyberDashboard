@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:20:24Z",
+  "generated_at": "2026-12-26T23:01:53Z",
   "window_hours": 48,
   "sources": [
     {
@@ -9,8 +9,9 @@
     },
     {
       "name": "The Register",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "error": "not well-formed (invalid token): line 7, column 22"
     },
     {
       "name": "Computer Weekly",
@@ -48,14 +49,5 @@
       "count": 0
     }
   ],
-  "items": [
-    {
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "link": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-      "source": "The Register",
-      "published": "2026-12-24T19:24:22Z",
-      "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
-      "uk_focus": false
-    }
-  ]
+  "items": []
 }
