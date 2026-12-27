@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:18:25Z",
+  "generated_at": "2026-12-27T16:33:38Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,12 +10,12 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Infosecurity Magazine",
@@ -48,5 +48,22 @@
       "count": 0
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "source": "The Register",
+      "published": "2026-12-27T14:28:00Z",
+      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+      "uk_focus": false
+    },
+    {
+      "title": "How UK online safety rules are changing the risks for tech platforms",
+      "link": "https://www.computerweekly.com/opinion/How-UK-online-safety-rules-are-changing-the-risks-for-tech-platforms",
+      "source": "Computer Weekly",
+      "published": "2026-12-27T09:24:00Z",
+      "summary": "New laws to turn the real-life risk of AI being used to enable online abuse into a genuine compliance and regulatory reckoning for tech platforms",
+      "uk_focus": true
+    }
+  ]
 }
