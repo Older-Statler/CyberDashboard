@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:54:32Z",
+  "generated_at": "2026-12-28T18:49:06Z",
   "window_hours": 48,
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "The Register",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Computer Weekly",
@@ -34,8 +34,9 @@
     },
     {
       "name": "Graham Cluley",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "mismatched tag: line 51, column 2"
     },
     {
       "name": "BBC News",
@@ -49,6 +50,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "source": "The Register",
+      "published": "2026-12-28T14:01:00Z",
+      "summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
+      "uk_focus": false
+    },
     {
       "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
       "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
