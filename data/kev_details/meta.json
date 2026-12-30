@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:16:40Z",
+ "generated_at": "2026-12-30T14:35:16Z",
  "years": [
   "2002",
   "2004",
@@ -26,39 +26,39 @@
   "2025",
   "2026"
  ],
- "count": 1870,
+ "count": 1874,
  "sources": {
   "nvd": {
    "status": "ok",
-   "checked_at": "2026-12-29T15:16:38Z",
-   "fetched_at": "2026-12-29T15:16:38Z",
-   "count": 1872
+   "checked_at": "2026-12-30T14:35:14Z",
+   "fetched_at": "2026-12-30T14:35:14Z",
+   "count": 1875
   },
   "attack_mappings": {
    "status": "ok",
-   "checked_at": "2026-12-29T15:16:38Z",
-   "fetched_at": "2026-12-29T15:16:38Z",
+   "checked_at": "2026-12-30T14:35:14Z",
+   "fetched_at": "2026-12-30T14:35:14Z",
    "version": "ATT&CK 16.1 / KEV 07.28.2025",
    "count": 424
   },
   "attack_actors": {
    "status": "ok",
-   "checked_at": "2026-12-29T15:16:39Z",
-   "fetched_at": "2026-12-29T15:16:39Z",
+   "checked_at": "2026-12-30T14:35:15Z",
+   "fetched_at": "2026-12-30T14:35:15Z",
    "count": 165
   },
   "cwe": {
    "status": "ok",
-   "checked_at": "2026-12-29T15:16:40Z",
-   "fetched_at": "2026-12-29T15:16:40Z"
+   "checked_at": "2026-12-30T14:35:15Z",
+   "fetched_at": "2026-12-30T14:35:15Z"
   },
   "cvelist": {
    "status": "ok",
-   "checked_at": "2026-12-29T15:16:40Z",
-   "fetched_at": "2026-12-29T15:16:40Z",
+   "checked_at": "2026-12-30T14:35:16Z",
+   "fetched_at": "2026-12-30T14:35:16Z",
    "fetched_this_run": 3,
-   "failed_this_run": 0,
-   "coverage": 1870
+   "failed_this_run": 1,
+   "coverage": 1873
   }
  },
  "cwe_names": {
@@ -91,6 +91,7 @@
   "CWE-138": "Improper Neutralization of Special Elements",
   "CWE-1386": "Insecure Operation on Windows Junction / Mount Point",
   "CWE-1390": "Weak Authentication",
+  "CWE-1391": "Use of Weak Credentials",
   "CWE-1393": "Use of Default Password",
   "CWE-140": "Improper Neutralization of Delimiters",
   "CWE-1419": "Incorrect Initialization of Resource",
