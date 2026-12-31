@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:37:53Z",
+  "generated_at": "2026-12-31T07:12:55Z",
   "window_hours": 48,
   "sources": [
     {
@@ -9,14 +9,13 @@
     },
     {
       "name": "The Register",
-      "status": "error",
-      "count": 0,
-      "error": "not well-formed (invalid token): line 7, column 22"
+      "status": "ok",
+      "count": 0
     },
     {
       "name": "Computer Weekly",
       "status": "ok",
-      "count": 2
+      "count": 0
     },
     {
       "name": "Infosecurity Magazine",
@@ -26,7 +25,7 @@
     {
       "name": "The Guardian",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "ITPro",
@@ -41,7 +40,7 @@
     {
       "name": "BBC News",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Tech Monitor",
@@ -50,6 +49,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+      "link": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+      "source": "The Guardian",
+      "published": "2026-12-31T06:00:43Z",
+      "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the…",
+      "uk_focus": false
+    },
+    {
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-31T01:52:39Z",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "uk_focus": false
+    },
     {
       "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
       "link": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
@@ -73,22 +88,6 @@
       "published": "2026-12-30T08:00:16Z",
       "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored…",
       "uk_focus": true
-    },
-    {
-      "title": "Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates",
-      "link": "https://www.computerweekly.com/news/366656136/Cisco-targets-secure-AI-infrastructure-and-agentic-operations-as-GCC-adoption-accelerates",
-      "source": "Computer Weekly",
-      "published": "2026-12-29T04:45:00Z",
-      "summary": "Mohannad Abuissa, managing director and CTO of solutions engineering at Cisco MEA-TRC, outlines how the UAE’s AI ambitions are reshaping enterprise infrastructure requirements, the growing cyber security risks associated with AI agents and Cisco’s priorities across the GCC for…",
-      "uk_focus": false
-    },
-    {
-      "title": "Top 10 European IT stories of 2026",
-      "link": "https://www.computerweekly.com/news/366655785/Top-10-European-IT-stories-of-2026",
-      "source": "Computer Weekly",
-      "published": "2026-12-29T04:00:00Z",
-      "summary": "Here are Computer Weekly’s top 10 European IT stories of 2026",
-      "uk_focus": false
     }
   ]
 }
