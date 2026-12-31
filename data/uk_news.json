@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-30T19:17:30Z",
+  "generated_at": "2026-12-31T00:37:53Z",
   "window_hours": 48,
   "sources": [
     {
       "name": "NCSC",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "The Register",
-      "status": "ok",
-      "count": 2
+      "status": "error",
+      "count": 0,
+      "error": "not well-formed (invalid token): line 7, column 22"
     },
     {
       "name": "Computer Weekly",
@@ -50,6 +51,14 @@
   ],
   "items": [
     {
+      "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+      "link": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+      "source": "NCSC",
+      "published": "2026-12-30T12:00:00Z",
+      "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
+      "uk_focus": true
+    },
+    {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -79,22 +88,6 @@
       "source": "Computer Weekly",
       "published": "2026-12-29T04:00:00Z",
       "summary": "Here are Computer Weekly’s top 10 European IT stories of 2026",
-      "uk_focus": false
-    },
-    {
-      "title": "Anthropic under fire for hoovering up metadata on Claude users",
-      "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "source": "The Register",
-      "published": "2026-12-28T22:03:09Z",
-      "summary": "The Claudefather is watching",
-      "uk_focus": false
-    },
-    {
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-      "source": "The Register",
-      "published": "2026-12-28T20:40:38Z",
-      "summary": "Researchers gained full control of the device without needing physical access",
       "uk_focus": false
     }
   ]
